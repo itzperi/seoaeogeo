@@ -4,6 +4,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import PageHero from "@/components/PageHero";
 import GoogleReviews from "@/components/GoogleReviews";
 import EnquiryCard from "@/components/EnquiryCard";
+import TrackedAnchor from "@/components/TrackedAnchor";
 import FAQSection from "@/components/FAQSection";
 import ProfessionalVerification from "@/components/ProfessionalVerification";
 import AboutTheCA from "@/components/AboutTheCA";
@@ -256,7 +257,7 @@ export default function ContactPage() {
               <p className="mt-2 text-sm text-slate">{ADDRESS_FULL}</p>
               <p className="mt-1 text-sm text-slate">Plus code: {PLUS_CODE}</p>
               <p className="mt-2 text-sm">
-                <a href={`mailto:${EMAIL}`} className="text-royal-violet hover:underline">{EMAIL}</a>
+                <TrackedAnchor action="email" placement="contact" href={`mailto:${EMAIL}`} className="text-royal-violet hover:underline">{EMAIL}</TrackedAnchor>
               </p>
             </div>
             <div className="rounded-cards border border-ash bg-paper p-8 shadow-[var(--shadow-card)]">

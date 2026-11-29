@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 
-const ACTIONS = new Set(["call", "whatsapp", "book", "form_start", "form_submit", "enquiry_open"]);
+const ACTIONS = new Set(["call", "whatsapp", "email", "book", "form_start", "form_submit", "enquiry_open"]);
 
 // Click events are validated and acknowledged, but not stored. Enquiries
 // happen in WhatsApp, so the website keeps no record of visitors' interest.

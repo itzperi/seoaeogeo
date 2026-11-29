@@ -23,7 +23,14 @@ function pages(dir) {
 const dates = {};
 for (const file of pages(APP)) {
   const route = "/" + relative(APP, file).split(sep).slice(0, -1).join("/");
-  const date = execFileSync("git", ["log", "-1", "--format=%cs", "--", file], { encoding: "utf8" }).trim();
+  // Mechanical commits (regenerated dates, redeploy triggers, the site-wide dash clean-up) do not
+  // change what a page says, so they must not move its lastmod. Without this, one sweep makes
+  // dozens of pages share a date and Google learns to ignore lastmod.
+  const date = execFileSync(
+    "git",
+    ["log", "-1", "--format=%cs", "--invert-grep", "--grep=^chore", "--grep=^Remove every em and en dash", "--", file],
+    { encoding: "utf8" },
+  ).trim();
   if (date) dates[route === "/" ? "/" : route] = date;
 }
 
