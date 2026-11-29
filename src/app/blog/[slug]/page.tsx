@@ -25,9 +25,13 @@ export async function generateMetadata({
     title: { absolute: meta.title },
     description: meta.description,
     openGraph: {
+      type: "article",
       title: meta.title,
       description: meta.description,
       url: `/blog/${slug}`,
+      publishedTime: meta.date,
+      modifiedTime: meta.updated ?? meta.date,
+      authors: ["C S Rushil & Co"],
       images: [{ url: "/opengraph-image", width: 1200, height: 630 }],
     },
     alternates: { canonical: `/blog/${slug}` },

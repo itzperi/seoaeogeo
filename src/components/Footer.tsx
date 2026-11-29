@@ -86,7 +86,7 @@ export default function Footer() {
           <ul className="mt-4 space-y-2 text-sm text-slate">
             <li>{ADDRESS_FULL}</li>
             <li><a href={`tel:${PHONE_TEL}`} className="hover:text-obsidian">{PHONE_DISPLAY}</a></li>
-            <li><a href={`mailto:${EMAIL}`} className="hover:text-obsidian">{EMAIL}</a></li>
+            <li><TrackedAnchor action="email" placement="footer" href={`mailto:${EMAIL}`} className="hover:text-obsidian">{EMAIL}</TrackedAnchor></li>
             <li><a href={GBP_URL} target="_blank" rel="noopener noreferrer" className="hover:text-obsidian">Find us on Google Maps</a></li>
           </ul>
         </div>

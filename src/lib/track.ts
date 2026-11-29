@@ -1,7 +1,7 @@
 // Client-side click tracking for the contact funnel. Uses sendBeacon so the
 // event still gets sent when the click navigates away (tel:, wa.me, booking).
 
-export type TrackAction = "call" | "whatsapp" | "book" | "form_start" | "form_submit" | "enquiry_open";
+export type TrackAction = "call" | "whatsapp" | "email" | "book" | "form_start" | "form_submit" | "enquiry_open";
 
 // GA4 event names for each funnel action (sent only when GA4 is loaded,
 // i.e. NEXT_PUBLIC_GA_ID is set, see layout.tsx). Mark whatsapp_click,
@@ -10,6 +10,7 @@ export type TrackAction = "call" | "whatsapp" | "book" | "form_start" | "form_su
 const GA4_EVENT: Record<TrackAction, string> = {
   call: "call_click",
   whatsapp: "whatsapp_click",
+  email: "email_click",
   book: "consultation_booking_click",
   form_start: "form_start",
   form_submit: "form_submit",
