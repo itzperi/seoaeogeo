@@ -18,7 +18,7 @@ export const meta: BlogPostMeta = {
   slug: "asmt-10-gst-scrutiny-notice-reply",
   title: "ASMT-10 GST Scrutiny Notice: Time Limit and How to Reply",
   description:
-    "ASMT-10 under Section 61 and Rule 99: the 30-day reply in ASMT-11, extensions, closure in ASMT-12, what follows if not accepted, and a reply checklist.",
+    "ASMT-10 under Section 61 and Rule 99: the ASMT-11 reply time (up to 30 days unless the officer allows more), closure in ASMT-12, what follows if not accepted, and a reply checklist.",
   date: "2026-11-14",
   excerpt:
     "An ASMT-10 is the first formal question in a GST scrutiny. Here is the time limit for the ASMT-11 reply, how a case is closed in ASMT-12, and what happens if the officer is not satisfied.",
@@ -63,11 +63,7 @@ export default function Body() {
     <>
       <p>
         An ASMT-10 on the GST portal means an officer has scrutinised your
-        returns for a year and found figures that do not reconcile. It is not a
-        demand yet. It is a request to explain, and a well-supported reply can
-        close the matter with no tax, interest or penalty beyond what is
-        genuinely due. A missed or vague reply tends to turn the same figures
-        into a show cause notice. This post explains the law, the time limit
+        returns for a year and found figures that do not reconcile. It is not a demand yet. It is a request to explain. Where the officer finds the explanation acceptable, the scrutiny is closed in ASMT-12; where it is not, further action can follow, including a show cause notice. This post explains the law, the time limit
         and how to build the reply.
       </p>
 
@@ -216,9 +212,7 @@ export default function Body() {
       <h2>What happens if the explanation is not accepted?</h2>
       <p>
         Section 61(3) lets the officer initiate appropriate action including
-        audit by tax authorities under Section 65, special audit under Section
-        66, or inspection, search and seizure under Section 67, or proceed to
-        determine the tax under Section 73 or 74, or Section 74A, inserted by
+        audit by tax authorities under <a href="https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter13/section65_v1.00.html" target="_blank" rel="noopener noreferrer">Section 65</a>, special audit under <a href="https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter13/section66_v1.00.html" target="_blank" rel="noopener noreferrer">Section 66</a>, or inspection, search and seizure under <a href="https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter14/section67_v1.00.html" target="_blank" rel="noopener noreferrer">Section 67</a>, or proceed to determine the tax under <a href="https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter15/section73_v1.00.html" target="_blank" rel="noopener noreferrer">Section 73</a> or <a href="https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter15/section74_v1.00.html" target="_blank" rel="noopener noreferrer">74</a>, or <a href="https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter15/Section74A_v1.00.html" target="_blank" rel="noopener noreferrer">Section 74A</a>, inserted by
         the Finance (No. 2) Act, 2024.
       </p>
       <table>

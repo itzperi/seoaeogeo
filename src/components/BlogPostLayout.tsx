@@ -20,7 +20,7 @@ const MONEY_PAGE_RULES: { test: RegExp; href: string; anchor: string; pitch: str
     test: /gstat|itc-|eway|74a|show-cause|gst-.*notice|litigation|detention|refund-rejection/,
     href: "/gst-litigation-chennai",
     anchor: "GST Litigation & Appeals in Chennai",
-    pitch: "Received a show-cause notice or demand order? We draft replies and argue appeals up to the GSTAT Chennai Bench.",
+    pitch: "Received a show-cause notice or demand order? We draft replies and appeals, and a practising CA can appear before the GSTAT under Section 116.",
   },
   {
     test: /cfo|bookkeeping|cash-flow|outgrown|budget/,

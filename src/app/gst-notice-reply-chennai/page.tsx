@@ -71,7 +71,7 @@ const NOTICE_DIRECTORY = [
   ["REG-17", "Section 29 and Rule 22 (proposed cancellation)", "REG-18", "7 working days", "The officer can cancel the registration by an order in REG-19"],
   ["DRC-01A", "Rule 142(1A) (intimation before a show cause notice)", "Part B of DRC-01A, or DRC-03 to pay", "Time stated in the intimation", "A formal show cause notice in DRC-01 usually follows"],
   ["DRC-01B and DRC-01C", "Rules 88C and 88D (outward tax and ITC differences flagged by the system)", "The reply form on the portal for that intimation", "Time stated in the intimation", "The officer can proceed to a show cause notice for the difference"],
-  ["DRC-01", "Rule 142(1) (show cause notice under Section 73, 74 or 74A)", "DRC-06", "Time stated in the notice, usually 30 days", "An order confirming tax, interest and penalty. Appeals then belong to the litigation page"],
+  ["DRC-01", "Rule 142(1) (show cause notice under Section 73, 74 or 74A)", "DRC-06", "Time stated in the notice", "An order confirming tax, interest and penalty. Appeals then belong to the litigation page"],
   ["ADT-01", "Section 65 and Rule 101 (departmental audit)", "No reply form: records and written explanations", "Date stated in the notice", "The audit goes ahead on the records available, and findings can lead to a show cause notice"],
   ["RFD-08", "Rule 92(3) (proposed refund rejection)", "RFD-09", "15 days", "The refund can be rejected in whole or in part by an order"],
   ["MOV-07", "Section 129(3) (goods or vehicle detained in transit)", "A written reply to the officer. MOV-08 is not a reply: it is the bond for provisional release", "Before the order, which must be passed within 7 days of service of the notice", "An order in MOV-09 demands the penalty. Release and appeals belong to the litigation page"],
@@ -81,7 +81,7 @@ const NOTICE_DIRECTORY = [
 const NOTICE_DECIDER = [
   ["ASMT-10", "Scrutiny of returns (Section 61 and Rule 99). No show cause notice yet", "The officer has found discrepancies in your returns and wants an explanation. No demand has been raised", "ASMT-11, with any tax you accept paid through DRC-03", "30 days from being informed, or the further time the officer allows"],
   ["DRC-01A", "Before a show cause notice (Rule 142(1A)). Optional for the officer", "The officer has worked out tax, interest and penalty and is giving you a chance to settle before a formal notice", "DRC-03 to pay in full; Part B of DRC-01A to part-pay or object", "The date given in the intimation. Rule 142 does not fix a period"],
-  ["DRC-01", "Show cause notice issued under Section 73, 74 or 74A (Rule 142(1))", "Adjudication has begun. An order in DRC-07 follows unless the notice is dropped or closed by payment", "DRC-06", "The time stated in the notice, usually 30 days. Under Section 74A, paying within 60 days of the notice removes or reduces the penalty"],
+  ["DRC-01", "Show cause notice issued under Section 73, 74 or 74A (Rule 142(1))", "Adjudication has begun. An order in DRC-07 follows unless the notice is dropped or closed by payment", "DRC-06", "The time stated in the notice. Under Section 74A, paying within 60 days of the notice removes or reduces the penalty"],
 ];
 
 // Table 2: Section 73 vs 74 vs 74A.
@@ -189,12 +189,12 @@ const FAQS = [
   {
     question: "How much time do I get to reply to a GST notice?",
     answer:
-      "The notice states the time allowed. An ASMT-10 is usually answered within 30 days, REG-03 and REG-17 replies are due in 7 working days, and an RFD-08 in 15 days. A show cause notice usually allows 30 days, but check the date on your own notice. If you need more time, ask for an adjournment in writing before the deadline.",
+      "The notice states the time allowed. For an ASMT-10, Rule 99(1) caps the time at 30 days from service, and the officer may permit a further period. REG-03 and REG-17 replies are due in 7 working days, and an RFD-08 in 15 days. For a show cause notice, the time is the one stated in the notice, so check the date on your own notice. If you need more time, ask for an adjournment in writing before the deadline.",
   },
   {
     question: "What happens if I ignore an ASMT-10 notice?",
     answer:
-      "If you do not reply to an ASMT-10 in time, or the reply is unsatisfactory, the officer can proceed to an audit (Section 65), a special audit (Section 66), an inspection (Section 67) or a show cause notice under Section 73, 74 or 74A. A reasoned ASMT-11 reply that explains each discrepancy can close the scrutiny without any demand.",
+      "If you do not reply to an ASMT-10 in time, or the reply is unsatisfactory, the officer can proceed to an audit (Section 65), a special audit (Section 66), an inspection (Section 67) or a show cause notice under Section 73, 74 or 74A. Where the officer finds the explanation in ASMT-11 acceptable, the scrutiny is closed in ASMT-12 and no further action is taken on that matter (Section 61(2)).",
   },
   {
     question: "Is a GST notice reply the same as a GST appeal?",
@@ -279,8 +279,7 @@ export default function Page() {
           <div className="max-w-3xl">
             <p className="rounded-cards border border-carbon bg-sunburst p-5 text-sm leading-relaxed text-carbon">
               <strong>Already have a demand order, detention order or appeal deadline?</strong> This page covers
-              early-stage replies (ASMT-10 scrutiny, DRC-01A intimations). Contested DRC-01 adjudication, Section
-              73/74/74A demands, Section 129 detentions and APL-01 or GSTAT appeals are handled under{" "}
+              early-stage replies (ASMT-10 scrutiny, DRC-01A intimations). Contested adjudication of show cause notices, Section 73/74/74A demands, Section 129 detentions and APL-01 or GSTAT appeals are handled under{" "}
               <Link href="/gst-litigation-chennai" className="font-semibold underline underline-offset-2">
                 GST Litigation &amp; Appeals in Chennai
               </Link>
@@ -336,7 +335,7 @@ export default function Page() {
             rows={NOTICE_DECIDER}
           />
           <p className="mt-3 max-w-3xl text-xs text-slate">
-            Source: Section 61 of the CGST Act, Rule 99 and{" "}
+            Source: <a href="https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter12/section61_v1.00.html" target="_blank" rel="noopener noreferrer" className={LINK}>Section 61 of the CGST Act</a>, <a href="https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter11/rule99_v1.00.html" target="_blank" rel="noopener noreferrer" className={LINK}>Rule 99</a> and{" "}
             <a
               href="https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter18/rule142_v1.00.html"
               target="_blank"
@@ -423,12 +422,11 @@ export default function Page() {
             <li>
               <strong className="text-obsidian">DRC-01A</strong> is issued under Rule 142(1A). Part A states the amount
               the officer believes is payable. You can pay it with interest through DRC-03 and report the payment, or
-              file your objection in Part B. A well-supported objection can settle the matter at this stage.
+              file your objection in Part B. The officer then decides whether to accept the payment or the submissions, by an intimation in Part C (Rule 142(2A)).
             </li>
             <li>
               <strong className="text-obsidian">DRC-01</strong> is issued under Rule 142(1) as the summary of a show
-              cause notice under Section 73, 74 or 74A. You reply in DRC-06 within the time stated, usually 30 days, and
-              can ask for a personal hearing.
+              cause notice under Section 73, 74 or 74A. You reply in DRC-06 within the time stated in the notice, and can ask for a personal hearing.
             </li>
           </ul>
 
@@ -448,7 +446,7 @@ export default function Page() {
             your notice matters.
           </p>
           <p className={P}>
-            A notice issued after the time allowed is invalid, so we check the dates first. Our guide to{" "}
+            A notice issued after the time limit in the Act can be challenged, so we check the dates first. Our guide to{" "}
             <Link href="/blog/section-74a-gst-notice" className={LINK}>
               how Section 74A time limits and penalties work
             </Link>
@@ -458,7 +456,7 @@ export default function Page() {
           <h2 className={H2}>How do we draft a reply to a Section 73, 74 or 74A notice?</h2>
           <p className={P}>
             We draft it as a point-by-point answer to each allegation, with the reconciliation and evidence attached, and
-            a request for a personal hearing. A reply that only argues without numbers is rarely accepted.
+            a request for a personal hearing. In our experience, a reply that only argues without numbers does not help the case.
           </p>
           <ol className="mt-4 max-w-3xl list-decimal space-y-3 pl-5 text-slate">
             <li>

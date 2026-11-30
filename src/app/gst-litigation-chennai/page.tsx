@@ -15,7 +15,7 @@ import { PAGE_DATES } from "@/lib/page-dates";
 const PATH = "/gst-litigation-chennai";
 const TITLE = "GST Litigation & Appeals in Chennai | GSTAT & SCN Reply";
 const DESCRIPTION =
-  "CA representation for GST Litigation & Appeals in Chennai under Sec 116. DRC-01 SCN replies, APL-01 First Appeals, GSTAT Chennai Bench & ITC mismatch defence.";
+  "CA representation for GST litigation in Chennai under Sec 116. Show-cause notice replies in DRC-06, APL-01 first appeals, GSTAT Chennai Bench and ITC mismatch defence.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -30,6 +30,29 @@ export const metadata: Metadata = {
 };
 
 const LINK = "text-royal-violet underline underline-offset-2";
+
+// Official text of the provisions named on this page, from CBIC's tax information portal.
+const CBIC_REPO = "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/";
+const STATUTE_LINKS: [string, string][] = [
+  ["Section 61", "acts/2017_CGST_act/active/chapter12/section61_v1.00.html"],
+  ["65", "acts/2017_CGST_act/active/chapter13/section65_v1.00.html"],
+  ["66", "acts/2017_CGST_act/active/chapter13/section66_v1.00.html"],
+  ["67", "acts/2017_CGST_act/active/chapter14/section67_v1.00.html"],
+  ["73", "acts/2017_CGST_act/active/chapter15/section73_v1.00.html"],
+  ["74", "acts/2017_CGST_act/active/chapter15/section74_v1.00.html"],
+  ["74A", "acts/2017_CGST_act/active/chapter15/Section74A_v1.00.html"],
+  ["107", "acts/2017_CGST_act/active/chapter18/section107_v1.00.html"],
+  ["112", "acts/2017_CGST_act/active/chapter18/section112_v1.00.html"],
+  ["116", "acts/2017_CGST_act/active/chapter18/section116_v1.00.html"],
+  ["129", "acts/2017_CGST_act/active/chapter19/section129_v1.00.html"],
+];
+const RULE_LINKS: [string, string][] = [
+  ["Rule 22", "rules/cgst_rules/active/chapter3/rule22_v1.00.html"],
+  ["23", "rules/cgst_rules/active/chapter3/rule23_v1.00.html"],
+  ["99", "rules/cgst_rules/active/chapter11/rule99_v1.00.html"],
+  ["110", "rules/cgst_rules/active/chapter13/rule110_v1.00.html"],
+  ["142", "rules/cgst_rules/active/chapter18/rule142_v1.00.html"],
+];
 
 function Table({ head, rows }: { head: string[]; rows: string[][] }) {
   return (
@@ -70,10 +93,10 @@ const DISPUTE_TYPES = [
 ];
 
 const STAGES = [
-  { stage: "Show-Cause Notice (SCN) Reply", text: "We analyse the SCN, gather supporting documentation, and draft a legally grounded reply within the time allowed in the notice, typically 30 days." },
+  { stage: "Show-Cause Notice (SCN) Reply", text: "We analyse the show-cause notice, gather supporting documentation, and draft a legally grounded reply in Form DRC-06 within the time stated in the notice." },
   { stage: "Departmental Audit & Assessment", text: "We represent you during GST audits (Section 65/66) and assessment proceedings, coordinating document production and officer queries." },
-  { stage: "Appeal before Appellate Authority", text: "If the order is adverse, we file a first appeal in Form GST APL-01 on the GST portal before the Appellate Authority (Additional or Joint Commissioner (Appeals), or Commissioner (Appeals), depending on the rank of the officer who passed the order) within 3 months of communication of the order, with the admitted amount paid in full and a 10% pre-deposit of the disputed tax. A self-certified copy of the order is needed only where the order was not uploaded on the GST portal, and must then be submitted within 7 days of filing." },
-  { stage: "GST Appellate Tribunal (GSTAT)", text: "If the Appellate Authority's order is still adverse, we file a second appeal in Form GST APL-05 on the GSTAT e-filing portal within 3 months, with a further 10% pre-deposit. GSTAT has a Principal Bench in New Delhi for matters involving place-of-supply disputes, and State Benches, which for Tamil Nadu sit at Chennai, Coimbatore and Madurai, for other matters." },
+  { stage: "Appeal before Appellate Authority", text: "If the order is adverse, we file a first appeal in Form GST APL-01 on the GST portal before the Appellate Authority (Additional or Joint Commissioner (Appeals), or Commissioner (Appeals), depending on the rank of the officer who passed the order). The time limit and the pre-deposit are set out once, in the tables below. A self-certified copy of the order is needed only where the order was not uploaded on the GST portal, and must then be submitted within 7 days of filing." },
+  { stage: "GST Appellate Tribunal (GSTAT)", text: "If the Appellate Authority's order is still adverse, we file a second appeal in Form GST APL-05 on the GSTAT e-filing portal; the time limit and the further pre-deposit are in the same tables below. GSTAT has a Principal Bench in New Delhi for matters involving place-of-supply disputes, and State Benches, which for Tamil Nadu sit at Chennai, Coimbatore and Madurai, for other matters." },
   { stage: "ITC & Refund Dispute Defense", text: "We build the factual and documentary case to defend legitimate ITC claims and pursue refund entitlements through litigation where needed." },
 ];
 
@@ -83,15 +106,15 @@ const PLAYBOOK = [
   {
     form: "DRC-01A / DRC-01",
     title: "Show-cause notice under Section 73, 74 or 74A",
-    means: "DRC-01A is the pre-notice intimation; DRC-01 is the summary of the formal show-cause notice. Sections 73 and 74 cover FY 2023-24 and earlier; Section 74A covers FY 2024-25 onwards.",
-    reply: "Object in Part B of DRC-01A, or reply to the show-cause notice in DRC-06 within the time stated (usually 30 days) and ask for a personal hearing.",
+    means: "DRC-01A is the pre-notice intimation (Rule 142(1A)). The show-cause notice is issued under Section 73, 74 or 74A, and DRC-01 is its summary on the GST portal (Rule 142(1)). Sections 73 and 74 cover FY 2023-24 and earlier; Section 74A covers FY 2024-25 onwards.",
+    reply: "Object in Part B of DRC-01A, or reply to the show-cause notice in DRC-06 (Rule 142(4)) within the time stated in the notice and ask for a personal hearing.",
     defence: "Limitation, whether fraud or suppression is actually made out, invoice-level reconciliation, and the officer's jurisdiction.",
   },
   {
     form: "ASMT-10",
     title: "Scrutiny mismatch: GSTR-3B vs GSTR-2B, GSTR-1 vs e-way bills",
     means: "The officer has found discrepancies while scrutinising your returns. No demand has been raised yet.",
-    reply: "Reply in ASMT-11 within the time allowed, explaining or accepting each discrepancy. This early stage is handled by our GST notice reply service.",
+    reply: "Reply in ASMT-11 within the time stated in the notice. Rule 99(1) caps that time at 30 days from service, and the officer may permit a further period. Explain or accept each discrepancy. This early stage is handled by our GST notice reply service.",
     defence: "Line-by-line reconciliation: timing differences, credit notes, amendments in later returns, and supplier filing defaults.",
   },
   {
@@ -105,14 +128,14 @@ const PLAYBOOK = [
     form: "MOV-06 / MOV-07 / MOV-09",
     title: "Goods or vehicle detained in transit (Section 129)",
     means: "MOV-06 is the detention order, MOV-07 the notice proposing tax and penalty, MOV-09 the order of demand. Common on routes into Chennai such as the Chennai-Bengaluru highway and the Ennore port and Red Hills approaches.",
-    reply: "Reply to MOV-07 within 7 days; secure release by paying the penalty or furnishing security; appeal the MOV-09 order in APL-01 with 10% of the penalty as pre-deposit.",
+    reply: "Reply to MOV-07 promptly: the officer must pass the order within 7 days of serving the notice (Section 129(3)), and paying within those 7 days, before the order, closes the proceedings in DRC-05 (Rule 142(3)). Secure release by paying the penalty or furnishing security; appeal the MOV-09 order in APL-01 (see the pre-deposit table below).",
     defence: "Whether the defect was a technical lapse, such as a clerical e-way bill error or lapsed validity, with no intent to evade tax.",
   },
   {
     form: "REG-17 / REG-19 / REG-21",
     title: "GST registration cancelled by the officer",
     means: "REG-17 proposes cancellation, usually for non-filing; REG-19 is the cancellation order.",
-    reply: "Reply to REG-17 in REG-18 within 7 working days. After a REG-19 order, apply for revocation in REG-21, generally within 90 days, once pending returns and dues are cleared.",
+    reply: "Reply to REG-17 in REG-18 within 7 working days of service (Rule 22(1) and (2)). After a REG-19 order, apply for revocation in REG-21 within 90 days of service of the order (Rule 23(1)), extendable for sufficient cause by up to 180 days, once pending returns and dues are cleared.",
     defence: "Proof that the business is operating, returns filed (or filed late with cause), and whether the notice was properly served.",
   },
 ];
@@ -121,16 +144,16 @@ const PLAYBOOK = [
 // on the notice or order always governs.
 const FORUMS = [
   ["Central GST adjudication", "Chennai North, Chennai South and Chennai Outer Commissionerates (CBIC Chennai zone)", "Show-cause notices and orders for taxpayers allotted to the Centre"],
-  ["Central GST first appeal", "Commissioner (Appeals-I), Mahatma Gandhi Road, Nungambakkam, Chennai 600034, and Commissioner (Appeals-II), Newry Towers, Anna Nagar, Chennai 600040", "APL-01 appeals against Central GST orders. Newry Towers is a short walk from our J-Block office"],
+  ["Central GST first appeal", "Commissioner (Appeals-I), Mahatma Gandhi Road, Nungambakkam, Chennai 600034, and Commissioner (Appeals-II), Newry Towers, Anna Nagar, Chennai 600040", "APL-01 appeals against Central GST orders"],
   ["State GST adjudication", "Tamil Nadu Commercial Taxes Department, Integrated Commercial Taxes Building, Nandanam, Chennai", "Show-cause notices and orders for taxpayers allotted to the State"],
   ["State GST first appeal", "Appellate Deputy Commissioners (ST), PAPJM Building, Greams Road, Chennai", "APL-01 appeals against State GST orders"],
   ["Second appeal", "GST Appellate Tribunal, Chennai State Bench", "APL-05 appeals: Category I matters (classification, ITC, refunds, valuation) and Category II matters (registration, Section 73/74 proceedings, penalties)"],
 ];
 
 const APPEAL_LADDER = [
-  ["1. Adjudication (SCN and order)", "Proper officer of the Central or State GST administration", "Reply within the time in the SCN (usually 30 days); order in Form DRC-07", "None. Paying the tax before or soon after the SCN can reduce penalty"],
-  ["2. First appeal", "Appellate Authority (Section 107)", "3 months from communication of the order, condonable by 1 more month. Form APL-01 on the GST portal", "Admitted amount in full plus 10% of disputed tax, capped at ₹20 crore CGST and ₹20 crore SGST (₹40 crore IGST). Penalty-only orders: 10% of the penalty"],
-  ["3. Second appeal", "GST Appellate Tribunal: State Bench, or Principal Bench for place-of-supply issues (Section 112)", "3 months from communication of the appellate order, condonable by 3 more months. Form APL-05 on the GSTAT e-filing portal", "A further 10% of the tax still in dispute, capped at ₹20 crore CGST and ₹20 crore SGST (₹40 crore IGST). Penalty-only orders: a further 10% of the penalty"],
+  ["1. Adjudication (SCN and order)", "Proper officer of the Central or State GST administration", "Reply in Form DRC-06 within the time stated in the notice; order summary in Form DRC-07", "None. Paying the tax before or soon after the SCN can reduce penalty"],
+  ["2. First appeal", "Appellate Authority (Section 107)", "3 months from communication of the order, condonable by 1 more month. Form APL-01 on the GST portal", "See the pre-deposit table below"],
+  ["3. Second appeal", "GST Appellate Tribunal: State Bench, or Principal Bench for place-of-supply issues (Section 112)", "3 months from communication of the appellate order, condonable by 3 more months. Form APL-05 on the GSTAT e-filing portal", "See the pre-deposit table below"],
   ["4. High Court", "Madras High Court, at Chennai or its Madurai Bench (Section 117)", "180 days from the State Bench order; only on a substantial question of law", "As directed by the court; writ petitions remain available for jurisdiction and natural-justice issues"],
   ["5. Supreme Court", "Supreme Court of India (Section 118)", "Against High Court judgments in appeal, or directly against Principal Bench orders", "As directed by the court"],
 ];
@@ -144,17 +167,14 @@ const PRE_DEPOSIT = [
 // GSTAT questions and answers. Sources: Sections 109 and 112 of the CGST Act,
 // Rule 110 of the CGST Rules, and the State Benches list on gstat.gov.in.
 const GSTAT_QA = [
-  {
-    q: "Which GSTAT benches are officially listed for Tamil Nadu?",
-    a: "The State Benches list on gstat.gov.in shows three locations for Tamil Nadu: Chennai, Coimbatore (also listed as a sitting) and Madurai. Puducherry appears as a separate entry, with its own location and circuit sitting at Puducherry. The bench that hears a particular appeal is assigned through the GSTAT e-filing portal.",
-  },
+  
   {
     q: "How is an appeal filed before the GSTAT?",
     a: "The appeal is filed electronically in Form GST APL-05 under Rule 110, on the GSTAT e-filing portal; manual filing was removed from 22 September 2025. A provisional acknowledgement issues in Part A of APL-02A, and the final acknowledgement with the appeal number in Part B once any defects are cured.",
   },
   {
     q: "What is the time limit for a GSTAT appeal?",
-    a: "Three months from the date the first appellate order is communicated, or from a date the Government notifies for filing GSTAT appeals, whichever is later (Section 112(1)). The Tribunal can admit an appeal filed within a further three months if you show sufficient cause for the delay (Section 112(6)).",
+    a: "The time limits for every stage are in the table above. For the GSTAT, the three months run from the later of the date the first appellate order is communicated and any date the Government notifies for filing GSTAT appeals (Section 112(1)).",
   },
   {
     q: "What fee is payable on a GSTAT appeal?",
@@ -208,17 +228,17 @@ const FAQS = [
   {
     question: "What should I do if I receive a GST show-cause notice?",
     answer:
-      "Note the reply deadline in the notice, usually 30 days, and gather the invoices, e-way bills, returns and correspondence it refers to. Do not ignore it: a missed reply can lead to an order confirming the full demand, interest and penalty, leaving only an appeal with a mandatory pre-deposit.",
+      "Note the reply deadline stated in the notice, and gather the invoices, e-way bills, returns and correspondence it refers to. Do not ignore it: a missed reply can lead to an order confirming the full demand, interest and penalty, leaving only an appeal with a mandatory pre-deposit.",
   },
   {
     question: "How long does a GST appeal take?",
     answer:
-      "A first appeal before the Appellate Authority often takes several months to over a year, depending on backlog and hearings. GSTAT timelines are less predictable because the Tamil Nadu benches began hearing appeals only in 2026 and received a large volume of older appeals. Nobody can honestly promise a fixed timeline.",
+      "Section 107(13) asks the Appellate Authority to hear and decide a first appeal within one year of filing where it is possible to do so, but the actual time depends on backlog and hearings. GSTAT timelines are harder to predict. Nobody can honestly promise a fixed timeline.",
   },
   {
     question: "Is there a pre-deposit required to file a GST appeal?",
     answer:
-      "Yes. For a first appeal you pay the admitted amount and 10% of the disputed tax, capped at ₹20 crore each under CGST and SGST. A GSTAT appeal needs a further 10%, with the same caps. For penalty-only orders the pre-deposit is 10% of the penalty. Pre-deposits are refundable if you succeed.",
+      "Yes. For a first appeal you pay the admitted amount and 10% of the disputed tax. A GSTAT appeal needs a further 10%. For penalty-only orders the pre-deposit is 10% of the penalty. The caps and the other details are set out once, in the pre-deposit table on this page. Pre-deposits are refundable if you succeed.",
   },
   {
     question: "Which GSTAT bench will hear my Tamil Nadu appeal?",
@@ -228,7 +248,7 @@ const FAQS = [
   {
     question: "What is Section 74A and does it apply to my notice?",
     answer:
-      "Section 74A is a single demand provision for FY 2024-25 onwards, replacing separate Sections 73 and 74 for those years. The notice can be issued within 42 months of the annual return due date. Penalty depends on whether fraud or wilful misstatement is proved. Notices for FY 2023-24 and earlier still follow Sections 73 and 74.",
+      "Section 74A is a single demand provision for FY 2024-25 onwards, replacing separate Sections 73 and 74 for those years. Under Section 74A(2), the notice can be issued within 42 months of the due date for the annual return for that year. Penalty depends on whether fraud or wilful misstatement is proved. Notices for FY 2023-24 and earlier still follow Sections 73 and 74.",
   },
   {
     question: "Do you handle GST litigation for businesses outside Chennai?",
@@ -257,7 +277,7 @@ export default function GstLitigationPage() {
             description:
               "Representation under Section 116 of the CGST Act for GST show-cause notices, adjudication, first appeals before the Appellate Authority and second appeals before the GSTAT Chennai State Bench.",
             offers: [
-              "DRC-01 / DRC-06 show-cause notice replies (Sections 73, 74 and 74A)",
+              "Show-cause notice replies in DRC-06 (Sections 73, 74 and 74A)",
               "APL-01 first appeals before the Appellate Authority",
               "APL-05 appeals before the GSTAT Chennai State Bench",
               "Section 129 e-way bill detention appeals",
@@ -302,8 +322,7 @@ export default function GstLitigationPage() {
                 <Link href="/gst-notice-reply-chennai" className="font-semibold underline underline-offset-2">
                   GST notice reply service
                 </Link>
-                . This page covers contested matters: DRC-01 adjudication, Section 73/74/74A demands, Section 129
-                detention appeals, APL-01 first appeals and APL-05 appeals before the GSTAT Chennai Bench.
+                . This page covers contested matters: adjudication of show-cause notices under Section 73, 74 or 74A, Section 129 detention appeals, APL-01 first appeals and APL-05 appeals before the GSTAT Chennai Bench.
               </p>
               <h2 className="mt-8 text-2xl text-obsidian">
                 What is GST litigation?
@@ -349,6 +368,27 @@ export default function GstLitigationPage() {
                   GSTAT State Benches (gstat.gov.in)
                 </a>
               </p>
+              <p className="mt-2 text-sm text-slate">
+                Text of the provisions named on this page (CBIC tax information portal), CGST Act sections:{" "}
+                {STATUTE_LINKS.map(([label, path], i) => (
+                  <span key={path}>
+                    {i > 0 && ", "}
+                    <a href={CBIC_REPO + path} target="_blank" rel="noopener noreferrer" className={LINK}>
+                      {label}
+                    </a>
+                  </span>
+                ))}
+                . CGST Rules:{" "}
+                {RULE_LINKS.map(([label, path], i) => (
+                  <span key={path}>
+                    {i > 0 && ", "}
+                    <a href={CBIC_REPO + path} target="_blank" rel="noopener noreferrer" className={LINK}>
+                      {label}
+                    </a>
+                  </span>
+                ))}
+                .
+              </p>
               <p className="mt-4 rounded-cards border border-royal-violet/20 bg-lilac-mist p-6 text-sm leading-relaxed text-obsidian">
                 Under Section 116 of the CGST Act, a practising Chartered Accountant is
                 a statutorily recognised authorised representative and can appear and
@@ -364,8 +404,7 @@ export default function GstLitigationPage() {
               </h2>
               <p className="mt-4 leading-relaxed text-slate">
                 The form number on the notice decides the reply form, the deadline and the defence, so identify it
-                first. Confusing a scrutiny notice with a show-cause notice can mean missing a much shorter reply
-                window. These cards summarise the five notices we see most often in Chennai.
+                first. Confusing a scrutiny notice with a show-cause notice can mean replying in the wrong form or missing the date. These cards summarise the five notices we see most often in Chennai.
               </p>
               <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2">
                 {PLAYBOOK.map((n) => (
@@ -396,8 +435,7 @@ export default function GstLitigationPage() {
                 Which Chennai GST offices and appellate forums do we appear before?
               </h2>
               <p className="mt-4 leading-relaxed text-slate">
-                As practising Chartered Accountants, we appear under Section 116 of the CGST Act before every Central
-                and State GST forum in Chennai, up to the GST Appellate Tribunal. Whether your GSTIN is allotted to
+                A practising Chartered Accountant can appear under Section 116 of the CGST Act before the Central and State GST forums in Chennai, up to the GST Appellate Tribunal. Whether your GSTIN is allotted to
                 the Centre or the State decides which offices handle your case.
               </p>
               <Table head={["Stage", "Forum and location", "What is heard there"]} rows={FORUMS} />
@@ -446,20 +484,7 @@ export default function GstLitigationPage() {
                 What are the GST appeal time limits and pre-deposits?
               </h2>
               <p className="mt-4 leading-relaxed text-slate">
-                Each step up the appeal ladder has its own limitation period and
-                pre-deposit. The pre-deposit caps were reduced by the Finance (No. 2)
-                Act, 2024, and the Finance Act, 2025 replaced the earlier 25%
-                pre-deposit for e-way bill penalty orders with 10% of the penalty for
-                any penalty-only order, from 1 October 2025. The Delhi High Court has
-                held, in{" "}
-                <a href="https://indiankanoon.org/doc/173947388/" target="_blank" rel="noopener noreferrer" className={LINK}>
-                  Gaurav Jain &amp; Anr. v. Joint Commissioner (Appeals-II), CGST Delhi Zone &amp; Anr., W.P.(C) 8414/2026,
-                  decided on 31 July 2026
-                </a>
-                , that the 10% penalty pre-deposit does not apply to a first appeal against a penalty-only order
-                where the show-cause notice was issued before 1 October 2025. That case concerned a penalty under
-                Section 122(1A), not a Section 129 detention order, which carried a 25% pre-deposit before the
-                change. It is a Delhi High Court ruling, so check how it applies to your own dates and forum.
+                Each step up the appeal ladder has its own limitation period. The pre-deposit for each step is explained once, in the next section.
               </p>
               <Table head={["Stage", "Forum", "Time limit and form", "Pre-deposit"]} rows={APPEAL_LADDER} />
               <p className="mt-3 text-xs text-slate">
@@ -472,9 +497,7 @@ export default function GstLitigationPage() {
                 <a href="https://cbic-gst.gov.in/gst-acts.html" target="_blank" rel="noopener noreferrer" className={LINK}>
                   cbic-gst.gov.in
                 </a>
-                . The pre-deposit is computed on tax only; disputed interest and
-                penalty are not counted, except for penalty-only orders. For older
-                orders, the Government notified a special last date for GSTAT appeals,
+                . For older orders, the Government notified a special last date for GSTAT appeals,
                 which the GSTAT announced as extended to{" "}
                 <a href="https://gstat.gov.in/whats-new/32" target="_blank" rel="noopener noreferrer" className={LINK}>
                   31 July 2026
@@ -489,10 +512,17 @@ export default function GstLitigationPage() {
                 How much pre-deposit is needed for a first appeal and a GSTAT appeal?
               </h2>
               <p className="mt-4 leading-relaxed text-slate">
-                A first appeal needs the admitted amount plus 10% of the disputed tax; a GSTAT appeal needs a further
-                10% of the tax still in dispute. Each 10% is capped at ₹20 crore under the CGST Act. Where an order
-                demands only a penalty, such as a Section 129 detention order, the deposit is 10% of the penalty at
-                each stage.
+                A first appeal needs the admitted amount plus 10% of the disputed tax; a GSTAT appeal needs a further 10% of the tax still in dispute. Each 10% is capped at ₹20 crore under the CGST Act and ₹20 crore under the SGST Act, which makes ₹40 crore where the demand is under IGST. Where an order demands only a penalty, such as a Section 129 detention order, the deposit is 10% of the penalty at each stage. The pre-deposit is computed on tax only; disputed interest and penalty are not counted, except for penalty-only orders. The caps were reduced by the Finance (No. 2) Act, 2024, and the Finance Act, 2025 replaced the earlier 25% pre-deposit for e-way bill penalty orders with 10% of the penalty for any penalty-only order, from 1 October 2025.</p>
+              <p className="mt-4 leading-relaxed text-slate">
+                The Delhi High Court has held, in{" "}
+                <a href="https://indiankanoon.org/doc/173947388/" target="_blank" rel="noopener noreferrer" className={LINK}>
+                  Gaurav Jain &amp; Anr. v. Joint Commissioner (Appeals-II), CGST Delhi Zone &amp; Anr., W.P.(C) 8414/2026,
+                  decided on 31 July 2026
+                </a>
+                , that the 10% penalty pre-deposit does not apply to a first appeal against a penalty-only order
+                where the show-cause notice was issued before 1 October 2025. That case concerned a penalty under
+                Section 122(1A), not a Section 129 detention order, which carried a 25% pre-deposit before the
+                change. This is one High Court decision. It does not bind the authorities or the GSTAT in Chennai, which are in the Madras High Court&apos;s jurisdiction, so check how it applies to your own dates and forum before relying on it.
               </p>
               <Table
                 head={["Appeal", "Tax demands", "Cap on the 10%", "Penalty-only orders", "Once paid"]}
@@ -541,7 +571,7 @@ export default function GstLitigationPage() {
 
             <div>
               <h2 className="text-2xl text-obsidian">
-                Where does GSTAT sit in Tamil Nadu?
+                Where does the GSTAT sit in Tamil Nadu, and what do businesses ask about it?
               </h2>
               <p className="mt-4 leading-relaxed text-slate">
                 The official State Benches list on{" "}
@@ -553,8 +583,7 @@ export default function GstLitigationPage() {
                 appeals against first appellate orders, and the bench is assigned on the GSTAT e-filing portal.
               </p>
               <p className="mt-4 leading-relaxed text-slate">
-                According to GSTAT Office Order No. 4/GSTAT/PB/2026 dated 29 July 2026, as reported, the roster
-                from 1 August 2026 is:
+                GSTAT Office Order No. 4/GSTAT/PB/2026 dated 29 July 2026, <a href="https://www.gstat.gov.in/uploads/announcements/178556473875Roster%20Arrangemnet.pdf" target="_blank" rel="noopener noreferrer" className={LINK}>published on gstat.gov.in</a>, sets the roster from 1 August 2026:
               </p>
               <ul className="mt-4 space-y-2 text-slate">
                 <li>• <strong className="text-obsidian">Chennai:</strong> Category I matters (classification, ITC, refunds, valuation, assessment and similar) on Mondays and Tuesdays; Category II matters (registration, Section 73/74 proceedings, penalties and residual matters) on Wednesdays.</li>
@@ -572,12 +601,7 @@ export default function GstLitigationPage() {
                 </Link>{" "}
                 covers how the tribunal works in more detail.
               </p>
-            </div>
-
-            <div>
-              <h2 className="text-2xl text-obsidian">
-                What do Tamil Nadu businesses ask about the GSTAT?
-              </h2>
+            
               <p className="mt-4 leading-relaxed text-slate">
                 Most questions are about which bench will hear the appeal, how it is filed, the time limit, the fee and
                 whether a small demand is worth taking to the tribunal. The answers below come from Sections 109 and 112
@@ -637,11 +661,7 @@ export default function GstLitigationPage() {
                 ))}
               </div>
               <p className="mt-4 rounded-cards border border-royal-violet/20 bg-lilac-mist p-5 text-sm leading-relaxed text-obsidian">
-                <strong>Our take:</strong> ITC mismatch notices are, in our
-                experience, the most common trigger for a GST
-                show-cause notice among Chennai SMEs and traders, usually
-                because a supplier filed their return late or incorrectly,
-                not because of anything the recipient business did wrong.
+                <strong>Our take:</strong> In our experience, ITC mismatch is a frequent reason a business receives a GST show-cause notice, usually because a supplier filed their return late or incorrectly, not because of anything the recipient business did wrong.
                 The fix is rarely &ldquo;pay the demand&rdquo; it&apos;s proving the
                 mismatch sits with the supplier&apos;s filing, which requires
                 pulling GSTR-2B history and correspondence, not just
@@ -699,11 +719,7 @@ export default function GstLitigationPage() {
                 Why does a Chennai-based CA matter in GST litigation?
               </h2>
               <p className="mt-4 leading-relaxed text-slate">
-                Much of the visible online content on GST litigation is written for a
-                national audience. A Chennai-based CA firm works with the procedures of
-                the Chennai GST Commissionerates and the Tamil Nadu appellate authorities
-                regularly, and is close enough to meet you in person while a reply or
-                appeal is being prepared.
+                Notices and orders in Tamil Nadu come from the Chennai Central GST commissionerates or the State Commercial Taxes Department, and the office named on yours decides where replies and hearings happen. A Chennai-based firm can meet you in person at its Anna Nagar office while a reply or appeal is being prepared.
               </p>
             </div>
 
@@ -737,8 +753,7 @@ export default function GstLitigationPage() {
             <div className="rounded-cards border border-carbon bg-royal-violet p-8">
               <h3 className="text-lg font-medium text-white">Received a GST notice?</h3>
               <p className="mt-2 text-sm text-white">
-                Reply deadlines are strict and non-negotiable. Send us the notice and
-                we&apos;ll assess your response window and options as a priority.
+                Check the reply date on your notice first. Send us the notice and we&apos;ll look at your response window and options.
               </p>
               <Link
                 href="/contact"

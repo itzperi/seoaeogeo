@@ -85,7 +85,7 @@ export default function Page() {
       ]}
       subServicesHeading="What do we handle for Madurai and southern Tamil Nadu businesses?"
       subServices={[
-        { name: "Show-cause notice replies", text: "Replies to DRC-01 notices under Sections 73, 74 or 74A, with a reconciliation that explains every figure the department relies on." },
+        { name: "Show-cause notice replies", text: "Replies in DRC-06 to show-cause notices under Sections 73, 74 or 74A, with a reconciliation that explains every figure the department relies on." },
         { name: "Data-mismatch notices", text: "Replies to ASMT-10 and similar notices built on comparisons of GSTR-1, GSTR-3B, e-way bills and income-tax data." },
         { name: "Registration matters", text: "Replies to REG-17 notices and applications to revoke cancelled registrations, including appeals where revocation is refused." },
         { name: "First appeals (APL-01)", text: "Grounds of appeal, pre-deposit computation and representation before the Appellate Authority." },

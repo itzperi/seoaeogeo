@@ -97,7 +97,7 @@ export default function Page() {
         { name: "Detention appeals", text: "APL-01 appeals against Section 129 penalty orders, including challenges to unreasoned orders and penalties for clerical errors." },
         { name: "GTA and transport tax", text: "Positions on forward and reverse charge, the annual GTA declaration, and lorry hiring arrangements." },
         { name: "ITC denial defence", text: "Replies where credit is denied because steel, scrap or other suppliers were found non-existent." },
-        { name: "Show-cause notices", text: "Replies to DRC-01 notices under Sections 73, 74 or 74A, including classification and rate disputes." },
+        { name: "Show-cause notices", text: "Replies in DRC-06 to show-cause notices under Sections 73, 74 or 74A, including classification and rate disputes." },
         { name: "GSTAT appeals", text: "Second appeals in APL-05 where the first appeal is unsuccessful." },
       ]}
       howTo={{

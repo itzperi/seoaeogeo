@@ -6,9 +6,9 @@ export type GlossaryTerm = { term: string; meaning: string; source: { label: str
 export const GLOSSARY: Record<string, GlossaryTerm> = {
   "DRC-01": {
     term: "DRC-01",
-    meaning: "The GST portal summary of a demand: the tax, interest and penalty a proposed show cause notice would confirm.",
-    source: { label: "GST portal: notices and orders guide", href: "https://tutorial.gst.gov.in/userguide/taxpayersdashboard/View_Notices_and_Demand_Orders.htm" },
-    updated: "2026-10-24",
+    meaning: "The summary, shown on the GST portal, of a show cause notice issued under Section 73, 74 or 74A (Rule 142(1)). You reply in DRC-06.",
+    source: { label: "CBIC: Rule 142, CGST Rules", href: "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter18/rule142_v1.00.html" },
+    updated: "2026-11-30",
   },
   "ASMT-10": {
     term: "ASMT-10",

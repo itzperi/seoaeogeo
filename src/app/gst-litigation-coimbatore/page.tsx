@@ -85,7 +85,7 @@ export default function Page() {
       ]}
       subServicesHeading="What do we handle for Coimbatore manufacturers?"
       subServices={[
-        { name: "Show-cause notice replies", text: "Replies to DRC-01 notices under Sections 73, 74 or 74A, built on an invoice-level reconciliation of the disputed period rather than general submissions." },
+        { name: "Show-cause notice replies", text: "Replies in DRC-06 to show-cause notices under Sections 73, 74 or 74A, built on an invoice-level reconciliation of the disputed period rather than general submissions." },
         { name: "Scrutiny and audit support", text: "Responses to ASMT-10 scrutiny notices and departmental audit observations, before they turn into a formal demand." },
         { name: "First appeals (APL-01)", text: "Grounds of appeal, statement of facts, pre-deposit computation and representation before the Appellate Authority." },
         { name: "GSTAT appeals (APL-05)", text: "Appeals to the GST Appellate Tribunal, including preparation for hearings at the Coimbatore bench when the portal assigns it." },

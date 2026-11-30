@@ -88,7 +88,7 @@ const HOME_FAQS = [
   {
     question: "Do you handle GST litigation and notice replies?",
     answer:
-      "Yes. We represent clients in GST show-cause notice replies, departmental audits, appeals before the Appellate Authority, and GST Appellate Tribunal (GSTAT) proceedings. See our dedicated GST litigation page for details.",
+      "Yes. We prepare replies to GST show-cause notices and appeals before the Appellate Authority, and assist in departmental audits and GST Appellate Tribunal (GSTAT) proceedings. A practising CA can appear in these forums under Section 116 of the CGST Act. See our dedicated GST litigation page for details.",
   },
   {
     question: "Where is your office located?",

@@ -88,7 +88,7 @@ export default function Page() {
       <p className="mt-4 max-w-2xl leading-relaxed text-slate">
         The requirement comes from Section 397(3)(d) of the Income-tax Act, 2025 (earlier Section 195(6)), which asks anyone
         paying a non-resident to report the payment, and Rule 220 of the Income-tax Rules, 2026. Which part you file depends
-        on taxability and the amount.
+        on taxability and the amount. Official guides: <a href="https://www.incometax.gov.in/iec/foportal/newformpage/forms/form145-UM" target="_blank" rel="noopener noreferrer" className={linkClass}>Form 145 user manual</a> and <a href="https://www.incometax.gov.in/iec/foportal/newformpage/forms/form146-UM" target="_blank" rel="noopener noreferrer" className={linkClass}>Form 146 user manual</a> (incometax.gov.in).
       </p>
       <div className="mt-6 max-w-3xl overflow-x-auto rounded-cards border border-ash">
         <table className="w-full text-left text-sm">
