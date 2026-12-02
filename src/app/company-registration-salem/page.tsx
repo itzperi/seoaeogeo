@@ -4,9 +4,9 @@ import ServicePageTemplate from "@/components/ServicePageTemplate";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Private Limited Company Registration in Salem | CA" },
+  title: { absolute: "Company Registration in Salem | Online from Chennai" },
   description:
-    "Company registration in Salem for sago, textile, silk and steel-linked businesses, handled online from our Chennai office: SPICe+, ROC Coimbatore, GST, Udyam.",
+    "Company registration in Salem for sago, textile, silk and steel-linked businesses, handled online from our Anna Nagar, Chennai office: SPICe+, ROC Coimbatore.",
   alternates: { canonical: "/company-registration-salem" },
   openGraph: {
     images: [{ url: "/opengraph-image", width: 1200, height: 630 }],

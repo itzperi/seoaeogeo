@@ -4,9 +4,9 @@ import ServicePageTemplate from "@/components/ServicePageTemplate";
 import { BOOKING_LINK, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Private Limited Company Registration in Kanchipuram | CA" },
+  title: { absolute: "Company Registration in Kanchipuram | Online from Chennai" },
   description:
-    "Pvt Ltd company registration in Kanchipuram for Sriperumbudur and Oragadam suppliers and silk businesses, handled online from Anna Nagar: SPICe+, ROC, GST.",
+    "Pvt Ltd company registration in Kanchipuram for Sriperumbudur and Oragadam suppliers and silk businesses, handled online from our Anna Nagar, Chennai office.",
   alternates: { canonical: "/company-registration-kanchipuram" },
   openGraph: {
     images: [{ url: "/opengraph-image", width: 1200, height: 630 }],

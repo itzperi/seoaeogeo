@@ -4,9 +4,9 @@ import ServicePageTemplate from "@/components/ServicePageTemplate";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Private Limited Company Registration in Hosur | CA" },
+  title: { absolute: "Company Registration in Hosur | Online from Chennai" },
   description:
-    "Company registration in Hosur for auto-component, electronics and SIPCOT units, handled online from our Chennai office: SPICe+, ROC Coimbatore, GST and Udyam.",
+    "Company registration in Hosur for auto-component, electronics and SIPCOT units, handled online from our Anna Nagar, Chennai office: SPICe+, ROC Coimbatore.",
   alternates: { canonical: "/company-registration-hosur" },
   openGraph: {
     images: [{ url: "/opengraph-image", width: 1200, height: 630 }],

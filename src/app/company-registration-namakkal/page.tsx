@@ -4,9 +4,9 @@ import ServicePageTemplate from "@/components/ServicePageTemplate";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Private Limited Company Registration in Namakkal | CA" },
+  title: { absolute: "Company Registration in Namakkal | Online from Chennai" },
   description:
-    "Private limited company registration in Namakkal for poultry and egg firms, lorry body builders and transport operators, done online from Anna Nagar, Chennai.",
+    "Private limited company registration in Namakkal for poultry and egg firms, lorry body builders and sago units, done online from our Anna Nagar, Chennai office.",
   alternates: { canonical: "/company-registration-namakkal" },
   openGraph: {
     images: [{ url: "/opengraph-image", width: 1200, height: 630 }],
@@ -126,6 +126,16 @@ export default function Page() {
           answer:
             "No. Incorporation, digital signatures and GST registration are all online, and every form is signed with your DSC. Namakkal clients work with us by video call, email or WhatsApp and can courier originals if they prefer. You only need to visit your bank in Namakkal to open the company's current account.",
         },
+        {
+          question: "Does a Namakkal egg trading company need an FSSAI licence?",
+          answer:
+            "Yes. Eggs are a food article, so a company that trades, stores, grades or packs eggs needs FSSAI registration or a licence, depending on its turnover and capacity, issued in the company's own name. A licence held by the old proprietorship does not pass to the new company automatically, so we apply afresh after incorporation.",
+        },
+        {
+          question: "Can a Kolli Hills farmer group use a producer company to market its crop?",
+          answer:
+            "Yes. The Kollimalai Collective Farming Farmer Producer Company Limited is already the applicant for the Kollimalai Palappazham and Annasipazham GI applications. A producer company needs at least ten individual producers or two producer institutions as members, and is registered with the ROC through the same MCA process.",
+        },
       ]}
       relatedSlugs={["private-limited-company-incorporation-chennai", "llp-registration-chennai", "opc-registration-chennai", "gst-registration-chennai", "msme-udyam-registration-chennai", "annual-compliance-package"]}
       relatedPosts={["roc-chennai-vs-roc-coimbatore", "private-limited-vs-llp-chennai-startups", "spice-plus-incorporation-explained", "post-incorporation-compliance-checklist"]}
@@ -157,6 +167,30 @@ export default function Page() {
           </tbody>
         </table>
       </div>
+
+      <h2 className="mt-14 text-2xl text-obsidian">What does Namakkal&apos;s statistical handbook say about local business?</h2>
+      <p className="mt-4 max-w-3xl leading-relaxed text-slate">
+        Namakkal district was carved out of Salem district and has functioned since 1 January 1997. It has eight taluks: Namakkal,
+        Rasipuram, Tiruchengode, Paramathi Velur, Kolli Hills, Sendamangalam, Komarapalayam and Mohanur. The District Statistical
+        Handbook 2023-24 says the town is known as Transport City and Egg City because of its lorry body building units and egg
+        production, and that poultry, lorry transport and related businesses drive its economy. It describes the area as
+        India&apos;s second biggest egg producing region and notes that tapioca is a main crop, which is why Namakkal has sago
+        factories. The District Industries Centre&apos;s activity list in the same handbook includes borewell and rig work,
+        transport body building, food processing, and powerloom, warping, dyeing and yarn twisting.
+      </p>
+      <ul className="mt-4 max-w-3xl space-y-3 text-slate">
+        <li>• <strong className="text-obsidian">Namakkal Makkal Pattirangal:</strong> a registered geographical indication in the handicraft class, applied for by the Namakkal Stone Products Manufacturers Association with the MSME Technology Development Centre.</li>
+        <li>• <strong className="text-obsidian">Kolli Hills products:</strong> GI applications for Kolli Hills Pepper (by the Tamil Nadu State Agricultural Marketing Board) and for Kollimalai Palappazham and Kollimalai Annasipazham (by the Kollimalai Collective Farming Farmer Producer Company Limited) are at pre-examination stage, so none of these names is registered yet.</li>
+      </ul>
+      <p className="mt-4 max-w-3xl leading-relaxed text-slate">
+        At registration, an egg trading or packing company needs FSSAI registration or a licence and GST in its own name. Rig and
+        body building firms usually move vehicles and machinery into the new company, so the RTO transfer and insurance follow
+        incorporation. Sago and food processing units start with FSSAI, GST and Udyam, and a Kolli Hills grower group can use a
+        producer company to market its crop.
+      </p>
+      <p className="mt-4 max-w-3xl leading-relaxed text-slate">
+        Sources: <a href="https://namakkal.nic.in/about-district/" target="_blank" rel="noopener noreferrer" className={LINK}>Namakkal district administration</a>, <a href="https://namakkal.nic.in/document-category/statistical-report/" target="_blank" rel="noopener noreferrer" className={LINK}>District Statistical Handbook 2023-24</a> and the <a href="https://search.ipindia.gov.in/GIRPublicSearch/" target="_blank" rel="noopener noreferrer" className={LINK}>GI Registry</a>.
+      </p>
 
       <h2 className="mt-14 text-2xl text-obsidian">How do we serve Namakkal clients from Chennai?</h2>
       <p className="mt-4 max-w-3xl leading-relaxed text-slate">

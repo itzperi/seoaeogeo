@@ -4,9 +4,9 @@ import ServicePageTemplate from "@/components/ServicePageTemplate";
 import { BOOKING_LINK, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Private Limited Company Registration in Thoothukudi | CA" },
+  title: { absolute: "Company Registration in Thoothukudi | Online from Chennai" },
   description:
-    "Company registration in Thoothukudi for port, logistics, salt and trading firms, done online from our Chennai office: SPICe+, ROC Chennai, IEC, GST and Udyam.",
+    "Company registration in Thoothukudi for port, logistics, salt and trading firms, done online from our Anna Nagar, Chennai office: SPICe+, ROC Chennai, IEC.",
   alternates: { canonical: "/company-registration-thoothukudi" },
   openGraph: {
     images: [{ url: "/opengraph-image", width: 1200, height: 630 }],

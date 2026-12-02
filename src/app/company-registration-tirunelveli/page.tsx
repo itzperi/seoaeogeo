@@ -4,9 +4,9 @@ import ServicePageTemplate from "@/components/ServicePageTemplate";
 import { BOOKING_LINK, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Private Limited Company Registration in Tirunelveli | CA" },
+  title: { absolute: "Company Registration in Tirunelveli | Online from Chennai" },
   description:
-    "Company registration in Tirunelveli for wind-energy service, agro and trading firms, handled online from our Chennai office: SPICe+, ROC Chennai, GST.",
+    "Company registration in Tirunelveli for wind-energy service, agro and trading firms, handled online from our Anna Nagar, Chennai office: SPICe+, ROC Chennai.",
   alternates: { canonical: "/company-registration-tirunelveli" },
   openGraph: {
     images: [{ url: "/opengraph-image", width: 1200, height: 630 }],

@@ -4,9 +4,9 @@ import ServicePageTemplate from "@/components/ServicePageTemplate";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Private Limited Company Registration in Karur | CA" },
+  title: { absolute: "Company Registration in Karur | Online from Chennai" },
   description:
-    "Private limited company registration in Karur for home textile exporters, bus body builders and finance firms, done online from Anna Nagar: SPICe+ and ROC.",
+    "Private limited company registration in Karur for home textile, mosquito net and bus body businesses, done online from our Anna Nagar, Chennai office.",
   alternates: { canonical: "/company-registration-karur" },
   openGraph: {
     images: [{ url: "/opengraph-image", width: 1200, height: 630 }],
@@ -126,6 +126,16 @@ export default function Page() {
           answer:
             "No. Incorporation, digital signatures, GST and IEC are all online, and every form is signed with your DSC. Karur founders work with us by video call and email and can courier originals if they prefer. You only need to visit your bank in Karur to open the company's current account.",
         },
+        {
+          question: "Can our mosquito net unit use the Karur GI name now?",
+          answer:
+            "Not yet. The GI Registry lists Karur Parampariya Poochikolli Marundhu Illa Kosuvalai as a new application filed by mosquito net manufacturers' associations, not as a registered GI. Until it is registered, no one holds exclusive rights to the name. Once registered, makers who want to use it will need to apply as authorised users.",
+        },
+        {
+          question: "We supply TNPL or the cement plants near Karur. Does incorporating change our vendor registration?",
+          answer:
+            "Yes. A new company is a separate legal person, so the vendor code, GST registration and Udyam of the old firm do not carry over. After incorporation the company registers for GST and Udyam in its own name and applies for vendor approval again. We plan the switch-over date so invoices move cleanly.",
+        },
       ]}
       relatedSlugs={["private-limited-company-incorporation-chennai", "llp-registration-chennai", "opc-registration-chennai", "gst-registration-chennai", "msme-udyam-registration-chennai", "annual-compliance-package"]}
       relatedPosts={["private-limited-vs-llp-chennai-startups", "spice-plus-incorporation-explained", "lut-for-exporters", "post-incorporation-compliance-checklist"]}
@@ -156,6 +166,25 @@ export default function Page() {
           </tbody>
         </table>
       </div>
+
+      <h2 className="mt-14 text-2xl text-obsidian">What does Karur&apos;s district record say about its industry?</h2>
+      <p className="mt-4 max-w-3xl leading-relaxed text-slate">
+        Karur district was formed on 25 July 1996 by bifurcating Tiruchirappalli district. It has two revenue divisions, Karur
+        and Kulithalai, and seven taluks: Karur, Aravakurichi, Manmangalam, Pugalur, Kulithalai, Krishnarayapuram and Kadavur. The
+        district administration describes Karur as a city known for the production and export of handlooms, textiles and
+        mosquito nets, and for bus body building. It names TNPL&apos;s cement factory at Kagithapuram, the Chettinad Cement
+        factory at Puliyur and the Cheran Cements factory, lists granite deposits at Thogamalai and K. Pitchampatty, and has a
+        town panchayat called TNPL Pugalur. The same page puts Karur about 410 km from Chennai, which is why we do the work online
+        rather than ask you to travel.
+      </p>
+      <ul className="mt-4 max-w-3xl space-y-3 text-slate">
+        <li>• <strong className="text-obsidian">Mosquito net makers:</strong> a geographical indication application for Karur Parampariya Poochikolli Marundhu Illa Kosuvalai, the traditional insecticide-free mosquito net, has been filed by warp knitted mosquito net manufacturers&apos; associations with the Patent Information Centre of the Tamil Nadu State Council for Science and Technology. The GI Registry shows it as a new application, not a registered GI.</li>
+        <li>• <strong className="text-obsidian">Home textile and handloom exporters:</strong> the IEC, GST registration, LUT and the bank&apos;s AD code registration with customs should all carry the same company name and address from the first shipment.</li>
+        <li>• <strong className="text-obsidian">Suppliers to TNPL and the cement plants:</strong> a micro or small supplier with Udyam registration can rely on the 45-day payment rule in the MSMED Act, 2006, which matters when a large buyer pays on long credit.</li>
+      </ul>
+      <p className="mt-4 max-w-3xl leading-relaxed text-slate">
+        Sources: <a href="https://karur.nic.in/about-district/" target="_blank" rel="noopener noreferrer" className={LINK}>Karur district administration</a> and the <a href="https://search.ipindia.gov.in/GIRPublicSearch/" target="_blank" rel="noopener noreferrer" className={LINK}>GI Registry</a>.
+      </p>
 
       <h2 className="mt-14 text-2xl text-obsidian">How do we serve Karur clients from Chennai?</h2>
       <p className="mt-4 max-w-3xl leading-relaxed text-slate">

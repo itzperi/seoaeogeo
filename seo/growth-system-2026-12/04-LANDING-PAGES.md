@@ -622,4 +622,243 @@ The top service pages by 3-month impressions in `Pages.csv` (blog posts, `/conta
   1. Put both old and new form numbers in the title (searchers still type "15CA 15CB"); the current title has only the old names.
   2. Add a business-remittance H2 (vendor payments abroad), which the page omits though the law covers it.
   3. Add a worked "Illustration" remittance and the bank-documents table; lift to about 2,000 words.
+### O23. `/income-tax-return-filing-chennai` (existing)
+- **GSC:** 98 / 1 / 26.2. Queries: it filing in chennai (13, 40.6), income tax filing in chennai (9, 44.3), itr filing in chennai (4, 30.0), income tax return for nri (13, 19.7, belongs to NRI pages).
+- **Primary keyword:** ITR filing in Chennai
+- **Secondary:** income tax filing in chennai; it filing in chennai; belated return; updated return; ais mismatch
+- **Intent:** transactional, seasonal (June to December)
+- **Persona:** salaried person with capital gains or rent, professional, proprietor; families with several returns
+- **Title:** ITR Filing in Chennai: Income Tax Returns by a CA Firm
+- **Meta:** Income tax return filing in Chennai for salaried people, professionals and businesses: the right ITR form, AIS checks, due dates for tax year 2026-27, refunds.
+- **H1:** Income Tax Return (ITR) Filing in Chennai
+- **H2s:** Who must file a return, and which law applies this year? / Which ITR form should you use? / When are returns due for FY 2025-26 and tax year 2026-27? / Why reconcile AIS and Form 26AS before filing? / Old or new tax regime: how do you decide? / What if you missed the due date or made a mistake? / Why are refunds delayed? / What documents should you send?
+- **H3s:** Salaried; capital gains; rent; business and profession; belated and updated returns; advance tax interest (sections 423 to 425)
+- **FAQs (9, trimmed from 11):** What is the due date for filing? / Which ITR form should I use? / What happens if I file late? / Can you file returns for past years I missed? / Why did I get an AIS or 26AS mismatch notice? / How long does a refund take? / Do you file for NRIs abroad? / Does my business need a tax audit first? / Can you plan tax through the year, not only file?
+- **Links in:** `/direct-tax`, `/`, `/chartered-accountant-anna-nagar-chennai`, `/blog/advance-tax-deadlines`, `/blog/safe-cash-deposit-limit`, Brief B31 guide, redirect target of the old regime and 26AS posts
+- **Links out:** `/income-tax-notice-reply-chennai`, `/tax-audit-chennai`, `/nri-tax-services`, `/income-tax-consultant-for-hni-chennai`, `/blog/advance-tax-deadlines`, `/blog/income-tax-act-2025-section-mapping`
+- **External (3):** incometax.gov.in (e-filing and ITR forms); incometaxindia.gov.in (Income-tax Act, 2025 text); incometax.gov.in (AIS)
+- **CTA:** "Send your return details on WhatsApp" / "Call +91 72001 49711" / "Visit the Anna Nagar office"
+- **WhatsApp prefill:** Hi C S Rushil & Co., I'm interested in Income Tax Return Filing. / Income types (salary, rent, capital gains, business): / Tax year: / Resident or NRI: / Any notice or pending return (yes/no): / (Sent from csrushil.com/income-tax-return-filing-chennai)
+- **Word target:** 2,800 to 3,200
+- **Schema:** S, F, B, W
+- **3 biggest changes vs current page:**
+  1. Put "ITR filing" in the title and H1 (the title now ends in the brand) for the three Chennai filing queries at 30 to 44.
+  2. Turn "Filing from Chennai or from abroad" into a question H2 and hand NRI detail to `/nri-tax-services` so the two pages stop sharing intent.
+  3. Add the income-type prefill; trim FAQs from 11 to 9 and drop the GST cross-sell FAQ.
+
+### O24. `/direct-tax` (existing)
+- **GSC:** 109 / 2 / 23.4; also receives 301s from four retired income-tax locality pages. Queries: tax consultant in chennai (7, 21.0), tax consultant near me (3, 5.3), income tax tribunal chennai (3, 11.0).
+- **Primary keyword:** tax consultant in Chennai
+- **Secondary:** income tax consultant chennai; tax consultant near me; income tax tribunal chennai; tax planning chennai
+- **Intent:** commercial
+- **Persona:** individual or business owner looking for a year-round tax adviser rather than one filing
+- **Title:** Tax Consultant in Chennai | Income Tax, TDS & NRI Tax (keep, 53)
+- **Meta:** keep (151).
+- **H1:** Tax Consultants in Chennai: Income Tax, TDS and NRI Tax (keep)
+- **H2s:** What does a tax consultant in Chennai handle? / Which income tax services cover which need? / What are the key tax dates in a year? / How do the 1961 and 2025 Acts both apply now? / Who needs advance tax, and how is interest avoided? / Which NRIs need Indian tax help? / What happens if you receive a notice or need to appeal?
+- **H3s:** Filing; planning; TDS; tax audit; notices; appeals (Form 99 under section 358(3)); NRI tax
+- **FAQs (9, trimmed from 14):** When is the filing deadline? / What changed with the Income-tax Act, 2025? / What if I receive a scrutiny notice? / Do you help NRIs? / Can I meet a consultant in person in Anna Nagar? / Who pays advance tax? / When does a business need a tax audit? / How is a long-term gain on an old house taxed now? / How do you quote for year-round advice?
+- **Links in:** `/`, `/income-tax-return-filing-chennai`, the four redirected locality URLs, `/chartered-accountant-anna-nagar-chennai`
+- **Links out:** `/income-tax-return-filing-chennai`, `/income-tax-notice-reply-chennai`, `/income-tax-assessment-appeals-chennai`, `/tds-return-filing-chennai`, `/tax-audit-chennai`, `/nri-tax-services`, `/income-tax-consultant-for-hni-chennai`
+- **External (3):** incometaxindia.gov.in (Act and rules); incometax.gov.in (e-filing); itat.gov.in (Chennai benches) [VERIFY]
+- **CTA:** "Send your tax question on WhatsApp" / "Call +91 72001 49711" / "Visit the Anna Nagar office"
+- **WhatsApp prefill:** Hi C S Rushil & Co., I'm interested in income tax advice. / Individual or business: / What you need (filing, planning, notice, appeal, TDS): / Tax year concerned: / Any deadline or hearing date: / (Sent from csrushil.com/direct-tax)
+- **Word target:** 2,400 to 2,800
+- **Schema:** S, F, B, W
+- **3 biggest changes vs current page:**
+  1. The page links out to nine `/income-tax-consultant-<city>` pages; keep or drop that list after the owner's O-CITY decision, since those pages are the likely bulk of unindexed URLs.
+  2. Trim FAQs from 14 to 9 and add the "how do you quote" FAQ (fee-free answer: scope, records, deadlines).
+  3. Add a short "Where are our income tax clients?" replacement that names the four Chennai localities whose pages now redirect here, in one factual sentence, so the redirect targets still answer those searches.
+
+### O25. `/income-tax-notice-reply-chennai` (existing)
+- **GSC:** 74 / 3 / 12.9. Queries: income tax notice reply (5, 32.0), why income tax notices issued (blog, 5, 9.6).
+- **Primary keyword:** income tax notice reply Chennai
+- **Secondary:** 143(1) intimation reply; scrutiny notice reply; 148A reassessment reply; ais mismatch notice; faceless assessment
+- **Intent:** transactional, urgent
+- **Persona:** salaried person, NRI or business owner holding a notice with a response date
+- **Title:** Income Tax Notice Reply in Chennai: 143(1), 148A, Scrutiny
+- **Meta:** Replies to income tax notices from Chennai: 143(1) intimations, defective returns, 142(1), scrutiny under 143(2) or 270(8), reassessment under 148A or 281.
+- **H1:** Income Tax Notice Reply and Scrutiny Support in Chennai (keep wording)
+- **H2s:** What should you do first when a notice arrives? / Which section is your notice, under the 1961 or the 2025 Act? / How do you answer a 143(1) intimation? / How does faceless scrutiny work? / How do you reply to a reassessment notice? / What if your refund was adjusted against an old demand? / What documents should you keep ready? / Can an NRI reply from abroad? / What happens after an adverse order?
+- **H3s:** 139(9); 142(1); 143(2) / 270(8); 148A / 281; 245; 270A / 439 penalty; rectification; appeal
+- **FAQs (9):** How do I know a notice is genuine? / 143(1) or 143(2): what is the difference? / Does the 2025 Act change how I reply to an old notice? / What is faceless assessment? / What if I ignore a scrutiny notice? / Can I challenge a refund adjustment? / How long do I have to appeal? / Do NRIs get notices too? / Can I reply myself?
+- **Links in:** `/direct-tax`, `/income-tax-return-filing-chennai`, `/nri-tax-services`, `/blog/why-income-tax-notices-issued`, `/blog/safe-cash-deposit-limit`, `/gst-notice-reply-chennai`
+- **Links out:** `/income-tax-assessment-appeals-chennai`, `/income-tax-return-filing-chennai`, `/income-tax-consultant-for-hni-chennai`, `/nri-tax-services`, `/blog/income-tax-act-2025-section-mapping`
+- **External (3):** incometax.gov.in (e-Proceedings and notice authentication); incometaxindia.gov.in (Act text); incometaxindia.gov.in (faceless assessment scheme) [VERIFY current notification]
+- **CTA:** "Send the notice details on WhatsApp" / "Call +91 72001 49711" / "Book a 15-minute call"
+- **WhatsApp prefill:** Hi C S Rushil & Co., I'm interested in an income tax notice reply. / Section printed on the notice: / Tax year it relates to: / Response due date: / Individual, NRI or business: / (Sent from csrushil.com/income-tax-notice-reply-chennai)
+- **Word target:** 3,000 to 3,400 (now about 3,250 with 18 H2s; restructure, not extend)
+- **Schema:** S, F, B, W
+- **3 biggest changes vs current page:**
+  1. Show the 2025 Act number next to every 1961 number already mapped (270(8), 281, 411(12), 439); the page explains the old numbers only.
+  2. Merge 18 H2s into 9 with H3s per section, so the first screen answers "what to do first".
+  3. Add the notice prefill (section, year, due date); it decides urgency on the first reply.
+
+### O26. `/gst-registration-chennai` (existing)
+- **GSC:** 332 / 4 / 30.6. Queries: gst registration in chennai (104, 36.4), gst registration fees by ca (14, 14.8), gst registration fees in chennai (14, 69.3), online gst registration in tamil nadu (9, 62.8), gst registration online in chennai (7, 67.3).
+- **Primary keyword:** GST registration in Chennai
+- **Secondary:** online gst registration tamil nadu; gst registration documents; gst registration query reply; voluntary gst registration
+- **Intent:** transactional
+- **Persona:** new proprietor, startup or seller crossing the threshold or selling online
+- **Title:** GST Registration in Chennai | CA Firm in Anna Nagar (keep, 51)
+- **Meta:** Apply for GST registration in Chennai with a CA firm in Anna Nagar: eligibility check, documents, ARN tracking and replies to officer queries in REG-04.
+- **H1:** GST Registration in Chennai (keep)
+- **H2s:** Who needs GST registration in Tamil Nadu? / Should you register voluntarily below the threshold? / Which documents do you need? / How long does registration take? / Why do officers raise queries, and how are they answered? / What happens after you get a GSTIN? / How is the work quoted?
+- **H3s:** Threshold for goods and services in Tamil Nadu [VERIFY on gst.gov.in]; e-commerce sellers; Aadhaar authentication; REG-03 and REG-04
+- **FAQs (9):** What is the turnover limit in Tamil Nadu? / Can I register voluntarily? / What documents are needed? / How long does it take? / Why do officers raise queries? / What returns follow? / Is there a government fee for GST registration? (No government fee) / Do I need the company registered first? / What if I already have a notice?
+- **Links in:** `/company-registration-chennai`, `/private-limited-company-incorporation-chennai`, `/proprietorship-registration-chennai`, `/blog/gst-registration-after-company-incorporation`, `/blog/gst-threshold-is-a-trigger`, Brief B33 guide
+- **Links out:** `/gst-return-filing-chennai`, `/gst-notice-reply-chennai`, `/goods-and-services-tax`, `/gst-return-filing-for-ecommerce-sellers`, `/blog/gst-threshold-is-a-trigger`
+- **External (3):** gst.gov.in (new registration); cbic-gst.gov.in (CGST Act section 22 and rules); tnvat / ctd.tn.gov.in (Tamil Nadu Commercial Taxes) [VERIFY URL]
+- **CTA:** "Send your GST details on WhatsApp" / "Call +91 72001 49711" / "Visit the Anna Nagar office"
+- **WhatsApp prefill:** Hi C S Rushil & Co., I'm interested in GST Registration. / Business type (proprietor, firm, company): / Goods, services or both: / Selling online or across states (yes/no): / Expected yearly turnover: / Place of business owned or rented: / (Sent from csrushil.com/gst-registration-chennai)
+- **Word target:** 2,000 to 2,400 (now about 1,400)
+- **Schema:** S, F, B, W
+- **3 biggest changes vs current page:**
+  1. Remove "Free consultation" from the meta description and "free 15-minute consultation" from the body (rule 5; this is the only service page with the word in its meta).
+  2. Replace the sub-service line "Free consultation." and the "best way to avoid delays" phrase with factual wording.
+  3. Answer the fee queries (28 impressions) with "there is no government fee for GST registration", cited to gst.gov.in, never the firm's fee.
+
+### O27. `/gst-return-filing-chennai` (existing)
+- **GSC:** 129 / 1 / 8.5. Queries: gst return filing in chennai (41, 11.8), gst filing chennai (3, 42.0), gst late fee calculator (8, 19.6), gst interest calculator (8, 18.3), late fee calculator for gstr 3b (5, 23.0).
+- **Primary keyword:** GST return filing in Chennai
+- **Secondary:** gstr-1 gstr-3b filing; gstr-3b late fee; qrmp scheme; gstr-9 filing; gstr-2b reconciliation
+- **Intent:** transactional, recurring
+- **Persona:** small business or professional with monthly or quarterly GST returns
+- **Title:** GST Return Filing in Chennai: GSTR-1, 3B and 9
+- **Meta:** GST return filing in Chennai: GSTR-1, GSTR-3B, QRMP, CMP-08, GSTR-4 and GSTR-9, with GSTR-2B reconciliation before each filing. Due dates and late fees.
+- **H1:** GST Return Filing in Chennai (keep)
+- **H2s:** Which GST returns does your business file, and when? / What does reconciliation with GSTR-2B involve? / What happens if a return is late? / How are late fee and interest worked out? / Who can use QRMP? / Is GSTR-9 compulsory for you? / What if you are already behind or holding a notice?
+- **H3s:** Monthly; quarterly (QRMP and IFF); composition (CMP-08, GSTR-4); annual (GSTR-9, 9C); late fee calculator
+- **FAQs (8):** What are the due dates for a monthly filer? / Who can opt for QRMP? / What is the GSTR-3B late fee? / Is GSTR-9 compulsory? / Can I file an old missed return? / Why is my ITC lower than my purchases? / What do composition taxpayers file? / What should a new shop get right before its first return?
+- **Links in:** `/gst-registration-chennai`, `/goods-and-services-tax`, all `/gst-return-filing-for-*` pages, `/tools/gst-late-fee-interest-calculator`, Brief B34 and B37 guides
+- **Links out:** `/tools/gst-late-fee-interest-calculator`, `/gst-notice-reply-chennai`, `/gst-return-filing-for-ecommerce-sellers`, `/blog/gstr9-annual-return-checklist`, `/blog/itc-mismatch-notices`
+- **External (3):** gst.gov.in (return calendar); cbic-gst.gov.in (late fee notifications); cbic-gst.gov.in (CGST Rules on returns)
+- **CTA:** "Send your GST details on WhatsApp" / "Call +91 72001 49711" / "Book a 15-minute call"
+- **WhatsApp prefill:** Hi C S Rushil & Co., I'm interested in GST Return Filing. / GSTIN state: / Monthly, quarterly or composition: / Software or how invoices are kept: / Any returns pending (how many months): / (Sent from csrushil.com/gst-return-filing-chennai)
+- **Word target:** 2,200 to 2,600 (now about 1,500)
+- **Schema:** S, F, B, W
+- **3 biggest changes vs current page:**
+  1. Turn statement headings ("GST return due dates at a glance", "Already behind on returns or holding a notice?") into answer-first question H2s.
+  2. Add the late-fee and interest H2 with the calculator link, and a watch note for the 57th GST Council late-fee recommendation (update only once CBIC notifies it).
+  3. Retitle with brand removed and "GST Return Filing" leading (41 impressions at 11.8 for the exact phrase).
+
+### O28. `/gst-notice-reply-chennai` (existing)
+- **GSC:** 297 / 5 / 6.3. Queries: gst show cause notice reply (20, 9.8), what happens after show cause notice (18, 6.3), gst notice reply (13, 19.9), gst notice response (5, 25.4), gst show cause notice time limit (2, 8.5), who can handle a gst show cause notice for a company in india (2, 11.5).
+- **Primary keyword:** GST notice reply Chennai
+- **Secondary:** gst show cause notice reply; asmt-10 reply; drc-01a reply; section 74a notice; what happens after show cause notice
+- **Intent:** transactional, urgent
+- **Persona:** Tamil Nadu business owner or finance head holding a GST notice with a date
+- **Title:** GST Notice Reply and Show Cause Notice Support in Chennai (keep, 56)
+- **Meta:** Replies to GST notices for Tamil Nadu businesses: ASMT-10, DRC-01A, DRC-01 show cause notices under sections 73, 74 and 74A, ADT-01 and RFD-08, by a CA.
+- **H1:** GST Notice Reply and Show Cause Notice Support in Chennai (keep)
+- **H2s:** Which notice is this, and how fast must you reply? / Is it from Tamil Nadu Commercial Taxes or CGST? / DRC-01A or DRC-01: what is the difference? / How do sections 73, 74 and 74A differ? / How is a reply drafted and filed? / What documents does each notice need? / What happens after the reply? / How do you spot a fake notice?
+- **H3s:** ASMT-10; DRC-01A; DRC-01; ITC mismatch (GSTR-2B vs 3B); REG-03, REG-17, RFD-08, ADT-01; extension of time; personal hearing
+- **FAQs (9):** DRC-01A or DRC-01? / How much time do I get to reply? / What if I ignore an ASMT-10? / Is a reply the same as an appeal? / State or Centre: who issues notices in Chennai? / Should I pay a DRC-01A amount or object? / What happens after a show cause notice? / Who can represent a company on a GST notice? / Can I ask for more time?
+- **Links in:** `/gst-litigation-chennai`, `/goods-and-services-tax`, `/blog/section-74a-gst-notice` (669 impressions at 4.6), `/blog/after-gst-show-cause-reply`, `/blog/gst-show-cause-notice-first-48-hours`, `/blog/asmt-10-gst-scrutiny-notice-reply`, `/blog/drc-01a-gst-intimation`
+- **Links out:** `/gst-litigation-chennai`, `/blog/section-74a-gst-notice`, `/blog/itc-mismatch-notices`, `/income-tax-notice-reply-chennai`, `/tools/gst-appeal-deadline-pre-deposit-calculator`
+- **External (3):** cbic-gst.gov.in (CGST Act sections 73, 74, 74A); gst.gov.in (notice and order search for authenticity); cbic-gst.gov.in (DIN verification) [VERIFY page]
+- **CTA:** "Send the notice details on WhatsApp" / "Call +91 72001 49711" / "Book a 15-minute call"
+- **WhatsApp prefill:** Hi C S Rushil & Co., I'm interested in a GST notice reply. / Form on the notice (ASMT-10, DRC-01A, DRC-01, other): / Issued by State or Centre: / Period covered: / Reply due date: / (Sent from csrushil.com/gst-notice-reply-chennai)
+- **Word target:** 4,000 to 4,500 (now about 4,700; tighten)
+- **Schema:** S, F, B, W
+- **3 biggest changes vs current page:**
+  1. Expand the meta (now 101 characters) to name sections 73, 74 and 74A.
+  2. Add "What happens after a show cause notice?" as an H2 and FAQ (18 impressions at 6.3) and the representation FAQ; raise FAQs from 7 to 9.
+  3. Reword "Guaranteed outcomes or fixed timelines" in the not-included list to "We do not promise outcomes or fixed timelines" (rule 5). Decide the pending merge of the 48-hours post (owner) before adding more notice guides.
+
+### O29. `/gst-litigation-chennai` (existing)
+- **GSC:** 435 / 9 / 7.6. Queries: gst appellate tribunal chennai (13, 8.5), gst tribunal chennai (12, 9.5), gst appeal in coimbatore (9, 18.0), gstat chennai (5, 13.0).
+- **Primary keyword:** GST litigation and appeals in Chennai
+- **Secondary:** gst appellate tribunal chennai; gstat chennai bench; gst appeal pre-deposit; gst first appeal time limit
+- **Intent:** transactional, high value
+- **Persona:** Tamil Nadu company or trader facing an adverse GST order
+- **Title:** GST Litigation and GSTAT Appeals in Chennai
+- **Meta:** GST show cause adjudication, first appeals and GSTAT appeals for Tamil Nadu businesses: time limits, pre-deposits, documents and representation by a CA.
+- **H1:** GST Litigation and Appeals in Chennai (keep)
+- **H2s:** What does GST litigation cover, stage by stage? / Which Chennai offices and forums hear your case? / What are the appeal time limits and pre-deposits? / Where does the GSTAT sit for Tamil Nadu? / How is an appeal filed online? / What documents does an appeal need? / Can a chartered accountant represent you? / What disputes are common in Tamil Nadu?
+- **H3s:** Adjudication; first appeal; GSTAT State Bench; High Court (advocate); pre-deposit calculator
+- **FAQs (9, trimmed from 13):** Which GSTAT benches are listed for Tamil Nadu? / How is a GSTAT appeal filed? / What is the time limit? / What fee is payable? / Can a CA represent me? / What pre-deposit is needed? / How long does an appeal take? / What should I do on receiving a show cause notice? / Which appeals go to the Principal Bench?
+- **Links in:** `/gst-notice-reply-chennai`, `/goods-and-services-tax`, the six Tamil Nadu GST litigation city pages, `/blog/gst-appellate-tribunal-gstat-explained`, `/blog/eway-bill-detention-section-129-appeal`
+- **Links out:** `/gst-notice-reply-chennai`, `/tools/gst-appeal-deadline-pre-deposit-calculator`, `/blog/gst-appellate-tribunal-gstat-explained`, `/gst-litigation-coimbatore`, `/blog/after-gst-show-cause-reply`
+- **External (3):** cbic-gst.gov.in (CGST Act sections 107, 112, 116); gstat.gov.in (benches) [VERIFY]; gst.gov.in (APL-01 filing)
+- **CTA:** "Send the order details on WhatsApp" / "Call +91 72001 49711" / "Book a 15-minute call"
+- **WhatsApp prefill:** Hi C S Rushil & Co., I'm interested in GST litigation support. / Stage (show cause, order received, appeal filed): / Date of the order or notice: / Amount of tax in dispute (range): / District: / (Sent from csrushil.com/gst-litigation-chennai)
+- **Word target:** 4,000 to 4,500
+- **Schema:** S, F, B, W
+- **3 biggest changes vs current page:**
+  1. Trim the meta (192 characters, cut in results) and add "GSTAT" to the 35-character title for the 30 tribunal impressions.
+  2. Replace the "People also ask" H2 with real question H2s; trim FAQs from 13 to 9.
+  3. Add the order-stage prefill so urgent appeal deadlines are visible on first contact.
+
+### O30. `/gst-return-filing-for-ecommerce-sellers` (existing)
+- **GSC:** 202 / 1 / 6.4. Queries: gst return for ecommerce sellers (4, 16.8), gst return filing for ecommerce sellers (3, 5.3), tcs interest calculator (2, 7.5).
+- **Primary keyword:** GST return filing for e-commerce sellers
+- **Secondary:** marketplace tcs gstr-3b; amazon flipkart settlement reconciliation; gst for online sellers; multi-state gst
+- **Intent:** transactional
+- **Persona:** online seller on Amazon, Flipkart, Meesho or a D2C site, often in several states
+- **Title:** GST Returns for E-commerce Sellers: TCS and GSTR-1
+- **Meta:** GST returns for online sellers: marketplace TCS matched into GSTR-3B, settlement reports reconciled, state-wise GSTR-1. Served online from Anna Nagar, Chennai.
+- **H1:** GST Return Filing for E-commerce Sellers (drop "in Chennai"; the buyers are statewide)
+- **H2s:** Does every online seller need GST registration? / How does marketplace TCS reach your GSTR-3B? / How do you reconcile a settlement report with your returns? / What if you sell on several marketplaces or your own site? / What happens with returns and cancellations? / What records should you keep?
+- **H3s:** GSTR-8 (operator) vs your returns; credit notes; multi-state GSTINs
+- **FAQs (9):** Do all online sellers need GST? / What is TCS and does it reduce my tax? / What TCS rate does a marketplace collect? [VERIFY] / Which return shows marketplace sales? / Why do sales and settlements not match? / I sell on several marketplaces: what changes? / Can you file if I also sell on my own site? / How are returns and refunds to buyers handled? / Do I need a GSTIN in every state?
+- **Links in:** `/gst-return-filing-chennai`, `/gst-return-filing-for-amazon-sellers`, `/blog/private-limited-company-for-ecommerce-sellers`, `/bookkeeping-services-chennai`
+- **Links out:** `/gst-return-filing-for-amazon-sellers`, `/gst-registration-chennai`, `/bookkeeping-services-chennai`, `/tools/gst-late-fee-interest-calculator`
+- **External (3):** cbic-gst.gov.in (CGST Act section 52); gst.gov.in (GSTR-8 and TCS credit); cbic-gst.gov.in (e-commerce FAQs) [VERIFY]
+- **CTA:** "Send your seller details on WhatsApp" / "Call +91 72001 49711" / "Book a 15-minute call"
+- **WhatsApp prefill:** Hi C S Rushil & Co., I'm interested in GST returns for my online store. / Marketplaces I sell on: / States with a GSTIN: / Monthly orders (approx.): / Returns pending (yes/no): / (Sent from csrushil.com/gst-return-filing-for-ecommerce-sellers)
+- **Word target:** 2,000 to 2,400 (now about 1,450)
+- **Schema:** S (areaServed Tamil Nadu, India), F, B, W
+- **3 biggest changes vs current page:**
+  1. Click-through: 202 impressions at 6.4 bring 1 click; drop "Book a consultation online or visit our office" from the meta and name TCS and settlements.
+  2. Add returns and cancellations, and multi-state GSTIN, as H2s; raise FAQs from 7 to 9.
+  3. Add the marketplace prefill; link the Amazon page in the first answer to stop overlap between the two.
+
+### O31. `/tds-return-filing-chennai` (existing)
+- **GSC:** 154 / 2 / 8.4. Queries: tds interest calculator (37, 59.1), tds chennai (11, 8.0), tds filing in chennai (9, 34.7), filing tds returns on or before due dates (5, 72.4), tds filing last date (4, 61.3), late payment of tds interest (2, 9.0).
+- **Primary keyword:** TDS return filing in Chennai
+- **Secondary:** tds return due date; tds interest; tds late fee; form 138 140 144; tds on rent
+- **Intent:** transactional, recurring
+- **Persona:** employer, landlord-paying business, startup or NRI property buyer deducting tax
+- **Title:** TDS Return Filing in Chennai: Forms 138, 140, 144
+- **Meta:** TDS returns under the Income-tax Act, 2025: Forms 138, 140 and 144 (earlier 24Q, 26Q, 27Q), due dates, interest under section 398, late fee under 427.
+- **H1:** TDS Return Filing in Chennai (keep)
+- **H2s:** Which TDS statements does your business file now? / What are the quarterly due dates? / How is interest on late deduction or payment worked out? / What is the late fee for a late statement? / How do you correct a filed statement? / What must a tenant or a property buyer deduct? / What if you pay someone abroad?
+- **H3s:** Form 138 (salary); Form 140 (residents); Form 144 (non-residents); Form 141 (property purchase from a resident); Form 16 and 16A; TRACES corrections
+- **FAQs (9):** What are the due dates for tax year 2026-27? / Have the form numbers changed? / What interest applies on late payment? / What is the late fee? / Does a tenant in Chennai deduct TDS on rent? / How is TDS handled when buying property? / How do I correct a filed statement? / What is the penalty beyond the late fee (section 461)? [VERIFY wording] / Do you file for NRI property buyers?
+- **Links in:** `/direct-tax`, `/nri-property-sale-tds-chennai`, `/form-15ca-15cb-chennai`, `/payroll-services-chennai`, `/tools/tds-interest-late-fee-calculator`, `/blog/tds-return-filing-deadlines`, `/blog/tds-on-rent`, Brief B40 guide
+- **Links out:** `/tools/tds-interest-late-fee-calculator`, `/nri-property-sale-tds-chennai`, `/form-15ca-15cb-chennai`, `/payroll-services-chennai`, `/blog/tds-on-rent`
+- **External (3):** incometaxindia.gov.in (sections 398, 427); tdscpc.gov.in (TRACES); incometax.gov.in (TDS forms)
+- **CTA:** "Send your TDS details on WhatsApp" / "Call +91 72001 49711" / "Book a 15-minute call"
+- **WhatsApp prefill:** Hi C S Rushil & Co., I'm interested in TDS Return Filing. / TAN holder type (company, firm, individual): / Payments with TDS (salary, rent, contractors, non-residents): / Quarters pending: / Any TRACES default notice (yes/no): / (Sent from csrushil.com/tds-return-filing-chennai)
+- **Word target:** 2,000 to 2,400 (now about 1,300)
+- **Schema:** S, F, B, W
+- **3 biggest changes vs current page:**
+  1. Add an interest and late fee H2 citing sections 398 and 427 with the calculator link: 37 impressions for "tds interest calculator" land at 59 and the page never answers it.
+  2. Turn the statement headings ("New TDS forms...", "Quarterly TDS statement due dates") into question H2s.
+  3. Fix the FAQ array: the quarter rows ("Q1: April to June") are being read as questions; move them into the due-date table.
+
+### O32. `/statutory-audit-chennai` (existing)
+- **GSC:** 189 / 2 / 8.7. Queries: best audit firms in chennai (21, 18.3), audit firms in chennai (3, 8.0), statutory audit (2, 32.5), statutory audit checklist (10, 26.5, blog).
+- **Primary keyword:** statutory audit in Chennai
+- **Secondary:** audit firms in chennai; company audit chennai; caro 2020; audit for foreign-owned subsidiary; first statutory audit
+- **Intent:** transactional
+- **Persona:** director of a private company (domestic SME or foreign-owned subsidiary) appointing an auditor
+- **Title:** Statutory Audit in Chennai for Companies and Subsidiaries
+- **Meta:** Statutory audit of private companies and foreign-owned subsidiaries in Chennai: Companies Act audit, CARO 2020, Ind AS, audit trail and group instructions.
+- **H1:** Statutory Audit in Chennai (keep)
+- **H2s:** Which companies need a statutory audit? / What does the audit cover, start to finish? / How is the first audit of a new company handled? / Does CARO 2020 apply to your company? / What does the audit trail rule mean for your software? / How is the audit different for a foreign-owned subsidiary? / What is the timeline from year-end to AGM and AOC-4?
+- **H3s:** ADT-1 appointment; independence (the auditor cannot keep the books); internal financial controls; group reporting packs
+- **FAQs (9, trimmed from 15):** Is audit mandatory for a company with no business? / Who can be appointed? / Can the year-end match the parent's? / Does Ind AS apply? / Can the same firm audit the group pack and the Indian accounts? / Is CARO needed for a subsidiary? / How long does an audit take? / What if the audit deadline is missed? / What slows a first audit?
+- **Links in:** `/audit-and-assurance`, `/roc-compliances`, `/india-subsidiary-compliance-cfo`, `/blog/statutory-audit-checklist`, `/blog/first-auditor-appointment-adt-1`, `/blog/documents-checklist-before-auditor-visit`
+- **Links out:** `/audit-and-assurance`, `/tax-audit-chennai`, `/roc-compliances`, `/transfer-pricing-audit`, `/blog/first-auditor-appointment-adt-1`
+- **External (3):** mca.gov.in (Companies Act, 2013 audit provisions); icai.org (Standards on Auditing and CARO guidance); mca.gov.in (Companies (Accounts) Rules, audit trail)
+- **CTA:** "Send your company details on WhatsApp" / "Call +91 72001 49711" / "Book a 15-minute call"
+- **WhatsApp prefill:** Hi C S Rushil & Co., I'm interested in a Statutory Audit. / Company type (domestic or foreign-owned): / Financial year to be audited: / Turnover range: / Accounting software: / First audit or change of auditor: / (Sent from csrushil.com/statutory-audit-chennai)
+- **Word target:** 3,000 to 3,400
+- **Schema:** S, F, B, W
+- **3 biggest changes vs current page:**
+  1. Rebalance toward domestic SMEs: 8 of 11 H2s address foreign subsidiaries while the local query is "audit firms in chennai"; add the first-audit and domestic H2s.
+  2. Trim FAQs from 15 to 9 and add the independence line (an auditor cannot audit books it keeps).
+  3. Drop "Book a consultation online" from the meta and name CARO 2020 and audit trail; add the prefill.
 <!-- CONTINUE -->

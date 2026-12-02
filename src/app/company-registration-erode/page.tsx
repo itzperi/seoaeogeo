@@ -4,9 +4,9 @@ import ServicePageTemplate from "@/components/ServicePageTemplate";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Private Limited Company Registration in Erode | CA" },
+  title: { absolute: "Company Registration in Erode | Online from Chennai" },
   description:
-    "Company registration in Erode for turmeric traders, handloom and textile units, handled online from our Chennai office: SPICe+, ROC Coimbatore, GST, IEC.",
+    "Company registration in Erode for turmeric traders, SIPCOT Perundurai units and handloom firms, handled online from our Anna Nagar, Chennai office.",
   alternates: { canonical: "/company-registration-erode" },
   openGraph: {
     images: [{ url: "/opengraph-image", width: 1200, height: 630 }],
@@ -93,6 +93,21 @@ export default function Page() {
           answer:
             "Yes. Any premises in Erode that you own or rent, including a godown, shop or home, can be the registered office. You need a recent utility bill and, if the premises are rented or owned by someone else, a rent agreement and the owner's no-objection letter. The registered office can be changed later by filing with the ROC.",
         },
+        {
+          question: "Can my turmeric company print Erode Manjal on its packs?",
+          answer:
+            "Only if it is entitled to. Erode Manjal (Erode Turmeric) has been a registered geographical indication since 2019, and using a registered GI name is reserved for its registered proprietor and authorised users. A new company trading or packing Erode turmeric should apply to the GI Registry as an authorised user before branding with the name.",
+        },
+        {
+          question: "Should a unit in SIPCOT Perundurai be a company or an LLP?",
+          answer:
+            "Either can work, but decide before applying, because SIPCOT's allotment order and lease deed are issued in the allottee's name. A Private Limited Company suits a unit expecting term loans or outside investors; an LLP suits a closely held family unit. Incorporating first lets the application go in the entity's own name.",
+        },
+        {
+          question: "Where do Erode MSMEs apply for subsidy schemes after incorporation?",
+          answer:
+            "At the District Industries Centre on Chennimalai Road, Erode. It processes PMEGP, UYEGP and NEEDS applications, runs single window clearance and has an Export Guidance Cell. Udyam registration itself is filed online. We set up the company, GST and Udyam so the scheme application is made in the company's name.",
+        },
       ]}
       relatedSlugs={["private-limited-company-incorporation-chennai", "llp-registration-chennai", "opc-registration-chennai", "gst-registration-chennai", "msme-udyam-registration-chennai", "annual-compliance-package"]}
       relatedPosts={["private-limited-vs-llp-chennai-startups", "lut-for-exporters", "msme-udyam-registration-checklist", "post-incorporation-compliance-checklist"]}
@@ -110,12 +125,35 @@ export default function Page() {
         <li>• <strong className="text-obsidian">Agri-input dealers and transporters</strong> serving the farming belt around Erode.</li>
       </ul>
 
-      <h2 className="mt-14 text-2xl text-obsidian">Why do Erode traders think about structure differently?</h2>
+      <h2 className="mt-14 text-2xl text-obsidian">What does the official record say about Erode&apos;s industry?</h2>
       <p className="mt-4 max-w-3xl leading-relaxed text-slate">
-        Agricultural commodity businesses carry stock risk, price swings and credit exposure that service businesses do not. A
-        company or LLP keeps those risks inside the business, gives banks audited accounts to lend against, and lets the next
-        generation hold a defined stake. On the other hand, it adds annual audit and ROC filings. We weigh both sides against your
-        actual turnover and borrowing before recommending incorporation.
+        Erode district was carved out of Coimbatore district in 1979, and in 2008 its Dharapuram and Kangayam taluks moved to
+        the new Tiruppur district. It now has ten taluks: Erode, Modakkurichi, Kodumudi, Perundurai, Bhavani, Anthiyur,
+        Gobichettipalayam, Sathyamangalam, Thalavadi and Nambiyur. The district administration names handloom weaving as the
+        industry that withstood modernisation, with Erode, Chennimalai, Bhavani and Jambai producing cotton sarees, bed-spreads,
+        towels and furnishing fabrics. It also records cotton ginning at Chennimalai and Gobichettipalayam, dyeing works at
+        Chennimalai and Bhavani, rice mills at Erode, Bhavani and Perundurai that send boiled rice by lorry to Kerala, leather
+        tanneries around Erode, and a milk collection centre and processing plant of the Tamil Nadu Milk Producers Federation.
+      </p>
+      <ul className="mt-4 max-w-3xl space-y-3 text-slate">
+        <li>• <strong className="text-obsidian">SIPCOT Perundurai Industrial Park and SEZ:</strong> set up in 1991 near National Highway 544, with about 2,709 acres of land. SIPCOT describes it as a textile processing hub that also houses engineering, chemical and medical devices units, and publishes draft allotment order and lease deed formats, so the allottee entity should be settled before you apply.</li>
+        <li>• <strong className="text-obsidian">Erode Manjal (Erode Turmeric):</strong> a registered geographical indication since 2019, applied for by an association of Erode turmeric traders and godown owners. The Erode Regulated Market works from the Turmeric Complex on Nasiyanoor Road.</li>
+        <li>• <strong className="text-obsidian">Bhavani Jamakkalam:</strong> the Bhavani woven carpet, registered as a geographical indication in 2005 on an application by the Department of Handlooms and Textiles.</li>
+        <li>• <strong className="text-obsidian">District Industries Centre, Chennimalai Road:</strong> processes PMEGP, UYEGP and NEEDS applications, runs single window clearance and has an Export Guidance Cell for first-time exporters.</li>
+      </ul>
+
+      <h2 className="mt-14 text-2xl text-obsidian">Which registrations do these Erode businesses usually need?</h2>
+      <p className="mt-4 max-w-3xl leading-relaxed text-slate">
+        A turmeric trader or processor needs GST, FSSAI registration or a licence for processing and packing, and an IEC with the
+        Spices Board registration before exporting. Using the Erode Manjal name on packs is reserved for the registered
+        proprietor and authorised users of the GI, so a new turmeric brand should check authorised-user status with the GI
+        Registry first. Handloom units in Chennimalai and Bhavani usually need Udyam and GST, and an IEC with a GST LUT once they
+        ship abroad. A unit inside the Perundurai SEZ area needs approval under the SEZ Act, 2005 as well, which is separate from
+        incorporation, while rice mills and dairy units start with FSSAI, GST and Udyam in the new entity&apos;s name.
+      </p>
+      <p className="mt-4 max-w-3xl leading-relaxed text-slate">
+        Sources: <a href="https://erode.nic.in/about-district/" target="_blank" rel="noopener noreferrer" className={LINK}>Erode district administration</a>, <a href="https://erode.nic.in/departments/district-industries-centre/" target="_blank" rel="noopener noreferrer" className={LINK}>District Industries Centre, Erode</a>,
+        <a href="https://sipcotweb.tn.gov.in/industrial-parks" target="_blank" rel="noopener noreferrer" className={LINK}>SIPCOT industrial parks</a> and the <a href="https://search.ipindia.gov.in/GIRPublicSearch/" target="_blank" rel="noopener noreferrer" className={LINK}>GI Registry</a>.
       </p>
 
       <h2 className="mt-14 text-2xl text-obsidian">How do we serve Erode clients from Chennai?</h2>

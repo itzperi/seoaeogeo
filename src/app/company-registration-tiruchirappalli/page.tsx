@@ -4,9 +4,9 @@ import ServicePageTemplate from "@/components/ServicePageTemplate";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Private Limited Company Registration in Trichy | CA" },
+  title: { absolute: "Company Registration in Trichy | Online from Chennai" },
   description:
-    "Company registration in Trichy for fabrication, engineering and PSU vendor units, handled online from our Chennai office: SPICe+, ROC Chennai, GST and Udyam.",
+    "Company registration in Trichy for engineering, PSU vendor, food processing and IT SEZ firms, handled online from our Anna Nagar, Chennai office.",
   alternates: { canonical: "/company-registration-tiruchirappalli" },
   openGraph: {
     images: [{ url: "/opengraph-image", width: 1200, height: 630 }],
@@ -103,6 +103,21 @@ export default function Page() {
           answer:
             "GST registration becomes compulsory once turnover crosses the applicable threshold, or earlier for inter-state supplies and certain other cases. In practice, principal contractors and government departments usually want a GSTIN before onboarding or releasing payments, so most contracting companies register at the start.",
         },
+        {
+          question: "Can a new company apply for a plot in SIPCOT Manapparai?",
+          answer:
+            "Yes. SIPCOT's Manapparai Industrial Park, set up in 2022, still lists land as available for allotment, and a company can apply. Incorporate first so the application, allotment order and lease deed are in the company's name, then take GST registration at the plot address once the unit is ready. SIPCOT decides the allotment.",
+        },
+        {
+          question: "What does a food start-up in the Manapparai Mega Food Park need besides incorporation?",
+          answer:
+            "An FSSAI licence or registration for the premises, GST registration at the unit, and Udyam registration if it qualifies as a micro or small enterprise, which the park is meant to serve. Exporters also need an IEC from DGFT. Take each in the company's name so the lease, licences and bank account match.",
+        },
+        {
+          question: "Is the Navalpattu IT park an SEZ?",
+          answer:
+            "Yes. Tamil Nadu's IT department lists the ELCOT park at Navalpattu as an SEZ approved by the Department of Commerce on 26 July 2007. A company setting up an SEZ unit there needs a separate Letter of Approval under the SEZ Act, 2005 on top of incorporation, before it starts operating.",
+        },
       ]}
       relatedSlugs={["private-limited-company-incorporation-chennai", "llp-registration-chennai", "opc-registration-chennai", "gst-registration-chennai", "msme-udyam-registration-chennai", "annual-compliance-package"]}
       relatedPosts={["private-limited-vs-llp-chennai-startups", "msme-udyam-registration-checklist", "spice-plus-incorporation-explained", "annual-roc-filing-calendar"]}
@@ -128,6 +143,34 @@ export default function Page() {
         directors&apos; DSCs during incorporation, so the same certificate can be registered on tender portals. Professional tax is
         registered with the local body where the workshop operates, and factory or safety approvals, where your activity needs them,
         come from the relevant departments separately.
+      </p>
+
+      <h2 className="mt-14 text-2xl text-obsidian">Which official industrial sites matter to Trichy founders?</h2>
+      <p className="mt-4 max-w-3xl leading-relaxed text-slate">
+        SIPCOT describes Tiruchirappalli as one of the five nodes of the Defence Industrial Corridor and as home to major public
+        sector units: Bharat Heavy Electricals Limited, the Heavy Alloy Penetrator Project and the Ordnance Factory. It also names
+        the National Institute of Technology, the Indian Institute of Management and the Indian Institute of Information
+        Technology in the district. Three sites are worth knowing before you choose a structure:
+      </p>
+      <ul className="mt-4 max-w-3xl space-y-3 text-slate">
+        <li>• <strong className="text-obsidian">SIPCOT Manapparai Industrial Park:</strong> established in 2022, with about 734 acres of land, part of which SIPCOT lists as available for allotment.</li>
+        <li>• <strong className="text-obsidian">Mega Food Park, Manapparai:</strong> planned by SIPCOT on 138 acres with a primary focus on MSME food processing units, and designated a Mega Food Park by the Ministry of Food Processing Industries. Its raw-material catchment of about 100 km covers banana, mango, coconut, jowar and groundnut.</li>
+        <li>• <strong className="text-obsidian">ELCOT IT park and SEZ, Navalpattu:</strong> approved by the Department of Commerce on 26 July 2007 (No. F.1/61/2007-SEZ) and run by ELCOT, the state electronics corporation.</li>
+      </ul>
+      <p className="mt-4 max-w-3xl leading-relaxed text-slate">
+        The GI Registry lists two Manapparai products: Manapparai Murukku, registered in 2023 on an application by an association
+        of its makers and sellers, and Manapparai Kathari (brinjal), filed by the Tamil Nadu State Agricultural Marketing Board and
+        still a new application. The District Industries Centre on Collector Office Road runs an Export Guidance Cell and helps
+        micro and small units recover dues from large buyers.
+      </p>
+      <p className="mt-4 max-w-3xl leading-relaxed text-slate">
+        What each needs at registration: a PSU or defence supply unit needs GST, Udyam and vendor registration with each buyer in
+        the company&apos;s name; a food park unit needs an FSSAI licence, GST and Udyam, plus an IEC to export; and an IT unit in the
+        Navalpattu SEZ needs a Letter of Approval under the SEZ Act, 2005, so its objects and name should match the SEZ application.
+      </p>
+      <p className="mt-4 max-w-3xl leading-relaxed text-slate">
+        Sources: <a href="https://sipcotweb.tn.gov.in/industrial-parks" target="_blank" rel="noopener noreferrer" className={LINK}>SIPCOT industrial parks</a>, <a href="https://sipcotweb.tn.gov.in/Sector" target="_blank" rel="noopener noreferrer" className={LINK}>SIPCOT sector parks</a>, <a href="https://it.tn.gov.in/ar/node/331" target="_blank" rel="noopener noreferrer" className={LINK}>Tamil Nadu IT department</a>,
+        <a href="https://tiruchirappalli.nic.in/district-industry-centre/" target="_blank" rel="noopener noreferrer" className={LINK}>District Industries Centre, Tiruchirappalli</a> and the <a href="https://search.ipindia.gov.in/GIRPublicSearch/" target="_blank" rel="noopener noreferrer" className={LINK}>GI Registry</a>.
       </p>
 
       <h2 className="mt-14 text-2xl text-obsidian">How do we serve Trichy clients from Chennai?</h2>

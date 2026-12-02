@@ -4,9 +4,9 @@ import ServicePageTemplate from "@/components/ServicePageTemplate";
 import { BOOKING_LINK, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Private Limited Company Registration in Vellore | CA" },
+  title: { absolute: "Company Registration in Vellore | Online from Chennai" },
   description:
-    "Company registration in Vellore for leather, footwear and healthcare firms, handled online from our Chennai office: SPICe+, ROC Chennai, GST, IEC and Udyam.",
+    "Company registration in Vellore for leather, footwear and healthcare firms, handled online from our Anna Nagar, Chennai office: SPICe+, ROC Chennai, GST, IEC.",
   alternates: { canonical: "/company-registration-vellore" },
   openGraph: {
     images: [{ url: "/opengraph-image", width: 1200, height: 630 }],

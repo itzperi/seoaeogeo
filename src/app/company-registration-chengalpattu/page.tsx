@@ -4,9 +4,9 @@ import ServicePageTemplate from "@/components/ServicePageTemplate";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Private Limited Company Registration in Chengalpattu | CA" },
+  title: { absolute: "Company Registration in Chengalpattu | Online from Chennai" },
   description:
-    "Private limited company registration in Chengalpattu for Mahindra World City, Maraimalai Nagar and GST Road firms, handled online from Anna Nagar, Chennai.",
+    "Private limited company registration in Chengalpattu for Mahindra World City, Maraimalai Nagar and GST Road firms, online from our Anna Nagar, Chennai office.",
   alternates: { canonical: "/company-registration-chengalpattu" },
   openGraph: {
     images: [{ url: "/opengraph-image", width: 1200, height: 630 }],

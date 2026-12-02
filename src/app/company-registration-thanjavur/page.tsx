@@ -4,9 +4,9 @@ import ServicePageTemplate from "@/components/ServicePageTemplate";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Private Limited Company Registration in Thanjavur | CA" },
+  title: { absolute: "Company Registration in Thanjavur | Online from Chennai" },
   description:
-    "Private limited company registration in Thanjavur for rice mills, agri-processors, FPO-linked ventures and handicraft makers, online from Anna Nagar, Chennai.",
+    "Private limited company registration in Thanjavur for rice mills, FPO ventures and GI craft makers, done online from our Anna Nagar, Chennai office.",
   alternates: { canonical: "/company-registration-thanjavur" },
   openGraph: {
     images: [{ url: "/opengraph-image", width: 1200, height: 630 }],
@@ -126,6 +126,16 @@ export default function Page() {
           answer:
             "Yes. Once the company is incorporated, it obtains an Importer Exporter Code linked to its PAN and usually files a GST Letter of Undertaking to export without paying IGST upfront. Makers of GI-registered Thanjavur crafts, such as art plates or paintings, can also register as authorised users to use the GI name.",
         },
+        {
+          question: "Can a new company become an authorised user of the Thanjavur Doll or Art Plate GI?",
+          answer:
+            "Yes, if it produces the goods in the defined area. Authorised users apply to the GI Registry, which records each one against the GI; the Thanjavur Veenai record, for example, lists individual makers by name and address. Incorporate first if the business will trade through a company, so the application is filed in the company's name.",
+        },
+        {
+          question: "Does this page cover businesses in Kumbakonam?",
+          answer:
+            "Yes. Kumbakonam is one of Thanjavur district's nine taluks, so a company with its registered office there is handled the same way and comes under the same Registrar of Companies, Chennai. Kumbakonam Vetrilai, the local betel leaf, became a registered geographical indication in 2025 on an application by Tamil Nadu Agricultural University.",
+        },
       ]}
       relatedSlugs={["private-limited-company-incorporation-chennai", "llp-registration-chennai", "gst-registration-chennai", "msme-udyam-registration-chennai", "annual-compliance-package"]}
       relatedPosts={["private-limited-vs-llp-chennai-startups", "spice-plus-incorporation-explained", "post-incorporation-compliance-checklist"]}
@@ -157,6 +167,34 @@ export default function Page() {
           </tbody>
         </table>
       </div>
+
+      <h2 className="mt-14 text-2xl text-obsidian">What does Thanjavur&apos;s own record show about its economy and crafts?</h2>
+      <p className="mt-4 max-w-3xl leading-relaxed text-slate">
+        The district administration calls Thanjavur the Rice Bowl of Tamil Nadu for its paddy cultivation in the Cauvery delta,
+        which it describes as one of the largest paddy areas in South India, with the Cauvery as the main source of irrigation.
+        The district has three revenue divisions and nine taluks: Thanjavur, Kumbakonam, Papanasam, Pattukottai, Peravurani,
+        Orathanadu, Thiruvidaimarudur, Thiruvaiyaru and Budalur. Nagapattinam district was carved out of it on 19 January 1991.
+      </p>
+      <p className="mt-4 max-w-3xl leading-relaxed text-slate">
+        Thanjavur also has an unusually long list of geographical indications. The GI Registry shows these as registered:
+      </p>
+      <ul className="mt-4 max-w-3xl space-y-3 text-slate">
+        <li>• <strong className="text-obsidian">Thanjavur Art Plate,</strong> registered in 2007 on an application by the Development Commissioner (Handicrafts).</li>
+        <li>• <strong className="text-obsidian">Thanjavur Paintings,</strong> registered in 2007; the applicant is the Thanjavur Oviya Padhukaapu Sangam.</li>
+        <li>• <strong className="text-obsidian">Thanjavur Doll,</strong> registered in 2008 on an application by the Thanjavur Chamber of Commerce.</li>
+        <li>• <strong className="text-obsidian">Thanjavur Veenai,</strong> registered in 2013 for the Thanjavur Musical Instruments Workers Co-operative Cottage Industrial Society, established in 1952 on South Main Road. The registry lists individual instrument makers as authorised users.</li>
+        <li>• <strong className="text-obsidian">Thanjavur Netti Works,</strong> registered in 2021 on an application by Poompuhar, the Tamil Nadu Handicrafts Development Corporation.</li>
+        <li>• <strong className="text-obsidian">Kumbakonam Vetrilai,</strong> the Kumbakonam betel leaf, registered in 2025 on an application by Tamil Nadu Agricultural University.</li>
+      </ul>
+      <p className="mt-4 max-w-3xl leading-relaxed text-slate">
+        Three more, Thanjavur Kannadi Kalaiporul, Thanjavur Poi Kaal Kuthirai and Thanjavur Thavil, are at pre-examination stage,
+        and an application for Thanjavur Marakudrai was refused. For a craft business this matters at registration: a workshop
+        that wants to sell under one of these names applies to the GI Registry as an authorised user, and doing that through a
+        company or LLP keeps the authorised-user record, IEC and GST registration in one name that survives a change of owners.
+      </p>
+      <p className="mt-4 max-w-3xl leading-relaxed text-slate">
+        Sources: <a href="https://thanjavur.nic.in/about-district/" target="_blank" rel="noopener noreferrer" className={LINK}>Thanjavur district administration</a> and the <a href="https://search.ipindia.gov.in/GIRPublicSearch/" target="_blank" rel="noopener noreferrer" className={LINK}>GI Registry</a>.
+      </p>
 
       <h2 className="mt-14 text-2xl text-obsidian">How do we serve Thanjavur clients from Chennai?</h2>
       <p className="mt-4 max-w-3xl leading-relaxed text-slate">
