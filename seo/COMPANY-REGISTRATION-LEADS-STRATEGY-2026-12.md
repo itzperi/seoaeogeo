@@ -49,7 +49,9 @@ Tiering lives in the qualification and sales process, never in public copy. ICAI
 
 **What not to build:** company-registration city pages for Bengaluru, Mumbai, Delhi NCR, Hyderabad, Pune and the rest. They would be thin location variants of an online service (doorway rule 8), each competing with dozens of local firms that do have an office there. The firm already has income-tax pages for five of those cities. The premium India-wide demand is better served by segment pages that no Chennai or Bengaluru competitor can copy by swapping a city name (section 4, item 8).
 
-## 3. Lead scoring (extend the existing form; do not add a new one)
+## 3. Lead scoring
+
+**Update, 2 Dec 2026:** the web form was retired in commit 4151623 and enquiries arrive only on WhatsApp, so scoring moved to the owner's tracker. The registration pages now prefill the five qualifying questions in the WhatsApp message. The live version of this section is `seo/company-registration/08-ENQUIRY-SCORING.md`; the form-based text below is kept for the record only.
 
 `src/lib/lead-options.ts` already captures service, client type, turnover, location, urgency and contact preference. Add two options, nothing else, so the form stays short:
 
@@ -119,7 +121,7 @@ These answer people who wrote first. They must not be sent to anyone who did not
 
 **First reply (all tiers):**
 
-> Hello [first name], thank you for writing to C S Rushil & Co. To suggest the right structure (private limited, LLP, OPC or another), could you share: 1. the city you will operate from, 2. what the business does, 3. how many owners there will be and whether any live outside India, 4. whether you need GST from day one, 5. when you want to start. CA Rushil C S or a team member will reply with the documents, steps and timeline.
+> Hello [first name], thank you for writing to C S Rushil & Co. To suggest the right structure (private limited, LLP, OPC or another), could you share: 1. the city you will operate from, 2. what the business does, 3. how many owners there will be and whether any live outside India, 4. whether you need GST from day one, 5. when you want to start. CA Rushil C S will reply with the documents, steps and timeline.
 
 **Follow-up for a lead scoring 60 or more:**
 

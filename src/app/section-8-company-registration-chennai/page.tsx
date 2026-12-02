@@ -77,6 +77,16 @@ export default function Page() {
             "A Section 8 company can be formed to promote commerce, art, science, sports, education, research, social welfare, religion, charity, environmental protection or similar objects. It must apply its income only to those objects and cannot pay dividends to members. Objects should be specific enough that your actual activities clearly fall within them.",
         },
         {
+          question: "What name can a Section 8 company use?",
+          answer:
+            "A Section 8 company's name must include a word such as Foundation, Forum, Association, Federation, Chambers, Confederation or Council. The name is applied for in SPICe+ Part A. We check proposed names against existing companies, LLPs and trademarks and select the matching NIC activity code before applying, so the name is less likely to be sent back for resubmission.",
+        },
+        {
+          question: "What is the government fee for Section 8 company registration?",
+          answer:
+            "The government fee for registering a Section 8 company is calculated by the MCA portal and shown in the SPICe+ form at the time of filing, where the licence is applied for in the same form. Stamp duty on the e-MoA and e-AoA depends on the state, and digital signatures for directors and subscribers are a separate cost, so confirm the total in the form before you pay.",
+        },
+        {
           question: "Is a separate licence application needed for a Section 8 company?",
           answer:
             "Not anymore. Since 15 February 2020, the Section 8 licence for a new company is applied for and issued through the SPICe+ incorporation form, under the Companies (Incorporation) Amendment Rules, 2020. Form INC-12 is not filed for a new Section 8 company. INC-12 is still relevant when an existing company or association applies for a licence later.",
@@ -89,7 +99,7 @@ export default function Page() {
         {
           question: "How does a Section 8 company get 12A and 80G registration?",
           answer:
-            "The registrations commonly called 12A and 80G are set out in the Income-tax Act, 2025 (section numbers to confirm on incometaxindia.gov.in). A Section 8 company applies on the income tax portal for registration so its income is exempt, and for approval so donors can claim deductions. We prepare the application with the objects, activities and accounts the department asks for.",
+            "A Section 8 company applies on the income tax e-filing portal in Form 105 for registration, so its income can be exempt, and for approval, so donors can claim a deduction. These are the registrations commonly called 12A and 80G, now granted under the Income-tax Act, 2025. We prepare the application with the objects, activities and accounts the department asks for.",
         },
         {
           question: "Can a Section 8 company receive CSR funds and foreign donations?",
@@ -116,6 +126,11 @@ export default function Page() {
       relatedPosts={["trust-vs-society-vs-section8", "12a-80g-registration-guide-chennai-ngos", "fcra-registration"]}
     >
       <h2 className="mt-14 text-2xl text-obsidian">Who is eligible to register a Section 8 company?</h2>
+      <p className="mt-4 max-w-3xl leading-relaxed text-slate">
+        Any group with charitable, educational, social or similar objects that fall within Section 8(1) can register a Section 8
+        company, if it commits to applying all income to those objects. A private Section 8 company needs at least two directors
+        and two members, with one director who stayed in India for 182 days in the financial year.
+      </p>
       <ul className="mt-4 max-w-3xl space-y-3 text-slate">
         <li>• At least two directors and two members for a private Section 8 company (three directors and seven members for a public one).</li>
         <li>• At least one director who stayed in India for 182 days during the financial year.</li>
@@ -125,6 +140,11 @@ export default function Page() {
       </ul>
 
       <h2 className="mt-14 text-2xl text-obsidian">What documents do you need?</h2>
+      <p className="mt-4 max-w-3xl leading-relaxed text-slate">
+        You need PAN, Aadhaar, a photograph, address proof and contact details for every director and member, registered office
+        proof with the owner&apos;s NOC if rented, and a note on planned activities. The Registrar may also ask for projected income
+        and expenditure with the licence application, and the activity note later supports the income tax application.
+      </p>
       <ul className="mt-4 max-w-3xl space-y-3 text-slate">
         <li>• PAN, Aadhaar, photograph, address proof, mobile number and email for each director and member.</li>
         <li>• Registered office proof: electricity bill or property tax receipt, rent agreement and NOC if rented.</li>
@@ -133,6 +153,11 @@ export default function Page() {
       </ul>
 
       <h2 className="mt-14 text-2xl text-obsidian">How does a Section 8 company compare with a trust or society?</h2>
+      <p className="mt-4 max-w-3xl leading-relaxed text-slate">
+        A Section 8 company is registered with the Registrar of Companies and run by a board, with MCA filings and an audit, a
+        structure CSR donors often accept. A trust is formed by deed and run by trustees, while a society is a
+        member-driven body registered with the Registrar of Societies. The Section 8 company carries the heaviest compliance.
+      </p>
       <div className="mt-6 overflow-x-auto rounded-cards border border-ash">
         <table className="w-full min-w-[640px] border-collapse text-sm">
           <thead>

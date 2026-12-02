@@ -17,9 +17,31 @@ export function openEnquiry(placement: string, service?: string) {
   window.dispatchEvent(new CustomEvent<Detail>(EVENT, { detail: { placement, service } }));
 }
 
+// Registration enquiries carry the five questions the firm asks first, so the
+// visitor can answer in the same message and the reply can suggest a structure.
+const REGISTRATION = /company|llp|opc|partnership|proprietorship|incorporation|subsidiary/i;
+const NOT_REGISTRATION = /bookkeeping|compliance|eor vs/i;
+
+export function isRegistrationService(service: string | undefined) {
+  return Boolean(service && REGISTRATION.test(service) && !NOT_REGISTRATION.test(service));
+}
+
 export function enquiryMessage(service: string | undefined, path: string) {
   const topic = service ? `I'm interested in ${service}.` : "I'd like to speak to a chartered accountant.";
-  return `Hi C S Rushil & Co., ${topic} Please share the next steps.\n\n(Sent from csrushil.com${path})`;
+  const sent = `(Sent from csrushil.com${path})`;
+  if (isRegistrationService(service)) {
+    return [
+      `Hi C S Rushil & Co., ${topic}`,
+      "City I will operate from: ",
+      "What the business does: ",
+      "Number of owners, and whether any live outside India: ",
+      "GST needed from day one (yes/no/not sure): ",
+      "When I want to start: ",
+      "",
+      sent,
+    ].join("\n");
+  }
+  return `Hi C S Rushil & Co., ${topic} Please share the next steps.\n\n${sent}`;
 }
 
 export function whatsappHref(message: string) {
@@ -121,7 +143,7 @@ export default function EnquiryModal() {
           id="enquiry-message"
           value={message}
           onChange={(e) => setMessage(e.target.value)}
-          rows={5}
+          rows={Math.min(10, Math.max(5, message.split("\n").length))}
           className="mt-4 w-full rounded-2xl border border-carbon bg-paper p-4 text-[15px] leading-relaxed text-carbon"
         />
         <a

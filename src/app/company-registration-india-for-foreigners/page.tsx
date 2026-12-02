@@ -1,23 +1,43 @@
 import CrossBorderSteps from "@/components/CrossBorderSteps";
 import type { Metadata } from "next";
 import Link from "next/link";
+import type { ReactNode } from "react";
 import ServicePageTemplate from "@/components/ServicePageTemplate";
 import { SITE_URL } from "@/lib/site";
 
+const slug = "/company-registration-india-for-foreigners";
+const title = "Foreign Company Registration in India: Guide for Foreigners";
+const description =
+  "Company registration in India for foreigners: subsidiary, LLP or branch, FDI route, FC-GPR in 30 days and year-one filings, online from Anna Nagar, Chennai.";
+
 export const metadata: Metadata = {
-  title: { absolute: "Company Formation Services in India for Foreign Businesses" },
-  description:
-    "Company formation services in India for foreign businesses: subsidiary, LLP or branch, FDI route check, SPICe+ incorporation and FC-GPR filing, from Chennai.",
-  alternates: { canonical: "/company-registration-india-for-foreigners" },
+  title: { absolute: title },
+  description,
+  alternates: { canonical: slug },
   openGraph: {
     images: [{ url: "/opengraph-image", width: 1200, height: 630 }],
-    title: "Setting Up a Company in India as a Foreign Business",
-    description: "Subsidiary, LLP or branch office set-up in India for foreign companies, with FDI and FEMA reporting handled from Chennai.",
-    url: "/company-registration-india-for-foreigners",
+    title,
+    description,
+    url: slug,
   },
 };
 
 const linkClass = "font-medium text-royal-violet underline underline-offset-2";
+
+const RBI_FI_MD = "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=11200";
+const RBI_REPORTING_REGS = "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11723&Mode=0";
+const RBI_SMF_MANUAL = "https://rbi.org.in/Scripts/femaview.aspx?femaid=65";
+const RBI_FLA_FAQ = "https://www.rbi.org.in/Scripts/FAQView.aspx?Id=95";
+const RBI_BO_LO_PO_MD = "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=10404";
+const COMPANIES_ACT = "https://www.indiacode.nic.in/bitstream/123456789/2114/5/A2013-18.pdf";
+
+function ExtLink({ href, children }: { href: string; children: ReactNode }) {
+  return (
+    <a href={href} target="_blank" rel="noopener noreferrer" className={linkClass}>
+      {children}
+    </a>
+  );
+}
 
 function DataTable({ head, rows }: { head: string[]; rows: string[][] }) {
   return (
@@ -48,6 +68,41 @@ function DataTable({ head, rows }: { head: string[]; rows: string[][] }) {
   );
 }
 
+const ENTITY_CHOICE = [
+  ["Wholly owned subsidiary (private limited company)", "A separate Indian company under the Companies Act, 2013. The foreign parent holds the shares, usually with a nominee as the second shareholder, and there are at least two directors, one meeting the 182-day stay rule.", "Incorporated by the Registrar of Companies (MCA) through SPICe+. No prior approval in automatic-route sectors; government-route sectors need prior Government approval first.", "Hiring staff, signing contracts and invoicing in India, with liability ring-fenced in the Indian company."],
+  ["LLP with foreign contribution", "A limited liability partnership under the LLP Act, 2008, with at least one designated partner resident in India.", "Registered by the Registrar (MCA). Foreign contribution is allowed only where the sector is open to 100% foreign investment under the automatic route with no FDI-linked performance conditions; Form LLP (I) goes to the RBI within 30 days of receiving the money.", "Service businesses in fully open sectors that prefer partnership-style governance."],
+  ["Branch office", "An extension of the foreign company, not a separate Indian entity, limited to the activities permitted to branches.", "Approved under FEMA by an AD Category-I bank as per RBI guidelines, with prior RBI approval in specified cases. The applicant needs a profit-making record in the five preceding financial years and net worth of at least USD 100,000.", "A foreign company that wants to operate in India in its own name within the permitted activities."],
+  ["Liaison office", "A representative office of the foreign company, limited to the liaison activities permitted under FEMA.", "Approved under FEMA by an AD Category-I bank, with prior RBI approval in specified cases. The applicant needs a profit-making record in the three preceding financial years and net worth of at least USD 50,000; approval is generally valid for three years.", "Representing the parent in India before it commits to an Indian entity."],
+  ["Project office", "An office set up to execute a specific project in India; it is valid for the tenure of the project.", "General permission under FEMA where the foreign company has secured a contract from an Indian company and the project meets the conditions on regulatory clearances and funding.", "A foreign contractor executing a defined project for an Indian client."],
+];
+
+const FDI_ROUTE = [
+  ["Automatic route", "Investment by a person resident outside India needs no prior approval from the Central Government.", "RBI Master Direction, para 5.1.1"],
+  ["Government route", "Prior Government approval is needed; applications are made on the Foreign Investment Facilitation Portal (FIFP) of DPIIT.", "RBI Master Direction, paras 5.1.2 and 5.1.3"],
+  ["Land border countries", "An entity or citizen of a country sharing a land border with India, or an investment whose beneficial owner is a citizen of such a country, may invest only under the government route.", "RBI Master Direction, para 3.2"],
+  ["Prohibited sectors", "Foreign investment is prohibited in sectors including lottery, gambling and betting, chit funds, Nidhi companies, trading in transferable development rights and real estate business.", "RBI Master Direction, para 3.1"],
+  ["Price of the shares", "For an unlisted company, not less than the fair value worked out under an internationally accepted pricing method on an arm's length basis, certified by a chartered accountant, a SEBI-registered merchant banker or a practising cost accountant.", "RBI Master Direction, para 8.1.1"],
+  ["Issue of shares", "Shares must be issued within 60 days of receiving the money; otherwise the money is refunded within 15 days after those 60 days.", "RBI Master Direction, para 2.3"],
+  ["FIRC and KYC", "Money received from abroad through banking channels is evidenced by the FIRC, and the KYC of the foreign investor is attached to the form, both obtained through the bank that received the remittance.", "RBI user manual for the SMF-FIRMS application"],
+  ["FIRMS registration", "The company registers in the Entity Master on the RBI's FIRMS portal, and the person filing registers as a business user whose eKYC is verified by the authorised dealer bank.", "RBI user manual for the SMF-FIRMS application"],
+  ["Form FC-GPR", "Filed not later than 30 days from the date of issue of the shares, in the Single Master Form on FIRMS, through the authorised dealer bank.", "FEMA reporting regulations, 2019, regulation 4(1)"],
+  ["Form LLP (I)", "An LLP files it within 30 days of receiving the capital contribution from a person resident outside India.", "FEMA reporting regulations, 2019, regulation 4(6)"],
+  ["FLA return", "A company or LLP that received foreign investment in the previous year, including the current year, files it with the RBI on or before 15 July each year.", "FEMA reporting regulations, 2019, regulation 4(2); RBI FAQs on the FLA return"],
+  ["Late reporting", "A late submission fee, as decided by the RBI, applies to delayed reports.", "FEMA reporting regulations, 2019, regulation 5"],
+];
+
+const FIRST_YEAR = [
+  ["Within 30 days of incorporation", "First meeting of the board of directors.", "Companies Act, 2013, section 173(1)"],
+  ["Within 30 days of registration", "The board appoints the first auditor; if it does not, the members appoint one at an extraordinary general meeting within 90 days.", "Companies Act, 2013, section 139(6)"],
+  ["Within 60 days of receiving share money", "Allot shares to the foreign shareholder, or refund the money within the next 15 days.", "RBI Master Direction, para 2.3"],
+  ["Within 30 days of each allotment", "Form FC-GPR in the Single Master Form on FIRMS, with the FIRC, KYC and valuation certificate.", "FEMA reporting regulations, 2019, regulation 4(1)"],
+  ["Within 180 days of incorporation", "INC-20A declaration that every subscriber has paid for their shares; until it is filed, the company cannot commence business or borrow.", "Companies Act, 2013, section 10A(1)"],
+  ["Through the first financial year", "At least one director who stays in India for 182 days or more; for a newly incorporated company the requirement applies proportionately at the end of its first financial year.", "Companies Act, 2013, section 149(3)"],
+  ["Every year after the first meeting", "At least four board meetings, with not more than 120 days between two consecutive meetings.", "Companies Act, 2013, section 173(1)"],
+  ["By 15 July after the financial year", "Annual return on Foreign Liabilities and Assets (FLA) to the RBI, on provisional figures if the audit is not finished, revised once the accounts are audited.", "FEMA reporting regulations, 2019, regulation 4(2); RBI FAQs on the FLA return"],
+  ["With the income tax return", "Where the company has international transactions with the foreign parent or other associated enterprises: arm's length pricing, transfer pricing documentation and the accountant's report in Form 48, which replaced Form 3CEB.", "Income-tax Act, 2025"],
+];
+
 const TIMELINE = [
   ["Document legalisation abroad", "1 to 4 weeks", "Notarisation and apostille, or consularisation in non-Convention countries; often the longest step and done in parallel with the next one."],
   ["DSC and DIN", "Under 1 week", "Digital signature certificates for directors once identity documents are ready; DINs are allotted through SPICe+."],
@@ -74,119 +129,138 @@ const LEGALISATION = [
 export default function Page() {
   return (
     <ServicePageTemplate
-      relatedPosts={["form-3ceb-due-date-applicability", "foreign-national-director-indian-company"]}
-      pageUrl={`${SITE_URL}/company-registration-india-for-foreigners`}
+      relatedPosts={["foreign-national-director-indian-company", "form-3ceb-due-date-applicability", "first-auditor-appointment-adt-1"]}
+      pageUrl={`${SITE_URL}${slug}`}
       serviceType="Foreign Company Incorporation in India"
       crumbLabel="Company Registration for Foreigners"
-      crumbHref="/company-registration-india-for-foreigners"
+      crumbHref={slug}
       eyebrow="India Entry · Foreign Companies & Founders"
-      h1="Setting Up a Company in India as a Foreign Business: Subsidiary, LLP or Branch"
-      subhead="Entity selection, FDI route checks, document legalisation, SPICe+ incorporation and post-incorporation FEMA reporting for foreign companies and founders setting up in Chennai, Tamil Nadu or elsewhere in India."
-      introHeading="Can a foreign company or foreign national register a company in India?"
-      intro="Yes. Foreign companies and individuals can own up to 100% of an Indian private limited company under the automatic route in most sectors, without prior government approval. Some sectors need government approval or carry foreign-ownership caps, so the first step is checking the FDI Policy for your activity. A private company needs at least two directors and two shareholders, and at least one director must have stayed in India for 182 days during the financial year. After incorporation, the share allotment must be reported to the RBI in Form FC-GPR."
-      citation={{ label: "DPIIT Consolidated FDI Policy (dpiit.gov.in)", href: "https://www.dpiit.gov.in/static/uploads/2025/07/6457fc2703ee6082366c4a958b6473a8.pdf" }}
+      h1="Company Registration in India for Foreigners and Foreign Companies"
+      subhead="Foreign company registration in India usually means incorporating a private limited company owned by the foreign parent or founder, under the automatic route where the sector allows, and then reporting the share allotment to the RBI. We handle the Indian side online from our only office in Anna Nagar, Chennai."
+      introHeading="How does company registration in India for foreigners work?"
+      intro="A foreigner or foreign company registers in India by incorporating a private limited company with the Registrar of Companies through SPICe+ on the MCA portal, usually as a wholly owned subsidiary under the automatic route. The share money comes in through an authorised dealer bank, and the allotment is reported to the RBI in Form FC-GPR within 30 days."
+      citation={{ label: "RBI Master Direction on Foreign Investment in India (rbi.org.in)", href: RBI_FI_MD }}
       keyFacts={[
-        { label: "Foreign ownership", value: "Up to 100% under the automatic route in most sectors; some sectors need government approval or have caps." },
-        { label: "Minimum people", value: "Two directors and two shareholders for a private limited company; one director must have stayed in India for at least 182 days in the financial year." },
+        { label: "Served from", value: "Online from our only office, in Anna Nagar, Chennai; foreign founders send documents by courier or sign digitally." },
+        { label: "Foreign ownership", value: "Up to 100% under the automatic route where the sector allows; government-route sectors need prior approval, and investors from countries sharing a land border with India use the government route." },
+        { label: "Who approves", value: "The Registrar of Companies (MCA) registers companies and LLPs; branch, liaison and project offices come under FEMA, through an AD bank and, in specified cases, the RBI." },
+        { label: "Minimum people", value: "Two directors and two shareholders for a private limited company; one director must stay in India for at least 182 days in the financial year." },
+        { label: "FEMA reporting", value: "Shares issued within 60 days of receiving the money; FC-GPR within 30 days of allotment in the Single Master Form on FIRMS; FLA return every year by 15 July." },
+        { label: "First-year filings", value: "First board meeting and first auditor within 30 days of incorporation, and INC-20A within 180 days." },
         { label: "Usual timeline", value: "About 4 to 10 weeks from document legalisation to bank account and first capital, depending mostly on the apostille or attestation step." },
-        { label: "FEMA reporting", value: "Shares issued within 60 days of receiving the money; FC-GPR on the RBI FIRMS portal within 30 days of allotment; FLA return every year by 15 July." },
-        { label: "First-year filings", value: "INC-20A within 180 days of incorporation and the first auditor within 30 days, then the annual ROC, tax and transfer pricing calendar." },
-        { label: "Served from", value: "Our only office, in Anna Nagar, Chennai; foreign founders are served online, with documents couriered or signed digitally." },
       ]}
-      subServicesHeading="What does company registration in India for a foreign business involve?"
+      subServicesHeading="What do our company formation services in India cover for a foreign business?"
       subServices={[
         { name: "Entity Choice: Subsidiary, LLP or Office", text: "We compare a wholly owned subsidiary, an LLP, and a branch, liaison or project office against what you plan to do in India, covering tax, liability, permitted activities and ongoing compliance." },
         { name: "FDI Route and Sector Check", text: "We check your activity against the FDI Policy and the FEMA (Non-debt Instruments) Rules to confirm whether it falls under the automatic route or needs government approval, and whether any cap applies." },
         { name: "Document Legalisation", text: "Passports, address proofs and the parent's board resolution and incorporation certificate are notarised and apostilled in Hague Convention countries, or consularised at the Indian mission elsewhere. We give you the exact list." },
         { name: "DSC, DIN and SPICe+ Incorporation", text: "We obtain digital signature certificates for directors, file the SPICe+ incorporation forms with name reservation, MOA and AOA on the MCA portal, and secure PAN, TAN and the certificate of incorporation." },
         { name: "Bank Account and Capital Inflow", text: "We help open the company's current account with an authorised dealer bank and ensure share capital is received through banking channels with the KYC and FIRC documents needed for FEMA reporting." },
-        { name: "FC-GPR, INC-20A and First-Year Set-Up", text: "We file FC-GPR on the RBI FIRMS portal within 30 days of share allotment, the INC-20A commencement declaration within 180 days of incorporation, and register for GST and payroll where needed." },
+        { name: "FC-GPR, INC-20A and First-Year Set-Up", text: "We register the company on FIRMS, file FC-GPR within 30 days of share allotment and the INC-20A declaration within 180 days of incorporation, and register for GST and payroll where needed." },
       ]}
       howTo={{
-        heading: "How does a foreign company incorporate an Indian subsidiary from abroad?",
+        heading: "How is a company with foreign shareholders incorporated in India, step by step?",
         steps: [
-          { name: "Confirm structure and FDI route", text: "Decide between a subsidiary, LLP or branch office, and confirm that your sector is open under the automatic route or plan for the government approval process." },
+          { name: "Confirm structure and FDI route", text: "Decide between a subsidiary, LLP or branch office, and confirm that your sector is open under the automatic route or plan for the government approval process. Check the beneficial owners for the land border rule." },
           { name: "Appoint directors and resident director", text: "Identify at least two directors, including one who meets the 182-day India stay requirement, and two shareholders, which can be the foreign parent and a nominee." },
           { name: "Legalise and send documents", text: "Have identity, address and parent-company documents notarised and apostilled or consularised, then courier or upload them for verification." },
           { name: "Obtain DSC and file SPICe+", text: "Directors' digital signatures are issued, the name is reserved, and the SPICe+ forms with MOA and AOA are filed with the Registrar of Companies for incorporation." },
-          { name: "Open bank account and bring in capital", text: "The company opens an account with an authorised dealer bank, the parent remits subscription money, and shares are allotted to the foreign shareholders." },
-          { name: "Complete FEMA and statutory filings", text: "FC-GPR is filed within 30 days of allotment, INC-20A within 180 days of incorporation, and the first auditor, GST and payroll registrations are put in place." },
+          { name: "Open bank account and bring in capital", text: "The company opens an account with an authorised dealer bank, the parent remits the subscription money, and shares are allotted at not less than fair value within 60 days of receipt." },
+          { name: "Complete FEMA and statutory filings", text: "The company registers on FIRMS, FC-GPR is filed within 30 days of allotment, INC-20A within 180 days of incorporation, and the first auditor, GST and payroll registrations are put in place." },
         ],
       }}
       faqs={[
-        { question: "Can a foreigner own 100% of a company in India?", answer: "Yes, 100% foreign ownership is permitted under the automatic route in most sectors, so a foreign parent can hold all the shares of its Indian subsidiary, although some sectors need prior government approval or cap foreign holding, and investors from countries sharing a land border with India need government approval in all sectors. A nominee shareholder is commonly used to meet the two-shareholder minimum." },
-        { question: "Does an Indian subsidiary need a resident director?", answer: "Yes, every Indian company must have at least one director who has stayed in India for at least 182 days during the financial year, under section 149(3) of the Companies Act, 2013. This director can be an Indian citizen or a foreign national living in India. Foreign groups often appoint a senior India employee or a trusted local professional to this role." },
-        { question: "What is the difference between a subsidiary, a branch office and a liaison office?", answer: "A subsidiary is a separate Indian company that can carry on any permitted business, while branch and liaison offices are extensions of the foreign company with restricted activities. A liaison office cannot earn income in India and only represents the parent. Branch, liaison and project offices need RBI approval through an authorised dealer bank, whereas a subsidiary in an automatic-route sector does not." },
-        { question: "How long does it take to register a company in India from abroad?", answer: "The incorporation itself on the MCA portal typically takes a few weeks once documents are ready, but overall timing depends mostly on how quickly foreign documents are legalised. Apostille or consular attestation in the home country often takes longer than the Indian filings. Opening the bank account and receiving capital adds further time before the company is fully operational." },
-        { question: "What is FC-GPR and when is it due?", answer: "FC-GPR is the form an Indian company files on the RBI FIRMS portal to report shares issued to a foreign investor, and it is due within 30 days of the allotment. It is filed through the company's authorised dealer bank with the FIRC, KYC of the investor, and a valuation certificate. Late filing can attract a late submission fee or compounding under FEMA." },
-        { question: "What ongoing compliance applies after incorporation?", answer: "After incorporation, the company files an annual FLA return with the RBI by 15 July, annual ROC filings, income tax returns, and transfer pricing documentation for transactions with the foreign parent. It also needs a statutory audit, board meetings, GST returns if registered, and TDS and payroll filings. Our India subsidiary compliance retainer covers this annual cycle." },
-        { question: "Why set up in Chennai or Tamil Nadu?", answer: "Chennai has an established base in automotive and EV manufacturing, electronics, engineering services and global capability centres, with industrial parks run by SIPCOT around the city. Guidance Tamil Nadu is the state's investment promotion agency and the first point of contact for state incentives and facilitation. A Chennai-based CA firm can deal with the local Registrar, GST offices and banks directly." },
-        { question: "Do you act as the resident director or nominee shareholder?", answer: "No. Your group appoints and trusts the person who meets the 182-day resident director requirement under section 149(3) of the Companies Act, 2013, and the nominee who holds the second share. Both roles should be documented before incorporation. We give you the document list for each person and obtain the directors' digital signature certificates and DINs through SPICe+." },
-        { question: "Can you handle finance and CFO work after the company is formed?", answer: "Yes. Once the company is registered, our India subsidiary compliance and CFO retainer covers the year-end close and statutory audit coordination, monthly management accounts and group reporting packs, GST, TDS and payroll, ROC and board compliance, FEMA reporting such as the annual FLA return, and transfer pricing on transactions with the foreign parent." },
+        { question: "How do I register a foreign company in India?", answer: "Most foreign companies register in India by incorporating a wholly owned private limited company with the Registrar of Companies through SPICe+ on the MCA portal. You check the FDI route for your sector, appoint two directors including one resident in India, legalise the parent's documents, bring in capital through an authorised dealer bank and file FC-GPR with the RBI within 30 days of allotting shares." },
+        { question: "Can a foreigner own 100% of a company in India?", answer: "Yes, where the sector is open to 100% foreign investment under the automatic route, a foreign company or individual can hold the whole economic interest without prior government approval. Some sectors carry caps or need government approval, a few are prohibited, and investors from countries sharing a land border with India must use the government route. A nominee usually holds the second share." },
+        { question: "How is a company with foreign shareholders incorporated in India?", answer: "It is incorporated like any private company, through SPICe+ with the MOA and AOA, but the foreign shareholders' documents are apostilled or consularised first. After incorporation, shares are issued at not less than fair value within 60 days of receiving the money, and the allotment is reported to the RBI in Form FC-GPR within 30 days." },
+        { question: "Should a foreign company choose a subsidiary, LLP, branch or liaison office?", answer: "A subsidiary suits most businesses that will hire, sign contracts or invoice in India. An LLP can take foreign contribution only in sectors open to 100% foreign investment under the automatic route without FDI-linked performance conditions. Branch, liaison and project offices are extensions of the foreign company that come under FEMA through an authorised dealer bank, with restricted activities." },
+        { question: "Does foreign company registration in India need RBI or government approval?", answer: "A subsidiary in an automatic-route sector needs no prior government or RBI approval; the Registrar of Companies incorporates it and the investment is reported to the RBI afterwards. Government-route sectors need prior approval, applied for on DPIIT's Foreign Investment Facilitation Portal. Branch and liaison offices need approval under FEMA through an authorised dealer bank, and project offices must meet FEMA conditions." },
+        { question: "What is FC-GPR and when is it due?", answer: "FC-GPR is the form an Indian company files to report shares issued to a foreign investor, not later than 30 days from the date of issue. It is filed in the Single Master Form on the RBI's FIRMS portal through the company's authorised dealer bank, with the FIRC and the investor's KYC attached. Delayed reporting attracts a late submission fee." },
+        { question: "Does an Indian company with foreign owners need a resident director?", answer: "Yes. Section 149(3) of the Companies Act, 2013 requires every company to have at least one director who stays in India for at least 182 days in the financial year; for a newly incorporated company the requirement applies proportionately. The director can be an Indian citizen or a foreign national living in India. Your group chooses and appoints this person." },
+        { question: "What compliance follows in the first year after incorporation?", answer: "The first board meeting and the first auditor's appointment fall within 30 days of incorporation, and the INC-20A declaration within 180 days. FC-GPR is due within 30 days of each allotment, and the FLA return by 15 July after the year ends. Transactions with the foreign parent need transfer pricing documentation. Our India subsidiary compliance service runs this calendar." },
+        { question: "Do you offer company formation services in India for foreign businesses?", answer: "Yes. We handle the Indian side of company formation for foreign companies and founders online from our only office in Anna Nagar, Chennai: the entity and FDI route check, DSCs, SPICe+ incorporation, bank and capital coordination, FC-GPR and first-year filings. We do not act as resident director or nominee shareholder, and filings outside India stay with your home-country advisers." },
       ]}
       relatedQuestions={[
         { question: "What does annual compliance for an Indian subsidiary involve?", href: "/india-subsidiary-compliance-cfo" },
+        { question: "What FEMA filings follow a foreign investment?", href: "/fema-rbi-compliance" },
+        { question: "Should we hire through an EOR before incorporating?", href: "/eor-vs-subsidiary-india" },
         { question: "How is transfer pricing applied to transactions with the foreign parent?", href: "/transfer-pricing-audit" },
-        { question: "Is an LLP a better choice than a private limited company?", href: "/llp-registration-chennai" },
       ]}
       relatedSlugs={["india-subsidiary-compliance-cfo", "transfer-pricing-audit", "llp-registration-chennai", "outsourced-bookkeeping-services"]}
     >
-      <h2 className="mt-14 text-2xl text-obsidian">How does a foreign company register a business in India, step by step?</h2>
+      <h2 className="mt-14 text-2xl text-obsidian">Which entity should a foreign owner choose in India?</h2>
       <p className="mt-4 max-w-2xl leading-relaxed text-slate">
-        Most foreign businesses register in India by incorporating a private limited company that the foreign parent owns.
-        A branch, liaison or project office is the alternative, but it needs RBI approval through an authorised dealer bank
-        and can do less. For a subsidiary, the sequence is the same whatever the parent country; only the document
-        legalisation changes.
+        Most foreign owners choose a wholly owned private limited company, because it can hire, contract and invoice in
+        India and keeps liability in the Indian company. Companies and LLPs are registered by the Registrar of Companies
+        under the Ministry of Corporate Affairs. Branch, liaison and project offices are not Indian entities: they are
+        places of business of the foreign company, set up under FEMA through an authorised dealer bank.
       </p>
-      <ol className="mt-4 max-w-2xl list-decimal space-y-2 pl-5 text-slate">
-        <li>
-          <span className="font-medium text-obsidian">Check the FDI route.</span> Confirm whether your activity is open to
-          100% foreign investment under the automatic route, which needs no prior government approval, or falls under the
-          government route or a sectoral cap. Investment where a beneficial owner is in, or is a citizen of, a country
-          sharing a land border with India needs government approval in every sector.
-        </li>
-        <li>
-          <span className="font-medium text-obsidian">Choose the shareholders and directors.</span> A private limited
-          company needs at least two shareholders, usually the parent and a nominee, and at least two directors. Under
-          section 149(3) of the Companies Act, 2013, at least one director must stay in India for 182 days or more in the
-          financial year; for a newly incorporated company the requirement applies proportionately.
-        </li>
-        <li>
-          <span className="font-medium text-obsidian">Legalise documents abroad.</span> Passports, address proofs, the
-          parent&apos;s board resolution and its incorporation certificate are notarised and apostilled, or consularised
-          where the country is not a party to the Apostille Convention.
-        </li>
-        <li>
-          <span className="font-medium text-obsidian">Reserve the name and incorporate through SPICe+.</span> Directors
-          obtain digital signature certificates, the name is reserved through SPICe+ Part A on the MCA portal, and SPICe+
-          Part B is filed with the MOA and AOA. DINs are allotted in the same filing, and the certificate of incorporation
-          is issued with the company&apos;s PAN and TAN.
-        </li>
-        <li>
-          <span className="font-medium text-obsidian">Open the bank account and bring in capital.</span> The company
-          opens an account with an authorised dealer bank and the parent remits the subscription money. Shares must be
-          issued within 60 days of receiving it; otherwise the money must be refunded within the following 15 days.
-        </li>
-        <li>
-          <span className="font-medium text-obsidian">Report the allotment and start compliance.</span> FC-GPR is filed
-          on the RBI FIRMS portal within 30 days of the allotment date (see our guide to the{" "}
-          <Link href="/blog/fc-gpr-filing-deadline" className={linkClass}>
-            FC-GPR filing deadline and late submission fee
-          </Link>
-          ), followed by INC-20A within 180 days of incorporation, the first auditor within 30 days, and GST and payroll
-          registrations where needed.
-        </li>
-      </ol>
+      <DataTable head={["Entity", "What it is", "Who approves it", "Usually fits"]} rows={ENTITY_CHOICE} />
       <p className="mt-4 max-w-2xl leading-relaxed text-slate">
-        After the first year, the company files the annual FLA return and reports any further share issues; our page on{" "}
+        The authorised dealer bank forwards a branch, liaison or project office application to the RBI for prior approval
+        where the applicant is from Pakistan; where it is from Bangladesh, Sri Lanka, Afghanistan, Iran, China, Hong Kong or
+        Macau and the office is to be in Jammu and Kashmir, the North East region or the Andaman and Nicobar Islands; where
+        its principal business is defence, telecom, private security or information and broadcasting; or where it is an
+        NGO, a non-profit or a foreign government body. A foreign company that establishes a place of business in India
+        also delivers its documents to the Registrar within 30 days under section 380 of the Companies Act, 2013. Sources:{" "}
+        <ExtLink href={RBI_BO_LO_PO_MD}>RBI Master Direction on branch, liaison and project offices</ExtLink>,{" "}
+        <ExtLink href={RBI_FI_MD}>RBI Master Direction on Foreign Investment in India</ExtLink> (Annex 5 for LLPs) and the{" "}
+        <ExtLink href={COMPANIES_ACT}>Companies Act, 2013 (indiacode.nic.in)</ExtLink>.
+      </p>
+      <p className="mt-4 max-w-2xl leading-relaxed text-slate">
+        If you only need a few people in India while you test the market, compare an{" "}
+        <Link href="/eor-vs-subsidiary-india" className={linkClass}>
+          Employer of Record with a subsidiary
+        </Link>{" "}
+        before choosing an entity.
+      </p>
+
+      <h2 className="mt-14 text-2xl text-obsidian">Which FDI route applies, and what is reported to the RBI?</h2>
+      <p className="mt-4 max-w-2xl leading-relaxed text-slate">
+        The FDI route decides whether you need approval before investing; the reporting rules decide what the Indian
+        company files after the money arrives. Every point below is taken from the RBI&apos;s own texts, cited in the last
+        column, and should be checked against the current version before you sign.
+      </p>
+      <DataTable head={["Point", "What the rule says", "Source"]} rows={FDI_ROUTE} />
+      <p className="mt-4 max-w-2xl leading-relaxed text-slate">
+        Sources: <ExtLink href={RBI_FI_MD}>RBI Master Direction on Foreign Investment in India</ExtLink>, the{" "}
+        <ExtLink href={RBI_REPORTING_REGS}>
+          Foreign Exchange Management (Mode of Payment and Reporting of Non-Debt Instruments) Regulations, 2019
+        </ExtLink>
+        , the <ExtLink href={RBI_SMF_MANUAL}>RBI user manual for the SMF-FIRMS application</ExtLink> and the{" "}
+        <ExtLink href={RBI_FLA_FAQ}>RBI FAQs on the FLA return</ExtLink>. The late submission fee and how it is worked out
+        are covered on our{" "}
         <Link href="/fema-rbi-compliance" className={linkClass}>
-          FEMA and RBI compliance for foreign-owned companies
+          FEMA and RBI compliance
         </Link>{" "}
-        covers that cycle. If the parent is a US corporation, our guide to{" "}
-        <Link href="/india-subsidiary-for-us-companies" className={linkClass}>
-          setting up an India subsidiary for a US company
+        page and in our guide to the{" "}
+        <Link href="/blog/fc-gpr-filing-deadline" className={linkClass}>
+          FC-GPR filing deadline
+        </Link>
+        .
+      </p>
+
+      <h2 className="mt-14 text-2xl text-obsidian">What must a foreign-owned company file in its first year?</h2>
+      <p className="mt-4 max-w-2xl leading-relaxed text-slate">
+        The first year has the most deadlines, and several run from the date of incorporation rather than the financial
+        year. This calendar covers a private limited company owned from abroad; GST, TDS and payroll registrations are added
+        when the company starts trading or hiring.
+      </p>
+      <DataTable head={["When", "What is due", "Law"]} rows={FIRST_YEAR} />
+      <p className="mt-4 max-w-2xl leading-relaxed text-slate">
+        Sources: the <ExtLink href={COMPANIES_ACT}>Companies Act, 2013 (indiacode.nic.in)</ExtLink>, the{" "}
+        <ExtLink href={RBI_FI_MD}>RBI Master Direction on Foreign Investment in India</ExtLink>, the{" "}
+        <ExtLink href={RBI_REPORTING_REGS}>FEMA reporting regulations, 2019</ExtLink> and the{" "}
+        <ExtLink href={RBI_FLA_FAQ}>RBI FAQs on the FLA return</ExtLink>. After the first year, the annual ROC filings,
+        audit, income tax return and FLA return repeat; our{" "}
+        <Link href="/india-subsidiary-compliance-cfo" className={linkClass}>
+          India subsidiary compliance and CFO service
         </Link>{" "}
-        covers Secretary of State apostilles and the points to coordinate with your US CPA.
+        runs that cycle, and our{" "}
+        <Link href="/transfer-pricing-audit" className={linkClass}>
+          transfer pricing service
+        </Link>{" "}
+        prepares the documentation for dealings with the parent.
       </p>
 
       <h2 className="mt-14 text-2xl text-obsidian">How long does each stage of setting up an Indian subsidiary take?</h2>
@@ -215,20 +289,24 @@ export default function Page() {
         ,{" "}
         <Link href="/india-subsidiary-for-uk-companies" className={linkClass}>
           United Kingdom
+        </Link>
+        ,{" "}
+        <Link href="/india-subsidiary-for-singapore-companies" className={linkClass}>
+          Singapore
         </Link>{" "}
-        and{" "}
+        and the{" "}
         <Link href="/india-subsidiary-for-uae-companies" className={linkClass}>
           United Arab Emirates
         </Link>
-        , and{" "}
-        <Link href="/india-subsidiary-for-singapore-companies" className={linkClass}>
-          Singapore
-        </Link>
-        . If you want to hire in India before the company is ready, compare an{" "}
-        <Link href="/eor-vs-subsidiary-india" className={linkClass}>
-          Employer of Record with a subsidiary
-        </Link>
-        .
+        . If the founders already live in India and the company will be run from Tamil Nadu, our page on{" "}
+        <Link href="/company-registration-chennai" className={linkClass}>
+          company registration in Chennai
+        </Link>{" "}
+        covers the local process. Once the company is formed, our{" "}
+        <Link href="/fema-rbi-compliance" className={linkClass}>
+          FEMA and RBI compliance
+        </Link>{" "}
+        service files later share issues, transfers and the annual FLA return.
       </p>
       <CrossBorderSteps country="any" service="company registration in India for a foreign founder" />
     </ServicePageTemplate>

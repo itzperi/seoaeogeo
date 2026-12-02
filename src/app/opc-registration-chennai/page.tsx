@@ -37,7 +37,7 @@ export default function Page() {
       h1="OPC Registration in Chennai"
       subhead="A company with a single owner: limited liability and a corporate identity without needing a co-founder. We handle name approval, SPICe+ filing, nominee consent and the first-year compliance calendar."
       introHeading="What is a One Person Company?"
-      intro="OPC registration in Chennai creates a One Person Company under the Companies Act, 2013: a private company with a single member, who must be an Indian citizen and a natural person. The member names a nominee who takes over if the member dies or becomes incapable. It is incorporated through SPICe+, typically in 7 to 12 working days once documents are ready."
+      intro="OPC registration in Chennai creates a One Person Company under the Companies Act, 2013: a private company with a single member, who must be an Indian citizen and a natural person. A nominee takes over if the member dies or becomes incapable. It is incorporated through SPICe+, typically in 7 to 12 working days once documents are ready."
       citation={{
         label: "MCA FAQs on One Person Company",
         href: "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/company-services/incorporation/one-person-company.html",
@@ -75,6 +75,16 @@ export default function Page() {
           question: "Who can register a One Person Company?",
           answer:
             "Only a natural person who is an Indian citizen can form an OPC, whether living in India or abroad. Companies, LLPs, foreign nationals and minors cannot. The nominee must also be an Indian citizen. One person can be a member of only one OPC and a nominee in only one OPC at a time.",
+        },
+        {
+          question: "How long does OPC registration take in Chennai?",
+          answer:
+            "OPC registration in Chennai usually takes 7 to 12 working days once digital signatures and documents are ready, through the same SPICe+ route as a private limited company. Name objections and weak registered office proof are the usual causes of resubmission, so we check both before filing. After incorporation, the first auditor is appointed within 30 days and INC-20A is filed within 180 days.",
+        },
+        {
+          question: "What are the government fees for OPC registration?",
+          answer:
+            "The government fees for OPC registration are calculated by the MCA portal and shown in the SPICe+ form at the time of filing, because an OPC is incorporated through SPICe+ like any private company. State stamp duty on the e-MoA and e-AoA and the cost of digital signatures for the member, nominee and director are in addition, so confirm the total in the form before you pay.",
         },
         {
           question: "Can an NRI register an OPC in India?",
@@ -116,6 +126,11 @@ export default function Page() {
       relatedPosts={["spice-plus-incorporation-explained", "llp-vs-opc-vs-pvt-ltd", "post-incorporation-compliance-checklist", "add-remove-director"]}
     >
       <h2 className="mt-14 text-2xl text-obsidian">Who is eligible for OPC registration in Chennai?</h2>
+      <p className="mt-4 max-w-3xl leading-relaxed text-slate">
+        Any natural person who is an Indian citizen, living in India or abroad, can register an OPC in Chennai, with another
+        Indian citizen as nominee. One person can be a member of only one OPC and a nominee in only one. Companies, foreign
+        nationals and minors cannot, and at least one director must be resident in India.
+      </p>
       <ul className="mt-4 max-w-3xl space-y-3 text-slate">
         <li>• The member must be a natural person and an Indian citizen. NRIs qualify; foreign nationals and companies do not.</li>
         <li>• The nominee must also be an Indian citizen and a natural person, and must consent in writing.</li>
@@ -126,6 +141,11 @@ export default function Page() {
       </ul>
 
       <h2 className="mt-14 text-2xl text-obsidian">What documents do you need?</h2>
+      <p className="mt-4 max-w-3xl leading-relaxed text-slate">
+        To register an OPC you need identity and address documents for the member, nominee and any other director, proof of
+        the registered office, and proposed names with a short description of the business. PAN and Aadhaar are standard; NRIs
+        also give a passport and overseas address proof, notarised or apostilled as applicable. Your home can be the registered office.
+      </p>
       <ul className="mt-4 max-w-3xl space-y-3 text-slate">
         <li>• PAN, Aadhaar, photograph, address proof, mobile number and email for the member, nominee and any other director.</li>
         <li>• For NRIs: passport and overseas address proof, notarised or apostilled as applicable.</li>
@@ -134,6 +154,11 @@ export default function Page() {
       </ul>
 
       <h2 className="mt-14 text-2xl text-obsidian">How does an OPC compare with a Pvt Ltd and a proprietorship?</h2>
+      <p className="mt-4 max-w-3xl leading-relaxed text-slate">
+        An OPC sits between the two. Like a private limited company, it is a separate legal entity with limited liability and a
+        yearly audit, but it has one member and needs no annual general meeting. Unlike a proprietorship, it protects the
+        owner&apos;s personal assets, but it cannot raise equity until it converts into a private limited company.
+      </p>
       <div className="mt-6 overflow-x-auto rounded-cards border border-ash">
         <table className="w-full min-w-[640px] border-collapse text-sm">
           <thead>

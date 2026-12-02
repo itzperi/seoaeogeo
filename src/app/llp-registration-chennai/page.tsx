@@ -77,6 +77,16 @@ export default function Page() {
             "LLP registration in Chennai typically takes 10 to 15 working days through FiLLiP once DSCs and documents are ready, covering name approval, DIN allotment and incorporation. The LLP agreement must then be filed in Form 3 within 30 days of incorporation. That is a separate deadline: missing it attracts an additional fee even though the LLP is already registered.",
         },
         {
+          question: "Can I get LLP registration near me in Chennai without visiting an office?",
+          answer:
+            "Yes. LLP registration is filed online on the MCA portal, and digital signatures are issued after online video verification, so partners anywhere in Chennai or elsewhere in Tamil Nadu can complete it without visiting an office. For partners who prefer to meet in person, C S Rushil & Co. works from one office in Anna Nagar, near Thirumangalam Metro, Monday to Saturday, 9:30 AM to 6:30 PM.",
+        },
+        {
+          question: "What is the government fee for LLP registration?",
+          answer:
+            "The government fee for LLP registration is worked out by the MCA portal and shown in the FiLLiP form at the time of filing, so confirm the figure there before you pay. Digital signatures for designated partners and stamp duty on the LLP agreement are separate costs, and later forms such as Form 3, Form 8 and Form 11 carry their own MCA fees, with additional fees for late filing.",
+        },
+        {
           question: "What happens if the LLP agreement is not filed within 30 days?",
           answer:
             "If Form 3 is not filed within 30 days of incorporation, an additional fee applies. Under the LLP Rules as amended in 2022, it is a multiple of the normal fee and rises in slabs with the delay, with lower multiples for small LLPs. Where the agreement is silent, default rules in the LLP Act's First Schedule apply.",
@@ -92,14 +102,9 @@ export default function Page() {
             "Only if turnover exceeds ₹40 lakh or the partners' contribution exceeds ₹25 lakh in a financial year. Below both limits the accounts need not be audited, though designated partners still certify Form 8. This is a main compliance saving over a private limited company, which needs an audit every year. A tax audit may still apply under income tax law.",
         },
         {
-          question: "Can an existing partnership firm convert into an LLP?",
+          question: "Can a partnership firm convert into an LLP, and an LLP into a company?",
           answer:
-            "Yes. A firm converts by filing Form 17 with FiLLiP under Section 55 and the Second Schedule of the LLP Act. All partners must become partners of the LLP, and no one else can join at conversion. After approval, assets, liabilities and contracts vest in the LLP, and GST, Udyam and bank accounts move to the LLP's PAN.",
-        },
-        {
-          question: "Can an LLP later convert into a Private Limited Company?",
-          answer:
-            "Yes. An LLP can register as a company under Section 366 of the Companies Act, 2013, by filing URC-1 along with SPICe+. Founders usually do this when an investor wants equity, which an LLP cannot issue. Partners become shareholders, and the business, assets and liabilities continue in the company. We plan the conversion to limit disruption.",
+            "Yes, both are possible. A partnership firm converts into an LLP by filing Form 17 with FiLLiP under Section 55 and the Second Schedule of the LLP Act, 2008; all its partners must become partners of the LLP, and assets, liabilities and contracts vest in the LLP. An LLP can later register as a company under Section 366 of the Companies Act, 2013, through URC-1 with SPICe+, usually when an investor wants equity.",
         },
         {
           question: "What should partners have ready before filing FiLLiP?",
@@ -117,10 +122,10 @@ export default function Page() {
     >
       <h2 className="mt-14 text-2xl text-obsidian">Why do professionals choose an LLP?</h2>
       <p className="mt-4 max-w-3xl leading-relaxed text-slate">
-        For consultancies, design and architecture studios, IT service teams and other professional practices, an LLP solves the main
-        problem with a traditional partnership firm: one partner&apos;s mistake or a firm debt reaching every partner&apos;s personal
-        assets. Partners are not liable for another partner&apos;s wrongful acts, and the LLP continues even when partners change.
-        Regulated professions should check their own institute&apos;s rules on practising through an LLP before registering.
+        Professionals choose an LLP because each partner&apos;s liability is limited to their agreed contribution, so a firm debt
+        or another partner&apos;s wrongful act does not reach their personal assets, and there is no share capital or board
+        procedure to run. The LLP continues when partners change. Regulated professions should first check their own
+        institute&apos;s rules on practising through an LLP.
       </p>
       <p className="mt-4 max-w-3xl leading-relaxed text-slate">
         Two or three consultants setting up together often register a Private Limited Company by default, simply because it is the
@@ -138,6 +143,11 @@ export default function Page() {
       </p>
 
       <h2 className="mt-14 text-2xl text-obsidian">Which conversions can we handle?</h2>
+      <p className="mt-4 max-w-3xl leading-relaxed text-slate">
+        We handle three conversions: a partnership firm into an LLP through Form 17 under Section 55 of the LLP Act, 2008, a
+        private or unlisted public company into an LLP through Form 18, and an LLP into a company through URC-1 with SPICe+
+        under Section 366 of the Companies Act, 2013. The table sets out each one.
+      </p>
       <div className="mt-6 overflow-x-auto rounded-cards border border-ash">
         <table className="w-full min-w-[720px] border-collapse text-sm">
           <thead>
@@ -162,6 +172,11 @@ export default function Page() {
       </div>
 
       <h2 className="mt-14 text-2xl text-obsidian">What annual filings does an LLP have?</h2>
+      <p className="mt-4 max-w-3xl leading-relaxed text-slate">
+        An LLP files two annual MCA forms and an income tax return. Form 11, the annual return, is due by 30 May, and Form 8,
+        the statement of account and solvency, by 30 October. Audit applies only above the turnover or contribution limits,
+        and partner or agreement changes need a filing within 30 days.
+      </p>
       <ul className="mt-4 max-w-3xl space-y-3 text-slate">
         <li>• <strong className="text-obsidian">Form 11 (Annual Return):</strong> within 60 days of the end of the financial year, so by 30 May. Lists partners and their contribution.</li>
         <li>• <strong className="text-obsidian">Form 8 (Statement of Account and Solvency):</strong> within 30 days from the end of six months of the financial year, so by 30 October. Signed by designated partners, and certified by an auditor where audit applies.</li>

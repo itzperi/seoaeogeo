@@ -36,7 +36,7 @@ export default function Page() {
       h1="Startup India (DPIIT) Recognition in Chennai"
       subhead="DPIIT recognition for eligible Chennai startups: eligibility check against the 2026 definition, a clear innovation write-up, the NSWS application, and the Inter-Ministerial Board application for the tax holiday."
       introHeading="What is Startup India registration in Chennai?"
-      intro="Startup India registration in Chennai means obtaining DPIIT recognition for your company, LLP, registered partnership or cooperative society. Under the definition in G.S.R. 108(E), an entity qualifies for up to 10 years from incorporation if turnover stays below ₹200 crore and it works on innovation. You apply online through the National Single Window System, and recognition opens tax and funding schemes."
+      intro="Startup India registration in Chennai means obtaining DPIIT recognition for your company, LLP, registered partnership or cooperative society. Under G.S.R. 108(E), an entity qualifies for up to 10 years from incorporation if turnover stays below ₹200 crore and it works on innovation. You apply online through the National Single Window System, and recognition opens tax and funding schemes."
       citation={{
         label: "Startup India: DPIIT recognition and tax exemption",
         href: "https://www.startupindia.gov.in/content/sih/en/startupgov/startup_recognition_page.html",
@@ -73,6 +73,16 @@ export default function Page() {
           question: "Who is eligible for Startup India recognition in 2026?",
           answer:
             "Under DPIIT's definition in G.S.R. 108(E), a Private Limited Company, registered partnership firm, LLP or cooperative society qualifies for up to 10 years from incorporation if its turnover has stayed below ₹200 crore in every year and it works on innovation or improvement with employment or wealth potential. Deep Tech startups get 20 years and a ₹300 crore limit.",
+        },
+        {
+          question: "What documents are needed for Startup India registration?",
+          answer:
+            "Startup India registration needs the certificate of incorporation or registration, the entity's PAN, details of directors or partners, and a clear write-up of the innovation. Supporting material such as a pitch deck, website, product demo or patents helps DPIIT see what is new about the product. All of it is uploaded with the application on the National Single Window System.",
+        },
+        {
+          question: "Should a startup register as a private limited company or an LLP before applying?",
+          answer:
+            "Register a private limited company if you expect to raise equity or issue ESOPs, because an LLP cannot issue shares. Choose an LLP if outside investment is unlikely and lighter compliance matters more. Both can be recognised by DPIIT and both can apply for the Section 140 tax holiday, while registered partnerships can be recognised but cannot claim that deduction.",
         },
         {
           question: "Can a sole proprietorship or OPC get DPIIT recognition?",
@@ -114,6 +124,11 @@ export default function Page() {
       relatedPosts={["private-limited-vs-llp-chennai-startups", "startup-india-registration", "spice-plus-incorporation-explained", "common-compliance-mistakes-chennai-startups", "virtual-cfo-omr-startups"]}
     >
       <h2 className="mt-14 text-2xl text-obsidian">Who is eligible for DPIIT recognition?</h2>
+      <p className="mt-4 max-w-3xl leading-relaxed text-slate">
+        A private limited company, LLP, registered partnership firm or cooperative society is eligible for DPIIT recognition if
+        it is up to 10 years old, its turnover has stayed below ₹200 crore in every financial year, it works on innovation, and
+        was not formed by splitting or reconstructing an existing business. Deep Tech startups get 20 years and ₹300 crore.
+      </p>
       <div className="mt-6 overflow-x-auto rounded-cards border border-ash">
         <table className="w-full min-w-[560px] border-collapse text-sm">
           <thead>
@@ -134,6 +149,12 @@ export default function Page() {
       </div>
 
       <h2 className="mt-14 text-2xl text-obsidian">What does recognition unlock?</h2>
+      <p className="mt-4 max-w-3xl leading-relaxed text-slate">
+        DPIIT recognition lets a company or LLP apply for the Section 140 startup tax holiday, and gives any recognised startup
+        access to the funding schemes, self-certification and public procurement relaxations listed on the Startup India portal.
+        Investors, incubators and state schemes often ask for the certificate. The tax holiday itself needs a separate
+        Inter-Ministerial Board certificate.
+      </p>
       <ul className="mt-4 max-w-3xl space-y-3 text-slate">
         <li>• <strong className="text-obsidian">Tax holiday:</strong> eligibility to apply for the Section 140 deduction (formerly 80-IAC), for companies and LLPs.</li>
         <li>• <strong className="text-obsidian">Funding schemes:</strong> access to government schemes listed on the Startup India portal, such as the Startup India Seed Fund Scheme, the Credit Guarantee Scheme for Startups and the Fund of Funds.</li>
@@ -144,8 +165,8 @@ export default function Page() {
 
       <h2 className="mt-14 text-2xl text-obsidian">Not incorporated yet?</h2>
       <p className="mt-4 max-w-3xl leading-relaxed text-slate">
-        Recognition needs a registered entity, and only companies and LLPs can claim the tax holiday. If you are still a proprietor or
-        an informal team, start with{" "}
+        If you are not incorporated yet, incorporate first: DPIIT recognition needs a registered entity, and only companies and
+        LLPs can claim the tax holiday. A proprietor or informal team usually starts with{" "}
         <Link href="/private-limited-company-incorporation-chennai" className="text-royal-violet underline underline-offset-2">
           private limited company registration
         </Link>{" "}
