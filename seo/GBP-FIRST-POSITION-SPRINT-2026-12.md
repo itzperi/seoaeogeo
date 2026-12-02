@@ -98,6 +98,8 @@ Read from each public profile and homepage. Searching "ca firm in chennai" from 
 | C4 | Reviews that name the work | When asking, say: "It helps others if you mention what we did for you, in your own words." Smaya's reviews name transfer pricing, 15CA/CB and certificates, and Google turns those into topic chips that match searches | Never write or suggest the review text | Owner |
 | C5 | A recent owner reply | Reply to every review within 48 hours (thank, no client details, no service claims) | ICAI: no solicitation in replies | Owner |
 
+**C1 decision, 2 Dec 2026: dropped.** The owner confirmed the firm name is "C S Rushil & Co"; "Chartered Accountants" is the designation, not part of the name. The Google profile keeps "C S Rushil & Co." and the website keeps the same (a same-day site change to the full name was reverted). The name-match gap to the top 3 therefore stays, and the levers left are C2 (true evening hours, if they exist), C3 to C5 (rating, review content, replies) and the name reports in item 2.
+
 ### Do not copy
 
 | What | Why |
@@ -112,7 +114,7 @@ Read from each public profile and homepage. Searching "ca firm in chennai" from 
 - Smaya's "| Chartered Accountants" may be its real designation; do not report it.
 
 ### Expected effect
-If C1 and C2 are done and the reports succeed, the office-point position for "ca firm in chennai" can move into the top 3 within weeks, because the gap to #1 to #3 is mostly name match and open status, not reviews. "Best CA firm in Chennai" still needs C3: it follows the rating.
+With C1 dropped, the fastest lever is item 2: if Google corrects the keyword-stuffed names of #1 and Rits & Associates, those listings lose their name match and the firm moves up without changing anything of its own. After that, true evening hours (C2, only if real) and the review pace (C3) decide the order. "Best CA firm in Chennai" follows the rating, so C3 matters most there.
 
 ## Re-check
 
