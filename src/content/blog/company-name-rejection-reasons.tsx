@@ -58,6 +58,13 @@ export default function Body() {
         Ministry of Corporate Affairs (MCA) assesses names and how to choose two
         options that are likely to pass.
       </p>
+      <p>
+        When we handle{" "}
+        <Link href="/private-limited-company-incorporation-chennai">private limited company registration in Chennai</Link>,
+        proposed names are checked against MCA and trademark records before
+        SPICe+ Part A is filed, which is where most of the problems below are
+        caught.
+      </p>
 
       <h2>Where does name approval happen?</h2>
       <p>

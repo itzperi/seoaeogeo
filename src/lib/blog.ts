@@ -506,9 +506,9 @@ export const BLOG_INDEX: BlogPostMeta[] = [
   },
   {
     slug: "government-fees-company-registration",
-    title: "Government Fees for Company Registration in India (2026)",
+    title: "Company Registration Govt Fees in India 2026: MCA and Stamp Duty",
     description:
-      "Statutory costs of registering a company in India: the MCA fee and zero-fee band, name reservation, PAN, TAN, Tamil Nadu stamp duty, OPC rules and DSC.",
+      "MCA fee is nil for SPICe+ companies up to Rs. 15 lakh authorised capital; PAN Rs. 66, TAN Rs. 65, state stamp duty and DSC are extra. Government costs only.",
     date: "2026-10-20",
     updated: "2026-11-13",
     excerpt:

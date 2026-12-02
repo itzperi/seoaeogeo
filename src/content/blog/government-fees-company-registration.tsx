@@ -3,9 +3,9 @@ import Link from "next/link";
 
 export const meta: BlogPostMeta = {
   slug: "government-fees-company-registration",
-  title: "Government Fees for Company Registration in India (2026)",
+  title: "Company Registration Govt Fees in India 2026: MCA and Stamp Duty",
   description:
-    "Statutory costs of registering a company in India: the MCA fee and zero-fee band, name reservation, PAN, TAN, Tamil Nadu stamp duty, OPC rules and DSC.",
+    "MCA fee is nil for SPICe+ companies up to Rs. 15 lakh authorised capital; PAN Rs. 66, TAN Rs. 65, state stamp duty and DSC are extra. Government costs only.",
   date: "2026-10-20",
   updated: "2026-11-13",
   excerpt:
@@ -61,6 +61,14 @@ export default function Body() {
         Every figure below is drawn from official MCA guidance at the time of
         writing. Government fees change from time to time, so verify the
         current amount on the MCA portal before you pay.
+      </p>
+      <p>
+        These costs differ by structure: an LLP, a partnership firm and a
+        proprietorship each have their own route and charges. Our guide to{" "}
+        <Link href="/company-registration-chennai">company registration in Chennai</Link>{" "}
+        compares the structures, and{" "}
+        <Link href="/private-limited-company-incorporation-chennai">private limited company registration in Chennai</Link>{" "}
+        covers the SPICe+ filing these fees are paid through.
       </p>
 
       <h2>What are the statutory costs of registering a company?</h2>

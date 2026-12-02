@@ -60,6 +60,12 @@ export default function Body() {
         2023. This post explains how the duty works for a Tamil Nadu company,
         and how SPICe+ calculates and collects it.
       </p>
+      <p>
+        Stamp duty is one of several government charges in a Chennai
+        incorporation. Our page on{" "}
+        <Link href="/private-limited-company-incorporation-chennai">private limited company registration in Chennai</Link>{" "}
+        lists them together, with the steps and documents.
+      </p>
 
       <h2>Why is stamp duty payable on the MoA and AoA?</h2>
       <p>

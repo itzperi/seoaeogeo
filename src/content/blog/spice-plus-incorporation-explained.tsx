@@ -62,6 +62,12 @@ export default function Body() {
         signatures and name reservation to the certificate of incorporation, and
         lists the defects that most often send applications back.
       </p>
+      <p>
+        SPICe+ is only for companies. If you are still choosing between a
+        private limited company, an LLP, an OPC or a partnership firm, our guide
+        to <Link href="/company-registration-chennai">company registration in Chennai</Link>{" "}
+        compares them and shows which authority each one is filed with.
+      </p>
 
       <h2>What is SPICe+ and how does it work in 2026?</h2>
       <p>
