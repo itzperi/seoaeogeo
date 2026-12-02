@@ -6,7 +6,7 @@ Part of the all-services growth system for C S Rushil & Co. Companion file: `03-
 
 **Data windows:** "3mo" = 27 Sep to 27 Nov 2026; "28d" = 31 Oct to 27 Nov 2026. "imp" = impressions, "pos" = average position.
 
-**One note on the brief:** the owner's brief itself is not in the repository. The city list and the keyword categories below are the ones the task named. The 14 countries, 15 industries and 16 pillars were not listed in the task, so I used the set the site and GSC data support (stated in each section). If the brief's lists differ, swap rows; the decision rules stay the same.
+**One note on the brief:** the brief's exact lists are in `_OWNER-BRIEF-LISTS.md`. The country table (3.2) now uses the brief's 14 countries (Switzerland in place of New Zealand). The industry table (3.3) and the clusters (section 5) were drafted before that file existed: where they differ from the brief's 15 industries and 16 clusters, use the brief's lists; the decision rules stay the same.
 
 **Adaptations made (one line each):**
 - Metro and most out-of-town city pages are called doorways where that is true (rule 7); no new city, pincode or locality page is proposed.
@@ -169,7 +169,7 @@ Also on the site but not in the brief's list: `/company-registration-thoothukudi
 
 ### 3.2 Countries (14)
 
-Set used: USA, UK, UAE, Singapore, Australia, Canada, New Zealand, Saudi Arabia, Qatar, Kuwait, Oman, Bahrain, Germany, Netherlands. Threshold from earlier owner decisions: a country page needs 300 impressions in 28 days, a distinct legal angle and owner approval. In every country the firm prepares; the local CPA or agent files (rule 10).
+Set used (the brief's 14, per `_OWNER-BRIEF-LISTS.md`): USA, UK, UAE, Singapore, Australia, Canada, Switzerland, Saudi Arabia, Qatar, Kuwait, Oman, Bahrain, Germany, Netherlands. Threshold from earlier owner decisions: a country page needs 300 impressions in 28 days, a distinct legal angle and owner approval. In every country the firm prepares; the local CPA or agent files (rule 10).
 
 | Country | 28d imp / pos (site-wide) | What exists | Decision | Reason |
 |---|---|---|---|---|
@@ -179,7 +179,7 @@ Set used: USA, UK, UAE, Singapore, Australia, Canada, New Zealand, Saudi Arabia,
 | Singapore | 223 / 11.1 | NRI Singapore (209 / 8.1), subsidiary (261 / 14.9), bookkeeping (0), 4 Singapore guides (2 dated 1 Dec, 15 Dec, 29 Dec) | **Keep** | Publish guides only after CA sign-off |
 | Australia | 54 / 18.3 | Bookkeeping Australia (0), BAS guide | **Keep** (indexing first); NRI Australia **Do not build** | Under threshold; add a section to the NRI hub. Firm is not a TPB-registered agent |
 | Canada | 49 / 6.0 | Nothing | NRI Canada **Do not build** (hub section); `/outsourced-bookkeeping-canada` **NEW: owner approval (O-CA)**, priority P3 | Distinct angle is real (CRA, GST/HST, provincial rules, what the Canadian accountant files) but demand is well under 300 |
-| New Zealand | 4 | Nothing | **Do not build** | No demand |
+| Switzerland | 15 / 4.6 | Nothing | **Do not build** | No demand (15 impressions in 28 days); Swiss founders are served by the foreigners hub and the subsidiary pages |
 | Saudi Arabia | 70 / 6.6 | NRI Gulf page (437 / 8.9) | **Improve** the Gulf page | Under threshold per country (O-GCC); one verified FAQ per country, country names in the title (Wave 2) |
 | Qatar | 33 / 5.5 | Gulf page | **Improve** Gulf page | "tax for nri in qatar" 17 / 17.3 |
 | Kuwait | 27 / 7.7 | Gulf page | **Improve** Gulf page | "tax for nri in kuwait" 11 / 22.6 |
