@@ -4,6 +4,11 @@
 export const SITE_URL = "https://www.csrushil.com";
 export const BUSINESS_NAME = "C S Rushil & Co.";
 export const BUSINESS_LEGAL_NAME = "C S Rushil & Co, Chartered Accountants";
+// The name on the signboard, the letterhead and the Google Business Profile
+// (owner confirmed 2 Dec 2026). NAP blocks and the firm schema use it so the
+// website and the profile match character for character. Never add a place
+// or service word to it.
+export const GBP_NAME = "C S Rushil & Co, Chartered Accountants";
 export const FOUNDER_NAME = "CA Rushil C S";
 export const FOUNDER_CREDENTIALS = "Certified FAFD, Start-up Mentor";
 // Regulatory identifiers. Leave null until the firm supplies the real value:
