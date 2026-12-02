@@ -98,8 +98,6 @@ Read from each public profile and homepage. Searching "ca firm in chennai" from 
 | C4 | Reviews that name the work | When asking, say: "It helps others if you mention what we did for you, in your own words." Smaya's reviews name transfer pricing, 15CA/CB and certificates, and Google turns those into topic chips that match searches | Never write or suggest the review text | Owner |
 | C5 | A recent owner reply | Reply to every review within 48 hours (thank, no client details, no service claims) | ICAI: no solicitation in replies | Owner |
 
-**C1 status, 2 Dec 2026:** the owner confirmed the signboard and letterhead read "C S Rushil & Co., Chartered Accountants". The website now matches: `GBP_NAME` in `src/lib/site.ts`, the firm schema `name` (with "C S Rushil & Co." as `alternateName`), the Google profile strip, the footer and the top of `llms.txt`. Running text keeps the short form. **Next: the owner changes the profile name** (Business Profile → Edit profile → Business name → "C S Rushil & Co., Chartered Accountants" → Save). Then update the same name on Justdial, Bing Places, Apple Business Connect, LinkedIn and Facebook, so every listing matches.
-
 ### Do not copy
 
 | What | Why |

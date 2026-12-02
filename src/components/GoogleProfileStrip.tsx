@@ -4,7 +4,6 @@ import {
   BUSINESS_HOURS,
   BUSINESS_NAME,
   GBP_DIRECTIONS_URL,
-  GBP_NAME,
   GBP_URL,
   PHONE_DISPLAY,
   PHONE_TEL,
@@ -26,7 +25,7 @@ export default function GoogleProfileStrip({ service }: { service?: string }) {
             {service ? `Where can you meet us about ${service}?` : `Where is ${BUSINESS_NAME} on Google?`}
           </h2>
           <address className="mt-4 not-italic text-[15px] leading-relaxed text-carbon">
-            <strong>{GBP_NAME}</strong>
+            <strong>{BUSINESS_NAME}</strong>
             <br />
             {ADDRESS_FULL}
             <br />
