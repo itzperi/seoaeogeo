@@ -69,6 +69,51 @@ The rating shows to one decimal. At 59 reviews averaging 4.8, the profile needs 
 
 These assume items 1 to 3 run every week. If the keyword-stuffed names are corrected, the office-point positions can move faster.
 
+## What the top 3 do, and what to copy (checked 2 Dec 2026, evening IST)
+
+Read from each public profile and homepage. Searching "ca firm in chennai" from the Anna Nagar office.
+
+| | #1 K.Balamurugan CA | #2 Smaya and Associates | #3 R.P. Madhu & Co. | C S Rushil & Co. (#10) |
+|---|---|---|---|---|
+| Name on Google | "K.Balamurugan CA, Chartered Accountants in Chennai" | "Smaya and Associates \| Chartered Accountants" | "R.P. Madhu & Co., Chartered Accountants" | "C S Rushil & Co." |
+| Distance from the search point | about 0.5 km | about 2 km | about 1.4 km | about 0.1 km |
+| Rating (reviews) | 4.9 (35) | 5.0 (48) | 5.0 (**1**) | 4.8 (59) |
+| Latest review / owner reply | years old / 3 years ago | about a year ago | 2 months ago | 6 months on the default sort |
+| Photos | 16 | 5 | 0 | 19 |
+| Posts | none seen | none seen | none seen | weekly (latest 5 days ago) |
+| Primary category | Chartered accountant | Chartered accountant | Certified public accountant | Chartered accountant |
+| Hours shown at search time | **Open, closes 9:30 PM** | Closed, opens 10 AM | **Open, closes 9 PM** | Closed, opens 9:30 AM |
+| Website | auditdsa.in (title "D Subramanyam Associates", about 720 words) | taxmarket.in ("Top Audit Firm in Chennai \| Best ...") | rpm-co.in (about 340 words, no schema) | csrushil.com (title and H1 "CA Firm in Chennai", about 2,560 words, schema) |
+| Review text | "tax filing", "accurate filing" | names the work: transfer pricing, NRI 15CA/CB, net worth certificate, auditor | one review | general praise; one review still has pasted template text |
+
+**What this shows.** The top 3 do not win on activity: none posts, two have fewer photos, all have weaker websites. #3 ranks with a single review. What they share is (1) **"Chartered Accountants" in the name Google shows**, which makes the profile match the words searched, and (2) for #1 and #3, **being open at the time of the search** (open until 9 or 9:30 PM; open-now status counts at search time). #1 and #2 add (3) **a 4.9 or 5.0 rating**, which is what "best" searches weigh.
+
+### Copy these (legitimate)
+
+| # | What they do | How C S Rushil copies it | Rule that keeps it safe | Who |
+|---|---|---|---|---|
+| C1 | "Chartered Accountants" in the displayed name | Change the profile name to **"C S Rushil & Co., Chartered Accountants"**. This is the firm's own legal name (`BUSINESS_LEGAL_NAME` in `src/lib/site.ts` and `legalName` in the schema) and the designation ICAI requires on its stationery, so it is the real-world name, not keyword stuffing. **Only if** the signboard and letterhead show that full name; if the board says only "C S Rushil & Co.", update the board first. Expect Google to re-review the profile for a few days after a name edit. | Google: the name must match the real-world name used consistently on signage and stationery. Never add "in Chennai", "best", "CA firm" or any service word | Owner, then agent updates the site's display name and schema `name` to match the same day |
+| C2 | Open in the evening | Set hours to the hours the firm actually answers calls and WhatsApp. If CA Rushil or someone at the firm does take calls until 8 or 9 PM Monday to Saturday, set that; the US evening-call plan already needs it. If not, keep 9:30 AM to 6:30 PM. | Hours must be true; false hours get reported and suspended. Change `BUSINESS_HOURS` in `src/lib/site.ts` and the schema the same day so they match | Owner decides; agent updates the site |
+| C3 | 4.9 to 5.0 rating | Ask every client after every finished job (item 1 above). About 20 five-star reviews in a row lift the shown rating from 4.8 to 4.9 | No incentives, no gating, no scripted text, no office Wi-Fi | Owner |
+| C4 | Reviews that name the work | When asking, say: "It helps others if you mention what we did for you, in your own words." Smaya's reviews name transfer pricing, 15CA/CB and certificates, and Google turns those into topic chips that match searches | Never write or suggest the review text | Owner |
+| C5 | A recent owner reply | Reply to every review within 48 hours (thank, no client details, no service claims) | ICAI: no solicitation in replies | Owner |
+
+### Do not copy
+
+| What | Why |
+|---|---|
+| "in Chennai" or "in Anna Nagar" added to the name (#1, Rits & Associates) | Breaks Google's name rule; can get the profile suspended. Report it instead (item 2) |
+| "Top", "Best" in website titles (taxmarket.in) | ICAI: no superlative self-claims; the site's October decision already removed "best" |
+| A thin website | The firm's site is already the strongest of the four; keep it |
+
+### Evidence for the name reports (item 2)
+- K.Balamurugan's website (auditdsa.in) is titled "D Subramanyam Associates", while the Google name is "K.Balamurugan CA, Chartered Accountants in Chennai". Attach a screenshot of both to the "Suggest an edit" and, if refused, to the Business Redressal Complaint Form.
+- "Rits & Associates | Chartered Accountants in Anna Nagar": the "in Anna Nagar" part is a location keyword, not part of a firm name.
+- Smaya's "| Chartered Accountants" may be its real designation; do not report it.
+
+### Expected effect
+If C1 and C2 are done and the reports succeed, the office-point position for "ca firm in chennai" can move into the top 3 within weeks, because the gap to #1 to #3 is mostly name match and open status, not reviews. "Best CA firm in Chennai" still needs C3: it follows the rating.
+
 ## Re-check
 
 Next check **16 Dec 2026**, same three rows plus Kilpauk (13.083, 80.242) and Mogappair (13.083, 80.175), signed out, zoom 15. Add the rows to this file.
