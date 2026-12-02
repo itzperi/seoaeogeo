@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import ComparisonTable from "@/components/ComparisonTable";
 import Link from "next/link";
 import PostLink from "@/components/PostLink";
 import ServicePageTemplate from "@/components/ServicePageTemplate";
@@ -53,6 +52,26 @@ const FIRM_FEES = [
   { item: "Registration fee, only if the deed itself is registered as a document at a Sub-Registrar's office", law: "Tamil Nadu registration fees", fee: "1% of the capital" },
 ];
 
+const REGISTERED_VS_UNREGISTERED = [
+  { point: "Enforcing contracts against third parties", registered: "Can sue to enforce contracts", unregistered: "Cannot sue to enforce a contract (Section 69)" },
+  { point: "Dealings with banks and departments", registered: "Registration certificate available", unregistered: "No registration certificate to show" },
+  { point: "Registration", registered: "Optional; with the Registrar of Firms", unregistered: "Not registered" },
+  { point: "Partner changes", registered: "Recorded by deed and notice to the Registrar", unregistered: "Recorded by deed only" },
+];
+
+// Firm to LLP: section 55 and the Second Schedule (paragraph numbers below), Limited Liability Partnership Act, 2008.
+// Firm to company: sections 366, 368, 369 and 370, Companies Act, 2013. Both read on indiacode.gov.in on 2 December 2026.
+const CONVERSION_ROUTES = [
+  { point: "Law", llp: "Section 55 and the Second Schedule, Limited Liability Partnership Act, 2008.", company: "Section 366, Companies Act, 2013, which lets a partnership firm register as a company." },
+  { point: "Who must join", llp: "All partners of the firm, and no one else, become the LLP's partners (paragraph 3).", company: "Two or more members. With fewer than seven members, it registers as a private company (section 366(2))." },
+  { point: "Consent and filing", llp: "All partners sign a statement filed with the Registrar on the MCA portal, together with the LLP incorporation document (paragraph 4).", company: "Members assent at a meeting called for the purpose; to become a limited company, at least three-fourths of those present must agree (section 366(2)). The application goes to the Registrar of Companies in the prescribed manner." },
+  { point: "What carries over", llp: "All property, assets, rights, liabilities, obligations and the whole undertaking vest in the LLP without a further deed. Agreements, contracts, employment and pending cases continue (paragraphs 7 to 13).", company: "All property vests in the company (section 368). Debts, obligations and contracts from before registration are unaffected (section 369), and pending legal proceedings continue (section 370)." },
+  { point: "Licences and approvals", llp: "Carry over, subject to the law under which each was issued (paragraph 15). Any authority holding registered property must be told (paragraph 8).", company: "Checked with each issuing authority and moved into the company's name." },
+  { point: "Earlier debts", llp: "Former partners stay personally liable, jointly and severally with the LLP, for debts and contracts from before conversion (paragraph 16).", company: "Rights and liabilities for debts and contracts from before registration continue (section 369)." },
+  { point: "What must be redone", llp: "A new PAN for the LLP, then GST registration, Udyam and bank mandates moved to it, and each licensing authority told. The Registrar of Firms must be told within 15 days (paragraph 5).", company: "A new PAN for the company, then GST registration, Udyam, bank mandates and licences moved to it." },
+  { point: "After conversion", llp: "The firm is deemed dissolved (paragraph 7). For 12 months, all official correspondence states the conversion and the firm's old name and registration number (paragraph 17).", company: "The company follows Companies Act compliance from then on, including annual filings with the Registrar of Companies." },
+];
+
 export default function Page() {
   return (
     <ServicePageTemplate
@@ -102,9 +121,9 @@ export default function Page() {
             "No. Registration with the Registrar of Firms is optional under the Indian Partnership Act, 1932, but an unregistered firm has real disadvantages. Under Section 69, it cannot sue a third party to enforce a contract, and partners cannot sue the firm or each other to enforce deed rights. Banks and government departments often ask for the registration certificate.",
         },
         {
-          question: "Who is the Registrar of Firms in Tamil Nadu?",
+          question: "Who is the Registrar of Firms for a partnership firm in Chennai?",
           answer:
-            "The Registrar of Firms sits in the Tamil Nadu Registration Department, not with the Registrar of Companies. The Inspector General of Registration acts as Registrar of Firms at the head office, and the District Registrars (Administration) function as Registrar of Firms for their districts. Under Section 58, the statement goes to the Registrar for the area where any place of business of the firm is situated.",
+            "The Registrar of Firms sits in the Tamil Nadu Registration Department, not with the Registrar of Companies. The District Registrars (Administration) act as Registrar of Firms for their districts, and the Inspector General of Registration does so at the head office. Under Section 58, a Chennai firm files with the Registrar for the area where any of its places of business is situated, online on tnreginet.",
         },
         {
           question: "What is Form C for a partnership firm in Tamil Nadu?",
@@ -122,9 +141,9 @@ export default function Page() {
             "The Registration Department's tnreginet portal lists stamp duty of Rs. 1,000 on a partnership instrument where the capital exceeds Rs. 500, and Rs. 50 where it does not. The Indian Stamp (Tamil Nadu Amendment) Act, 2023 raised the earlier Rs. 300 rate. Under-stamped deeds can be impounded, so check the current figure before signing.",
         },
         {
-          question: "What is the government fee to register a partnership firm on tnreginet?",
+          question: "How do you register a partnership firm online in Tamil Nadu?",
           answer:
-            "tnreginet's Duty and Fees page lists Rs. 200 for filing the Section 58 statement that registers a firm, and Rs. 50 for each later statement or notice, such as a change of address, a new branch or a partner retiring. Stamp duty on the deed is separate, and none of these figures includes professional fees.",
+            "Firm registration in Tamil Nadu is done online on tnreginet, under Rule 20 added to the Tamil Nadu Partnership (Registration of Firms) Rules, 1932 in October 2021. You create a user account, enter the Form No. I particulars exactly as in the deed, upload the stamped deed and partners' ID proofs, and pay the Rs. 200 fee listed on tnreginet. Later changes are filed online at Rs. 50 each.",
         },
         {
           question: "How many partners can a partnership firm have?",
@@ -137,9 +156,9 @@ export default function Page() {
             "You execute a supplementary or retirement deed recording the change and notify the Registrar of Firms under Section 63 of the Indian Partnership Act. The firm's PAN stays the same, but GST details, bank mandates and authorised signatories must be updated. Until public notice of retirement is given, a retiring partner can remain liable for the firm's acts.",
         },
         {
-          question: "Should we register a partnership firm or an LLP?",
+          question: "Is partnership deed registration the same as registering the firm?",
           answer:
-            "Choose a partnership firm if you want the simplest set-up and are comfortable with unlimited, joint liability. Choose an LLP if partners want their personal assets protected and can handle two annual MCA filings. An existing partnership firm can convert into an LLP later by filing Form 17, so starting as a firm does not close that door.",
+            "No. Registering the firm with the Registrar of Firms under Section 58 uses the stamped deed signed by all partners. Registering the deed itself as a document at a Sub-Registrar's office is a separate step, with a registration fee of 1% of the capital listed on tnreginet. We advise whether it is worth doing, especially where a partner brings land or a building into the firm as capital.",
         },
       ]}
       relatedQuestions={[
@@ -151,13 +170,13 @@ export default function Page() {
       relatedPosts={["convert-partnership-firm-to-llp", "llp-vs-opc-vs-pvt-ltd", "gst-threshold-is-a-trigger", "msme-udyam-registration-checklist"]}
     >
       <h2 className="mt-14 text-2xl text-obsidian">Who should register a partnership firm?</h2>
-      <p className="mt-4 max-w-3xl leading-relaxed text-slate">
+      <p className="mt-4 max-w-3xl font-medium leading-relaxed text-obsidian">
         A partnership firm works for businesses run by two or more people who trust each other, keep the business small to medium in
         size and do not plan to bring in outside investors. Common examples are family trading businesses, small manufacturing units,
-        contractors and local service businesses. There are no MCA filings and no mandatory company audit, so running costs stay low.
+        contractors and local service businesses.
       </p>
       <p className="mt-4 max-w-3xl leading-relaxed text-slate">
-        The trade-off is liability. Every partner is personally liable, jointly and severally, for all the firm&apos;s debts, including
+        There are no MCA filings and no mandatory company audit, so running costs stay low. The trade-off is liability. Every partner is personally liable, jointly and severally, for all the firm&apos;s debts, including
         those caused by another partner. If your business borrows heavily, signs large contracts or carries product risk, compare an LLP
         or Private Limited Company on our{" "}
         <Link href="/company-registration-chennai" className="text-royal-violet underline underline-offset-2">
@@ -311,6 +330,11 @@ export default function Page() {
       </p>
 
       <h2 className="mt-14 text-2xl text-obsidian">What compliance applies after registration?</h2>
+      <p className="mt-4 max-w-3xl font-medium leading-relaxed text-obsidian">
+        A registered firm files an income tax return every year, with a tax audit if turnover or receipts cross the limits. It
+        files GST returns if registered under GST and TDS returns where it deducts tax. Professional tax applies in Tamil Nadu,
+        and the Registrar of Firms must be told whenever the partners, the firm name or addresses change.
+      </p>
       <ul className="mt-4 max-w-3xl space-y-3 text-slate">
         <li>• Income tax return for the firm every year, with a tax audit if turnover or receipts cross the income tax limits.</li>
         <li>• GST returns, if the firm is registered under GST.</li>
@@ -320,6 +344,11 @@ export default function Page() {
       </ul>
 
       <h2 className="mt-14 text-2xl text-obsidian">How are deed changes handled?</h2>
+      <p className="mt-4 max-w-3xl font-medium leading-relaxed text-obsidian">
+        Each change is reported to the Registrar of Firms by a statement or notice under Sections 60 to 63 of the Indian
+        Partnership Act, with the Rs. 50 fee listed on tnreginet. A change in the firm name, place of business or partners also
+        needs an amended or supplementary deed, and partner changes need PAN, GST and bank records updated.
+      </p>
       <div className="mt-6 overflow-x-auto rounded-cards border border-ash">
         <table className="w-full min-w-[640px] border-collapse text-sm">
           <thead>
@@ -340,16 +369,81 @@ export default function Page() {
           </tbody>
         </table>
       </div>
-      <ComparisonTable
-        heading="What is the difference between a registered and an unregistered partnership firm?"
-        columns={["Point", "Registered firm", "Unregistered firm"]}
-        rows={[
-          ["Enforcing contracts against third parties", "Can sue to enforce contracts", "Cannot sue to enforce a contract (Section 69)"],
-          ["Dealings with banks and departments", "Registration certificate available", "No registration certificate to show"],
-          ["Registration", "Optional; with the Registrar of Firms", "Not registered"],
-          ["Partner changes", "Recorded by deed and notice to the Registrar", "Recorded by deed only"],
-        ]}
-      />
+
+      <h2 className="mt-14 text-2xl text-obsidian">What is the difference between a registered and an unregistered partnership firm?</h2>
+      <p className="mt-4 max-w-3xl font-medium leading-relaxed text-obsidian">
+        Both are lawful partnerships, because registration is optional. The difference shows when something goes wrong: under
+        Section 69, an unregistered firm cannot sue a third party to enforce a contract, and its partners cannot sue the firm or
+        each other to enforce deed rights. A registered firm can, and has a certificate to show banks.
+      </p>
+      <div className="mt-6 overflow-x-auto rounded-cards border border-ash">
+        <table className="w-full min-w-[640px] border-collapse text-sm">
+          <thead>
+            <tr className="bg-fog text-left">
+              <th className="p-4 font-medium text-obsidian">Point</th>
+              <th className="p-4 font-medium text-obsidian">Registered firm</th>
+              <th className="p-4 font-medium text-obsidian">Unregistered firm</th>
+            </tr>
+          </thead>
+          <tbody className="bg-paper">
+            {REGISTERED_VS_UNREGISTERED.map((row) => (
+              <tr key={row.point} className="border-t border-ash">
+                <td className="p-4 font-medium text-obsidian">{row.point}</td>
+                <td className="p-4 text-slate">{row.registered}</td>
+                <td className="p-4 text-slate">{row.unregistered}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <h2 className="mt-14 text-2xl text-obsidian">When should a partnership firm become an LLP or a private limited company?</h2>
+      <p className="mt-4 max-w-3xl font-medium leading-relaxed text-obsidian">
+        Consider converting when the partners want their personal assets protected from business debts, when lenders, large
+        clients or tenders prefer a body corporate, or when an investor wants shares. An LLP gives limited liability while keeping
+        a partnership structure; a private limited company suits a business that plans to raise equity. In both routes the same
+        business carries on.
+      </p>
+      <div className="mt-6 overflow-x-auto rounded-cards border border-ash">
+        <table className="w-full min-w-[640px] border-collapse text-sm">
+          <thead>
+            <tr className="bg-fog text-left">
+              <th className="p-4 font-medium text-obsidian">Point</th>
+              <th className="p-4 font-medium text-obsidian">Partnership firm to LLP</th>
+              <th className="p-4 font-medium text-obsidian">Partnership firm to private limited company</th>
+            </tr>
+          </thead>
+          <tbody className="bg-paper">
+            {CONVERSION_ROUTES.map((row) => (
+              <tr key={row.point} className="border-t border-ash">
+                <td className="p-4 font-medium text-obsidian">{row.point}</td>
+                <td className="p-4 text-slate">{row.llp}</td>
+                <td className="p-4 text-slate">{row.company}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p className="mt-4 max-w-3xl leading-relaxed text-slate">
+        If limited liability is the main aim and every partner will stay on, the LLP route fits; our{" "}
+        <Link href="/llp-registration-chennai" className="text-royal-violet underline underline-offset-2">
+          LLP registration in Chennai
+        </Link>{" "}
+        page covers the LLP side. If the plan includes outside investors or issuing shares, see{" "}
+        <Link href="/private-limited-company-incorporation-chennai" className="text-royal-violet underline underline-offset-2">
+          private limited company incorporation in Chennai
+        </Link>
+        . In either route the new entity takes on the firm&apos;s liabilities along with its assets, so we review the books, GST
+        position and licences before filing. The statutory text is on India Code: the{" "}
+        <a href="https://indiacode.gov.in/items/45c1cda2-f1cf-4a08-a729-74cd810a189a" target="_blank" rel="noopener noreferrer" className="text-royal-violet underline underline-offset-2">
+          Second Schedule to the LLP Act, 2008
+        </a>{" "}
+        and the{" "}
+        <a href="https://indiacode.gov.in/act/f5bbbf6b-4247-400f-80fa-38c605132a8f" target="_blank" rel="noopener noreferrer" className="text-royal-violet underline underline-offset-2">
+          Companies Act, 2013
+        </a>
+        .
+      </p>
     </ServicePageTemplate>
   );
 }

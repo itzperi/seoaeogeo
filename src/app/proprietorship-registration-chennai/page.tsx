@@ -73,9 +73,14 @@ export default function Page() {
       ]}
       faqs={[
         {
-          question: "Is there a registration certificate for a sole proprietorship?",
+          question: "Is there a proprietorship firm registration certificate in Tamil Nadu?",
           answer:
-            "No. India has no central registration that creates a sole proprietorship, because the business is legally the same person as its owner. The business is recognised through other registrations taken in its name, such as GST, Udyam, Shops and Establishments or a trade licence. Which ones you need depends on your turnover, staff and the kind of business you run.",
+            "No. Neither India nor Tamil Nadu has a registration that creates a sole proprietorship, because the business is legally the same person as its owner. The business is recognised through other registrations taken in its name, such as GST, Udyam, Shops and Establishments or a trade licence. Which ones you need depends on your turnover, staff and the kind of business you run.",
+        },
+        {
+          question: "How do you register a proprietorship firm in Chennai?",
+          answer:
+            "You register a sole proprietorship in Chennai through the registrations the business needs, not one filing: GST on gst.gov.in where turnover or the type of supply requires it, Udyam on the free government portal, and Tamil Nadu Shops and Establishments registration in Form Y once 10 or more workers are employed. Two of these usually let you open a current account in the business name.",
         },
         {
           question: "What do banks need to open a proprietorship current account?",
@@ -122,6 +127,11 @@ export default function Page() {
       relatedPosts={["gst-threshold-is-a-trigger", "msme-udyam-registration-checklist", "gst-freelancers-consultants", "business-personal-expenses-separate"]}
     >
       <h2 className="mt-14 text-2xl text-obsidian">Which registrations does a proprietorship need?</h2>
+      <p className="mt-4 max-w-3xl font-medium leading-relaxed text-obsidian">
+        A proprietorship is set up through a few registrations rather than one: GST once turnover or the type of supply requires
+        it, free Udyam registration for MSME benefits, and Tamil Nadu Shops and Establishments registration once 10 or more
+        persons are employed. A trade licence, professional tax and sector licences such as FSSAI or IEC depend on the business.
+      </p>
       <div className="mt-6 overflow-x-auto rounded-cards border border-ash">
         <table className="w-full min-w-[640px] border-collapse text-sm">
           <thead>
@@ -161,6 +171,11 @@ export default function Page() {
       </p>
 
       <h2 className="mt-14 text-2xl text-obsidian">What documents do you need?</h2>
+      <p className="mt-4 max-w-3xl font-medium leading-relaxed text-obsidian">
+        You need the proprietor&apos;s PAN and Aadhaar, with an Aadhaar-linked mobile number for OTPs, a photograph, bank details
+        and proof of the place of business, such as an electricity bill or property tax receipt, plus the rent agreement and
+        owner&apos;s consent if the premises are rented. Keep the business name, activity, expected turnover and staff count ready.
+      </p>
       <ul className="mt-4 max-w-3xl space-y-3 text-slate">
         <li>• Proprietor&apos;s PAN and Aadhaar (with a mobile number linked to Aadhaar for OTPs).</li>
         <li>• Photograph and personal bank account details.</li>
@@ -170,26 +185,30 @@ export default function Page() {
       </ul>
 
       <h2 className="mt-14 text-2xl text-obsidian">When does a proprietorship stop being enough?</h2>
+      <p className="mt-4 max-w-3xl font-medium leading-relaxed text-obsidian">
+        A proprietorship stops being enough when one of its three limits starts to bite: your personal assets back every business
+        debt, you cannot bring in a partner or investor without changing structure, and larger clients and tenders often prefer
+        contracting with a registered company or LLP. The next step is then an OPC, an LLP or a Private Limited Company.
+      </p>
       <p className="mt-4 max-w-3xl leading-relaxed text-slate">
-        A proprietorship is the quickest way to start, but it has three limits. Your personal assets back every business debt. You
-        cannot bring in a partner or investor without changing structure. And larger clients and tenders often prefer contracting with
-        a registered company or LLP. When any of these starts to bite, an{" "}
-        <Link href="/opc-registration-chennai" className="text-royal-violet underline underline-offset-2">
-          OPC
-        </Link>
-        ,{" "}
-        <Link href="/llp-registration-chennai" className="text-royal-violet underline underline-offset-2">
-          LLP
-        </Link>{" "}
-        or{" "}
-        <Link href="/private-limited-company-incorporation-chennai" className="text-royal-violet underline underline-offset-2">
-          Private Limited Company
-        </Link>{" "}
-        is the next step. Our{" "}
+        A proprietorship cannot be converted directly, so the new entity is incorporated and takes over the business through a
+        transfer agreement. Our{" "}
         <Link href="/company-registration-chennai" className="text-royal-violet underline underline-offset-2">
           company registration in Chennai
         </Link>{" "}
-        guide compares them side by side.
+        guide compares an{" "}
+        <Link href="/opc-registration-chennai" className="text-royal-violet underline underline-offset-2">
+          OPC
+        </Link>
+        , an{" "}
+        <Link href="/llp-registration-chennai" className="text-royal-violet underline underline-offset-2">
+          LLP
+        </Link>{" "}
+        and a{" "}
+        <Link href="/private-limited-company-incorporation-chennai" className="text-royal-violet underline underline-offset-2">
+          Private Limited Company
+        </Link>{" "}
+        side by side.
       </p>
       <ComparisonTable
         heading="Proprietorship, LLP and private limited company"
