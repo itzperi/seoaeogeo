@@ -587,7 +587,7 @@ export default function IncorporationPage() {
             </div>
 
             <div>
-              <h2 className="text-2xl text-obsidian">Which Chennai areas do we serve for company registration?</h2>
+              <h2 className="text-2xl text-obsidian">Which Chennai areas do we serve for private limited company registration?</h2>
               <p className="mt-4 leading-relaxed text-slate">
                 Our only office is in Anna Nagar. Founders elsewhere in Chennai either visit us there by appointment or
                 work with us fully online, since SPICe+, DSC verification and every MCA form are digital. Registered

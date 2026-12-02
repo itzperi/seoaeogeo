@@ -5,13 +5,13 @@ import ServicePageTemplate from "@/components/ServicePageTemplate";
 import { ADDRESS_FULL, BUSINESS_HOURS, PHONE_DISPLAY, PHONE_TEL, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Company Registration in Chennai | Pvt Ltd, LLP, OPC" },
+  title: { absolute: "Company Registration in Chennai | Pvt Ltd, LLP, OPC, Firm" },
   description:
-    "Register a Pvt Ltd, LLP, OPC or Section 8 company in Chennai with a CA firm in Anna Nagar. SPICe+ and FiLLiP filing, DSC, DIN, PAN, TAN. Free consultation.",
+    "Compare Pvt Ltd, LLP, OPC, Section 8, partnership and proprietorship, then register online or at our Anna Nagar office. Documents, steps and timelines.",
   alternates: { canonical: "/company-registration-chennai", types: { "text/markdown": "/md/company-registration-chennai" } },
   openGraph: {
     images: [{ url: "/opengraph-image", width: 1200, height: 630 }],
-    title: "Company Registration Service in Chennai",
+    title: "Company Registration in Chennai",
     description:
       "Private Limited, LLP, OPC, Section 8, partnership and proprietorship registration for Chennai and Tamil Nadu founders.",
     url: "/company-registration-chennai",
@@ -93,8 +93,8 @@ export default function Page() {
       crumbLabel="Company Registration"
       crumbHref="/company-registration-chennai"
       eyebrow="Company Registration · Chennai"
-      h1="Company Registration Service in Chennai"
-      lead="C S Rushil & Co. helps Chennai founders choose a business structure and prepare incorporation documents from its Anna Nagar office. Company incorporation uses MCA's SPICe+ process; LLPs follow a separate filing process. Start with the proposed owners, business activity and office documents so the applicable route and requirements can be checked."
+      h1="Company Registration in Chennai"
+      lead="Company registration in Chennai starts with choosing the structure: a Private Limited Company, OPC or Section 8 company is filed in SPICe+ with the Ministry of Corporate Affairs, an LLP in FiLLiP, a partnership firm with the Registrar of Firms on tnreginet, and a proprietorship needs no incorporation at all. C S Rushil & Co. handles each route online or at its Anna Nagar office."
       subhead="Private Limited, LLP, OPC, Section 8, partnership and proprietorship set-ups: name approval, MCA filing and the first-year compliance calendar, handled by a chartered accountant firm in Anna Nagar."
       introHeading="What does our company registration service in Chennai cover?"
       intro="Our company registration service in Chennai covers Private Limited companies, LLPs, OPCs, Section 8 companies, partnership firms and proprietorships. We obtain DSCs, reserve the name, file SPICe+ or FiLLiP, and set up PAN, TAN and post-incorporation filings. With documents ready, a Pvt Ltd typically takes 7 to 12 working days and an LLP 10 to 15."
@@ -110,17 +110,15 @@ export default function Page() {
         { label: "Key deadlines", value: "INC-20A (commencement of business) within 180 days of incorporation; first auditor within 30 days; LLP agreement (Form 3) within 30 days." },
       ]}
       howTo={{
-        heading: "How do you register a company in Chennai, step by step?",
+        heading: "How do you register a business in Chennai, step by step?",
         steps: [
-          { name: "Name approval (SPICe+ Part A)", text: "We check the proposed name against existing companies, LLPs and registered trademarks, then file SPICe+ Part A. An approved name is reserved for 20 days, and Part B must be filed within that window (it can be extended for a fee)." },
-          { name: "Digital Signature Certificates (DSC)", text: "Every proposed director and subscriber needs a Class 3 DSC to sign the MCA web forms. Issuance uses online identity verification, so you do not need to visit a certifying office." },
-          { name: "Director Identification Number (DIN)", text: "Proposed directors who do not already hold a DIN are allotted one through SPICe+ Part B itself; no separate DIR-3 application is needed for a new company." },
-          { name: "Incorporation filing (SPICe+ Part B)", text: "Part B carries the company details, capital structure, registered office and subscriber declarations. The nominee consent for an OPC (INC-3) and the Section 8 licence application are also made within this form." },
-          { name: "AGILE-PRO-S", text: "This linked form is mandatory with Part B. It registers the company with EPFO and ESIC and requests the bank account opening; GST registration through it is optional." },
-          { name: "e-MoA and e-AoA (INC-33 and INC-34)", text: "We draft the objects clause around what you actually plan to do, and Articles that already allow for share classes, ESOPs and investor rights, so you are not amending them in your first funding round." },
-          { name: "Certificate of Incorporation with PAN and TAN", text: "Once the Registrar approves, the certificate is issued with the Corporate Identification Number (CIN), and PAN and TAN are allotted in the same process." },
-          { name: "Bank account", text: "The current account is opened with the bank chosen in AGILE-PRO-S. Subscribers then pay in their share capital, which the INC-20A declaration relies on." },
-          { name: "Post-incorporation filings", text: "INC-20A within 180 days, first statutory auditor within 30 days (ADT-1 is filed to record it), share certificates within 60 days, and a first board meeting within 30 days of incorporation." },
+          { name: "Choose the structure", text: "Decide between a Private Limited Company, LLP, OPC, Section 8 company, partnership firm or proprietorship using the four questions below: funding, liability, compliance and tax. The structure decides which authority you file with and which documents you need." },
+          { name: "Collect owner and office documents", text: "PAN, Aadhaar, a photograph and address proof for each director, partner or subscriber, plus a recent electricity bill or property tax receipt for the office and the owner's NOC if it is rented. NRIs and foreign nationals use their passport." },
+          { name: "Digital signatures and the name", text: "Directors of a company and designated partners of an LLP need a Class 3 DSC, issued after online identity verification. The proposed name is checked against existing companies, LLPs and registered trademarks before it is filed." },
+          { name: "File with the right authority", text: "A Private Limited Company, OPC or Section 8 company is filed in SPICe+ with its linked forms; an LLP in FiLLiP; a partnership deed is stamped and registered with the Registrar of Firms on tnreginet. A proprietorship skips this step and moves straight to GST, Udyam or Shops and Establishments registration." },
+          { name: "Certificate, PAN and TAN", text: "A company or LLP receives its certificate of incorporation with PAN and TAN allotted in the same process. A partnership firm applies for its own PAN, and a proprietorship uses the owner's PAN." },
+          { name: "Bank account and GST", text: "Open the current account in the business's name and apply for GST registration if your turnover, inter-state supplies or e-commerce sales require it, or if clients expect GST invoices from day one." },
+          { name: "First-year compliance", text: "A company holds its first board meeting and appoints its auditor within 30 days and files INC-20A within 180 days; an LLP files its agreement in Form 3 within 30 days. Private Limited Company Registration in Chennai sets out every SPICe+ form and deadline in detail." },
         ],
       }}
       subServicesHeading="Which business structures can you register with us?"
