@@ -3,13 +3,13 @@ import Link from "next/link";
 
 export const meta: BlogPostMeta = {
   slug: "gstr9-annual-return-checklist",
-  title: "GSTR-9 Annual Return: Filing Checklist for Small Businesses",
+  title: "GSTR-9 for FY 2025-26: Due 31 December 2026, Checklist",
   description:
-    "GSTR 9 is the annual return every regular GST registered business must file, summarizing a full year of GSTR-1 and GSTR-3B filings. A practical checklist.",
+    "GSTR-9 for FY 2025-26 is due by 31 December 2026 under Section 44 of the CGST Act. Who must file, the small-taxpayer relief, GSTR-9C, late fees and a checklist.",
   date: "2026-09-19",
-  updated: "2026-11-14",
+  updated: "2026-12-03",
   excerpt:
-    "GSTR 9 is the annual return every regular GST registered business needs to file, summarizing an entire financial year of GSTR 1 and GSTR 3B...",
+    "GSTR 9 is the annual return every regular GST registered business needs to file, summarizing an entire financial year of GSTR 1 and GSTR 3B...",
   summary:
     "GSTR-9 is the annual return in which a regular GST taxpayer consolidates a year of GSTR-1 and GSTR-3B filings. For FY 2025-26 it is due by 31 December 2026 unless extended. Reconcile sales, input tax credit against GSTR-2B, credit notes and tax paid first, and check whether the ₹2 crore exemption or the GSTR-9C requirement applies.",
   faqs: [
@@ -47,6 +47,16 @@ export default function Body() {
       <p>
         GSTR-9 is the annual return in which a regular GST taxpayer summarises a full financial year of GSTR-1 and GSTR-3B filings. For FY 2025-26 it is due by 31 December 2026 unless extended. It cannot be revised once filed, and it is where small errors made during the year tend to surface all at once.
       </p>
+
+      <h2>What should you do before 31 December 2026?</h2>
+      <ol>
+        <li>Make sure every GSTR-1 and GSTR-3B for April 2025 to March 2026 is filed; the annual return draws on them.</li>
+        <li>Reconcile turnover across GSTR-1, GSTR-3B and your books, month by month, and list every difference with its reason.</li>
+        <li>Match input tax credit claimed in GSTR-3B with GSTR-2B. Credit for FY 2025-26 could be claimed only until 30 November 2026 (or the date the annual return is filed, if earlier) under Section 16(4) of the CGST Act, so unclaimed credit cannot be added now.</li>
+        <li>Pay any tax that was short-paid during the year through Form DRC-03, with interest, before you file.</li>
+        <li>If aggregate turnover was above ₹5 crore, prepare GSTR-9C alongside, reconciling with the audited accounts.</li>
+        <li>File a few days before 31 December 2026: the portal is busiest in the last week, and GSTR-9 cannot be revised once filed.</li>
+      </ol>
 
       <h2>Who needs to file GSTR-9, and who does not?</h2>
 
@@ -134,6 +144,11 @@ export default function Body() {
 
       <p>
         The law also now bars filing an annual return more than three years after its due date, so a missed GSTR-9 cannot simply be filed whenever convenient.
+      </p>
+      <p>
+        To see what a late GSTR-9 would cost for your turnover, use our free{" "}
+        <Link href="/tools/gst-late-fee-interest-calculator">GST late fee and interest calculator</Link>, which applies
+        the caps for each turnover band.
       </p>
 
       <h2>What is a practical GSTR-9 filing checklist?</h2>

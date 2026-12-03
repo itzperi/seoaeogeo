@@ -477,7 +477,7 @@ export const BLOG_INDEX: BlogPostMeta[] = [
   },
   {
     slug: "private-limited-company-registration-documents",
-    title: "Private Limited Company Registration: Documents Checklist",
+    title: "Pvt Ltd Company Registration Documents Required: Checklist",
     description:
       "Documents needed to register a private limited company: resident and NRI directors, foreign subscribers, registered office proof, and common name mismatches.",
     date: "2026-10-08",
@@ -914,11 +914,11 @@ export const BLOG_INDEX: BlogPostMeta[] = [
   },
   {
     slug: "advance-tax-deadlines",
-    title: "Advance Tax Due Dates 2026-27: Instalments and Interest",
+    title: "Advance Tax Due Dates 2026-27: 15 December Instalment",
     description:
-      "Advance tax for tax year 2026-27 is due 15 June, 15 September, 15 December and 15 March: 15%, 45%, 75% and 100%. Who must pay and how the interest works.",
+      "The next advance tax instalment is due 15 December 2026: 75% of the year's estimated tax in total. All four 2026-27 dates, who must pay and how interest works.",
     date: "2026-09-19",
-    updated: "2026-11-13",
+    updated: "2026-12-03",
     excerpt:
       "Advance tax for tax year 2026-27 is paid in four instalments: 15%, 45%, 75% and 100% by 15 June, 15 September, 15 December and 15 March. Who must pay, and how interest is avoided.",
   },
@@ -984,11 +984,11 @@ export const BLOG_INDEX: BlogPostMeta[] = [
   },
   {
     slug: "gstr9-annual-return-checklist",
-    title: "GSTR-9 Annual Return: Filing Checklist for Small Businesses",
+    title: "GSTR-9 for FY 2025-26: Due 31 December 2026, Checklist",
     description:
-      "GSTR 9 is the annual return every regular GST registered business must file, summarizing a full year of GSTR-1 and GSTR-3B filings. A practical checklist.",
+      "GSTR-9 for FY 2025-26 is due by 31 December 2026 under Section 44 of the CGST Act. Who must file, the small-taxpayer relief, GSTR-9C, late fees and a checklist.",
     date: "2026-09-19",
-    updated: "2026-11-14",
+    updated: "2026-12-03",
     excerpt:
       "GSTR 9 is the annual return every regular GST registered business needs to file, summarizing an entire financial year of GSTR 1 and GSTR 3B...",
   },

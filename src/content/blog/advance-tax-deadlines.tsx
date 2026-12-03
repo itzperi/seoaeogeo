@@ -8,11 +8,11 @@ import Link from "next/link";
 // not cited until checked against the official text.
 export const meta: BlogPostMeta = {
   slug: "advance-tax-deadlines",
-  title: "Advance Tax Due Dates 2026-27: Instalments and Interest",
+  title: "Advance Tax Due Dates 2026-27: 15 December Instalment",
   description:
-    "Advance tax for tax year 2026-27 is due 15 June, 15 September, 15 December and 15 March: 15%, 45%, 75% and 100%. Who must pay and how the interest works.",
+    "The next advance tax instalment is due 15 December 2026: 75% of the year's estimated tax in total. All four 2026-27 dates, who must pay and how interest works.",
   date: "2026-09-19",
-  updated: "2026-11-13",
+  updated: "2026-12-03",
   excerpt:
     "Advance tax for tax year 2026-27 is paid in four instalments: 15%, 45%, 75% and 100% by 15 June, 15 September, 15 December and 15 March. Who must pay, and how interest is avoided.",
   summary:
@@ -96,6 +96,22 @@ export default function Body() {
         CBDT notice for that year. The Income Tax Department&apos;s{" "}
         <a href="https://www.incometaxindia.gov.in/documents/d/guest/faq-on-advance-tax" target="_blank" rel="noopener noreferrer">FAQ on advance tax</a>{" "}
         sets out the basics.
+      </p>
+
+      <h2>What should you do before the 15 December 2026 instalment?</h2>
+      <ol>
+        <li>Total your income from April to November 2026 under each head and project it to March 2027.</li>
+        <li>Add any capital gains already made this year, for example from a property or share sale, at the rate that applies to them.</li>
+        <li>Work out the tax for the year under the regime you will use, then subtract the TDS and TCS shown in your AIS and Form 26AS.</li>
+        <li>If the balance is ₹10,000 or more, make sure that, counting your June and September payments, 75% of it is paid by 15 December 2026.</li>
+        <li>Pay through e-Pay Tax with the payment type &quot;Advance tax&quot; for tax year 2026-27, keep the challan, and check it appears in Form 26AS.</li>
+      </ol>
+      <p>
+        If you are short after 15 December, pay the difference with the March instalment at the latest, which must bring
+        the total to 100%. Under the 1961 Act, interest on a short instalment was charged for a fixed period (three months
+        for the December instalment) however soon you caught up, and paying at least 90% of the year&apos;s tax by 31 March
+        avoided the separate interest for an overall shortfall; check the equivalent 2025 Act provisions, shown in the
+        table below, before relying on this for tax year 2026-27.
       </p>
 
       <h2>Who has to pay advance tax?</h2>

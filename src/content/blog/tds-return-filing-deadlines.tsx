@@ -171,7 +171,9 @@ export default function Body() {
       <p>
         For example, a statement filed 40 days late attracts a fee of ₹8,000, unless the TDS in that statement is less, in which
         case the fee is capped at the TDS amount. The fee must be paid before the statement is accepted, so it cannot be
-        deferred.
+        deferred. Our free{" "}
+        <Link href="/tools/tds-interest-late-fee-calculator">TDS interest and late filing fee calculator</Link>{" "}
+        works out the fee, its cap and both interest amounts from your dates.
       </p>
 
       <h2>What is a practical filing checklist each quarter?</h2>

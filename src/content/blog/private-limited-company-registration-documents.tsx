@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export const meta: BlogPostMeta = {
   slug: "private-limited-company-registration-documents",
-  title: "Private Limited Company Registration: Documents Checklist",
+  title: "Pvt Ltd Company Registration Documents Required: Checklist",
   description:
     "Documents needed to register a private limited company: resident and NRI directors, foreign subscribers, registered office proof, and common name mismatches.",
   date: "2026-10-08",

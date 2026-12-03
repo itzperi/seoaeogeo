@@ -42,9 +42,11 @@ export const revalidate = 86400;
 // The homepage is the one canonical page for "CA firm in Chennai" /
 // "Chartered Accountants in Chennai". The old /chartered-accountant-chennai
 // hub 301s here; its area list lives in the #areas section below.
-const TITLE = "CA Firm in Chennai | C S Rushil & Co. Chartered Accountants";
+// 3 Dec 2026: "ca firm in anna nagar" (6.3) and "ca firm chennai" (6.4) drew 0 clicks; the title now
+// names the office area and the description leads with the visit details.
+const TITLE = "CA Firm in Chennai (Anna Nagar) | C S Rushil & Co.";
 const DESCRIPTION =
-  "CA firm in Chennai (Anna Nagar) led by CA Rushil C S: Pvt Ltd company registration, GST litigation, virtual CFO, audit and income tax. Book a consultation.";
+  "Chartered accountants at J-Block, Anna Nagar, Chennai: company registration, GST, income tax, audit and virtual CFO. Mon to Sat; walk in, call or WhatsApp.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
