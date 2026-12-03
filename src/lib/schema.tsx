@@ -69,8 +69,8 @@ export function organizationSchema() {
     foundingDate: "2024",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "Old Door No. AP-890, New No. 18, J-Block, 1st Street, 13th Main Rd",
-      addressLocality: "Anna Nagar, Chennai",
+      streetAddress: "Old Door No. AP-890, New No. 18, J-Block, 1st Street, 13th Main Rd, Anna Nagar",
+      addressLocality: "Chennai",
       addressRegion: "Tamil Nadu",
       postalCode: "600040",
       addressCountry: "IN",
