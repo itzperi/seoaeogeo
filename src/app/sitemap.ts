@@ -42,7 +42,8 @@ const entry = (slug: string) => ({ url: `${SITE_URL}/${slug}`, lastModified: las
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticEntries = STATIC_PATHS.map((path) => ({
-    url: `${SITE_URL}/${path}`,
+    // Homepage without a trailing slash, matching its canonical tag.
+    url: path ? `${SITE_URL}/${path}` : SITE_URL,
     lastModified: lastModified(path ? `/${path}` : "/"),
   }));
 

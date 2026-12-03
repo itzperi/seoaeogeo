@@ -1,5 +1,6 @@
 import type { BlogPostMeta } from "@/lib/blog";
 import Link from "next/link";
+import { TN_CITY_PAGES } from "@/lib/tn-cities";
 
 export const meta: BlogPostMeta = {
   slug: "government-fees-company-registration",
@@ -373,6 +374,21 @@ export default function Body() {
         These recurring costs are covered in our{" "}
         <Link href="/roc-compliances">ROC compliance</Link> guide and the{" "}
         <Link href="/annual-compliance-package">annual compliance package</Link>.
+      </p>
+
+      <h2>Registering a company elsewhere in Tamil Nadu?</h2>
+      <p>
+        The same Tamil Nadu stamp duty and MCA fees apply wherever in the state
+        the registered office is, and the whole SPICe+ filing is online. Our
+        pages for founders outside Chennai cover the local Registrar of
+        Companies and the practical steps in each city:{" "}
+        {TN_CITY_PAGES.map((c, i) => (
+          <span key={c.slug}>
+            {i > 0 ? ", " : ""}
+            <Link href={`/${c.slug}`}>{c.city}</Link>
+          </span>
+        ))}
+        .
       </p>
 
       <h2>What should your fee checklist include?</h2>

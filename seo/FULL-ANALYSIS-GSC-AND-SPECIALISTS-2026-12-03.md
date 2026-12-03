@@ -85,7 +85,7 @@ Each check ran on the live site, read-only. Claims that mattered were re-checked
 | Local and citations | **Site signals correct** | NAP, map embed, hours and "served online" wording consistent. Most directories blocked automated checks (Justdial and Sulekha returned 403), so they need a manual look |
 | Backlinks | **No data** | No free source returned usable data and no paid tool is configured. Real numbers need the Search Console Links report or Bing Webmaster Tools |
 
-**Claims checked and found wrong:** "18 em dashes on the how-to-choose guide" (0 in the source and on the live page); "no map on the homepage" (the map is embedded). **Checked and true:** the address locality, the missing llms.txt link, and a language mismatch: the Tamil FAQ says the team speaks Tamil, English and Hindi, while the site lists English and Tamil only.
+**Claim checked and found wrong:** "no map on the homepage" (the map is embedded). **Checked and true:** "18 em dashes on the how-to-choose guide" (written as `&mdash;` entities, which the first scan missed; corrected and fixed later on 3 Dec), the address locality, the missing llms.txt link, and a language mismatch: the Tamil FAQ says the team speaks Tamil, English and Hindi, while the site lists English and Tamil only.
 
 **Off-site records that contradict the site** (from search snippets; the owner must check each while logged in):
 - Firm Dhundo lists the firm in **Vadapalani** and shows an FRN "029931S" (unverified).

@@ -5,7 +5,7 @@ import PageHero from "@/components/PageHero";
 import FAQSection, { type FAQItem } from "@/components/FAQSection";
 import CTASection from "@/components/CTASection";
 import GoogleProfileStrip from "@/components/GoogleProfileStrip";
-import { JsonLd, howToSchema, serviceSchema, speakableSchema } from "@/lib/schema";
+import { JsonLd, serviceSchema, speakableSchema } from "@/lib/schema";
 import TamilSummaryBox from "@/components/TamilSummaryBox";
 import { AREAS } from "@/lib/areas";
 import { getService } from "@/lib/services";
@@ -196,7 +196,6 @@ export default function AreaPageTemplate({
               </li>
             ))}
           </ol>
-          <JsonLd data={howToSchema({ name: `How we start work with a ${locality} client`, description: "The four steps from first contact to engagement letter.", steps: STEPS(locality) })} />
 
           <nav aria-label="Other Chennai areas" className="mt-14">
             <h2 className="text-2xl text-obsidian">Which other Chennai areas do we serve?</h2>

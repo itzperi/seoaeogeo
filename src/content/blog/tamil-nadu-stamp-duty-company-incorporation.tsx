@@ -1,5 +1,6 @@
 import type { BlogPostMeta } from "@/lib/blog";
 import Link from "next/link";
+import { TN_CITY_PAGES } from "@/lib/tn-cities";
 
 export const meta: BlogPostMeta = {
   slug: "tamil-nadu-stamp-duty-company-incorporation",
@@ -369,6 +370,21 @@ export default function Body() {
         <Link href="/private-limited-company-incorporation-chennai">private limited company incorporation in Chennai</Link>{" "}
         covers each step of the filing.
       </p>
+      <h2>Registering a company elsewhere in Tamil Nadu?</h2>
+      <p>
+        The same Tamil Nadu stamp duty and MCA fees apply wherever in the state
+        the registered office is, and the whole SPICe+ filing is online. Our
+        pages for founders outside Chennai cover the local Registrar of
+        Companies and the practical steps in each city:{" "}
+        {TN_CITY_PAGES.map((c, i) => (
+          <span key={c.slug}>
+            {i > 0 ? ", " : ""}
+            <Link href={`/${c.slug}`}>{c.city}</Link>
+          </span>
+        ))}
+        .
+      </p>
+
       <p>
         If you want help working out the stamp duty for your proposed capital
         structure, you can <Link href="/contact">book a consultation with C S Rushil &amp; Co.</Link>

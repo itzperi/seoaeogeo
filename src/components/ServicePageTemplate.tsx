@@ -14,7 +14,7 @@ import ActTransitionTable, { ACT_ROWS } from "@/components/ActTransitionTable";
 import TamilSummaryBox from "@/components/TamilSummaryBox";
 import { cityServices } from "@/lib/city-services";
 import { LOCATION_PAGES, locationLinks } from "@/lib/location-pages";
-import { INTERNATIONAL_AREAS, JsonLd, howToSchema, serviceSchema, speakableSchema } from "@/lib/schema";
+import { INTERNATIONAL_AREAS, JsonLd, serviceSchema, speakableSchema } from "@/lib/schema";
 import { TN_CITY_PAGES } from "@/lib/tn-cities";
 import { getPostMeta, isPublished } from "@/lib/blog";
 import { getService } from "@/lib/services";
@@ -122,15 +122,6 @@ export default function ServicePageTemplate({
           areaServedName: placeServed(crumbHref),
         })}
       />
-      {howTo && (
-        <JsonLd
-          data={howToSchema({
-            name: h1,
-            description: subhead,
-            steps: howTo.steps,
-          })}
-        />
-      )}
       <JsonLd data={speakableSchema(["#direct-answer"], pageUrl)} />
       <Breadcrumbs items={[...(parentCrumb ? [parentCrumb] : []), { name: crumbLabel, href: crumbHref }]} />
       <PageHero eyebrow={eyebrow} h1={h1} subhead={subhead} lead={lead} reviewedPath={crumbHref} service={crumbLabel} />

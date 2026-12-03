@@ -7,7 +7,7 @@ export const meta: BlogPostMeta = {
   description:
     "Nine checks before hiring a CA firm in Chennai: ICAI membership, peer review, fee clarity, response times, specialisation, data security and red flags.",
   date: "2026-09-16",
-  updated: "2026-10-06",
+  updated: "2026-12-03",
   excerpt:
     "ICAI verification, peer review, fee clarity, response times, specialisation, data security and red flags, nine checks to run before you hire a CA firm in Chennai.",
   faqs: [
@@ -43,7 +43,7 @@ export const meta: BlogPostMeta = {
     },
   ],
   summary:
-    "Choosing a chartered accountant in Chennai starts with nine checks, beginning with verifying ICAI membership and the firm registration number, and checking peer review status if you need an audit. The guide also lists red flags that should end a conversation and questions to ask in a first meeting. Verify answers rather than relying on reviews or a polished website.",
+    "To choose a chartered accountant in Chennai, confirm the CA's ICAI membership number and the firm's registration number on ICAI's member search, check peer review status if you need an audit, ask for a written quote that separates government fees from professional fees, agree response times, and sign an engagement letter before sharing any documents.",
 };
 
 export default function Body() {
@@ -51,8 +51,8 @@ export default function Body() {
     <>
       <p>
         The right chartered accountant for your business is not necessarily the
-        one with the most online reviews or the most polished website &mdash;
-        it&apos;s the one whose credentials, specialisation, working style and
+        one with the most online reviews or the most polished website.
+        It&apos;s the one whose credentials, specialisation, working style and
         safeguards actually match what your business needs. A CA firm will see
         your bank statements, your payroll, your tax position and often your
         personal finances, so the choice deserves the same care you would give to
@@ -62,9 +62,31 @@ export default function Body() {
         This guide sets out nine checks to run before you sign an engagement with
         any CA firm in Chennai, followed by the red flags that should end a
         conversation and the questions worth asking in your first meeting. None
-        of it requires specialist knowledge &mdash; just a willingness to ask
+        of it requires specialist knowledge, just a willingness to ask
         direct questions and verify the answers.
       </p>
+
+      <h2>What are the nine checks at a glance?</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Check</th>
+            <th>How to verify it</th>
+            <th>Why it matters</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>1. ICAI membership and firm registration</td><td>Ask for the membership number and FRN; check the member on ICAI&apos;s member search</td><td>Only a practising CA can sign statutory audit reports and certificates</td></tr>
+          <tr><td>2. Peer review status</td><td>Ask whether the firm holds a current ICAI peer review certificate</td><td>Certain audits require it; for other work it is a quality signal</td></tr>
+          <tr><td>3. Fee transparency</td><td>Ask for a written quote that lists professional fees and government fees separately</td><td>Lump sums can hide statutory charges or unexpected extras</td></tr>
+          <tr><td>4. Response times</td><td>Agree acknowledgment times for routine queries and for notices with deadlines</td><td>Notices carry statutory reply dates</td></tr>
+          <tr><td>5. Specialisation</td><td>Ask who has handled work like yours: registration, GST disputes, audit or NRI tax</td><td>Experience in your type of work reduces errors and rework</td></tr>
+          <tr><td>6. Data protection</td><td>Ask how documents, passwords and your DSC are stored and used</td><td>The firm sees your bank, payroll and tax records</td></tr>
+          <tr><td>7. Engagement in writing</td><td>Get an engagement letter with scope, exclusions, timelines and billing</td><td>It settles who does what before any dispute</td></tr>
+          <tr><td>8. Specific answers</td><td>Ask how the firm would handle a situation from your business</td><td>Generic claims tell you little about the actual work</td></tr>
+          <tr><td>9. The first conversation</td><td>Note whether the CA asks about your business before proposing a service</td><td>It shows how the engagement will be run</td></tr>
+        </tbody>
+      </table>
 
       <h2>1. Verify ICAI membership and firm registration</h2>
       <p>
@@ -82,8 +104,8 @@ export default function Body() {
           official member verification page
         </a>
         . A legitimate CA will share these details without hesitation. If the
-        person you are dealing with is not a CA themselves &mdash; for example, a
-        tax consultant or an accountant working under a CA&apos;s name &mdash;
+        person you are dealing with is not a CA themselves (for example, a
+        tax consultant or an accountant working under a CA&apos;s name),
         ask which chartered accountant will actually sign your filings and verify
         that person.
       </p>
@@ -115,7 +137,7 @@ export default function Body() {
       <p>
         Most compliance work involves two different kinds of cost:
         professional fees, which the CA firm charges for its time and expertise,
-        and government fees, which are paid to the authorities &mdash; MCA filing
+        and government fees, which are paid to the authorities, such as MCA filing
         fees, stamp duty, registration charges and similar statutory payments. A
         clear quote separates the two, so you can see exactly what the firm is
         charging for its own work and what is simply being passed through.
@@ -143,8 +165,8 @@ export default function Body() {
         The distinction matters. A GST show-cause notice or an income tax notice
         comes with a fixed response window, and a slow acknowledgment eats into
         the time available to gather documents and draft a reply. A firm that can
-        describe a clear process &mdash; who receives notices, who reviews them,
-        and how you are kept informed &mdash; is more valuable than one that only
+        describe a clear process (who receives notices, who reviews them,
+        and how you are kept informed) is more valuable than one that only
         performs well on routine filing work. Ask who your day-to-day contact
         will be, who covers when that person is unavailable, and how urgent
         matters are escalated.
@@ -160,14 +182,14 @@ export default function Body() {
       </p>
       <ul>
         <li>
-          <strong>Business registration and structuring</strong> &mdash; if you
+          <strong>Business registration and structuring</strong>: if you
           are starting out, look for a firm that handles{" "}
           <Link href="/company-registration-chennai">company registration in Chennai</Link>{" "}
           end to end and can explain the trade-offs between a private limited
           company, an LLP, an OPC and a partnership before you file.
         </li>
         <li>
-          <strong>GST compliance and disputes</strong> &mdash; routine GST return
+          <strong>GST compliance and disputes</strong>: routine GST return
           filing and{" "}
           <Link href="/gst-litigation-chennai">GST litigation support</Link>{" "}
           are different skills. If you trade in a sector that attracts notices,
@@ -175,14 +197,14 @@ export default function Body() {
           recently.
         </li>
         <li>
-          <strong>Audit and assurance</strong> &mdash; for a statutory or tax
+          <strong>Audit and assurance</strong>: for a statutory or tax
           audit, ask who will lead the engagement, how fieldwork is planned and
           whether the firm&apos;s{" "}
           <Link href="/audit-and-assurance">audit and assurance practice</Link>{" "}
           has been peer reviewed.
         </li>
         <li>
-          <strong>NRI and cross-border tax</strong> &mdash; if you are a
+          <strong>NRI and cross-border tax</strong>: if you are a
           non-resident, or your business has foreign shareholders or overseas
           transactions, ask about experience with residency rules, DTAA relief,
           Form 15CA/15CB and FEMA reporting.
@@ -205,7 +227,7 @@ export default function Body() {
       <p>
         It is also reasonable to ask how the firm returns or deletes your data
         when an engagement ends, and how it uses your digital signature
-        certificate &mdash; a DSC should be used only for filings you have
+        certificate. A DSC should be used only for filings you have
         approved. India&apos;s Digital Personal Data Protection Act, 2023 has
         raised the general expectation that anyone handling personal data
         protects it, and a well-run firm should be able to describe its practices
@@ -271,8 +293,8 @@ export default function Body() {
       <p>
         If the change involves your statutory auditor, expect the incoming
         auditor to communicate in writing with the outgoing auditor before
-        accepting the appointment &mdash; ICAI&apos;s ethical rules require this
-        &mdash; and the change itself must follow the procedure in the Companies
+        accepting the appointment (ICAI&apos;s ethical rules require this),
+        and the change itself must follow the procedure in the Companies
         Act, including the relevant filings with the Registrar. A careful new
         firm will also want to understand why the previous engagement ended.
         That is a good sign, not an obstacle: it means they are checking whether
@@ -290,7 +312,7 @@ export default function Body() {
         <li>Quotes a single lump sum that does not separate professional and government fees</li>
         <li>Files returns without first sharing a draft or reviewing your documents</li>
         <li>Asks you to hand over portal passwords and DSCs with no explanation of how they will be secured</li>
-        <li>Proposes fees linked to the size of a refund or the result of the work &mdash; ICAI&apos;s ethical rules generally prohibit fees that depend on the findings or results of a professional engagement</li>
+        <li>Proposes fees linked to the size of a refund or the result of the work; ICAI&apos;s ethical rules generally prohibit fees that depend on the findings or results of a professional engagement</li>
       </ul>
 
       <h2>Questions to ask in your first meeting</h2>
@@ -298,7 +320,7 @@ export default function Body() {
         <li>What are your ICAI membership and firm registration numbers?</li>
         <li>Has the firm been peer reviewed, and is the certificate current?</li>
         <li>Who will handle my work day to day, and who reviews it before filing?</li>
-        <li>How many clients like my business &mdash; by sector, size or entity type &mdash; do you currently work with?</li>
+        <li>How many clients like my business (by sector, size or entity type) do you currently work with?</li>
         <li>How quickly will you acknowledge routine queries and deadline-driven matters?</li>
         <li>What happens if I receive a GST or income tax notice next week?</li>
         <li>How are professional fees and government fees shown on your quote and invoices?</li>
@@ -315,7 +337,7 @@ export default function Body() {
       </p>
       <p>
         C S Rushil &amp; Co. offers a 15-minute first consultation if you would like to
-        run through these questions with us &mdash;{" "}
+        run through these questions with us:{" "}
         <Link href="/contact">get in touch here</Link>.
       </p>
     </>

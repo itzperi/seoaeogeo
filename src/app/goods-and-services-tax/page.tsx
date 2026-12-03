@@ -7,7 +7,7 @@ import CTASection from "@/components/CTASection";
 import QuoteProcess from "@/components/QuoteProcess";
 import AboutTheCA from "@/components/AboutTheCA";
 import SiloLinks from "@/components/SiloLinks";
-import { JsonLd, howToSchema, serviceSchema, speakableSchema } from "@/lib/schema";
+import { JsonLd, serviceSchema, speakableSchema } from "@/lib/schema";
 
 const GST_STEPS = [
   { name: "Tell us what you need", text: "A new registration, monthly or quarterly returns, the annual return, an LUT for exports, or a notice you have received." },
@@ -311,7 +311,6 @@ export default function GstPage() {
             ))}
           </ol>
         </div>
-        <JsonLd data={howToSchema({ name: "How we take on your GST work", description: "The five steps we follow for GST registration, returns and notices.", steps: GST_STEPS })} />
       </section>
 
       <SiloLinks path="/goods-and-services-tax" />

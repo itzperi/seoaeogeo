@@ -4,7 +4,6 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import PageHero from "@/components/PageHero";
 import FAQSection from "@/components/FAQSection";
 import CTASection from "@/components/CTASection";
-import { JsonLd, howToSchema } from "@/lib/schema";
 import { ADDRESS_SHORT, EMAIL, FOUNDER_NAME } from "@/lib/site";
 
 const TITLE = "CA Firms in Chennai for Articleship | C S Rushil & Co.";
@@ -159,13 +158,6 @@ function Table({ head, rows }: { head: string[]; rows: string[][] }) {
 export default function CareerPage() {
   return (
     <>
-      <JsonLd
-        data={howToSchema({
-          name: "How to apply for articleship or a job at C S Rushil & Co.",
-          description: "Five steps to apply for an article assistant, semi-qualified or qualified CA role at our Anna Nagar, Chennai office.",
-          steps: HOW_TO_APPLY,
-        })}
-      />
       <Breadcrumbs items={[{ name: "Careers", href: "/career" }]} />
       <PageHero
         eyebrow="Careers"

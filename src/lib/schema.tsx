@@ -178,9 +178,11 @@ export function personSchema() {
 }
 
 export function localBusinessBreadcrumb(items: { name: string; url: string }[]) {
+  const last = items[items.length - 1]?.url;
   return {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
+    ...(last && { "@id": `${last}#breadcrumb` }),
     itemListElement: items.map((item, index) => ({
       "@type": "ListItem",
       position: index + 1,
@@ -217,6 +219,7 @@ export function serviceSchema(opts: {
   return {
     "@context": "https://schema.org",
     "@type": "Service",
+    "@id": `${opts.url}#service`,
     serviceType: opts.serviceType,
     name: opts.name,
     description: opts.description,
@@ -230,23 +233,8 @@ export function serviceSchema(opts: {
   };
 }
 
-export function howToSchema(opts: {
-  name: string;
-  description: string;
-  steps: { name: string; text: string }[];
-}) {
-  return {
-    "@context": "https://schema.org",
-    "@type": "HowTo",
-    name: opts.name,
-    description: opts.description,
-    step: opts.steps.map((step) => ({
-      "@type": "HowToStep",
-      name: step.name,
-      text: step.text,
-    })),
-  };
-}
+// HowTo markup was removed on 3 Dec 2026: Google retired HowTo rich results in
+// 2023, so the nodes only added noise. The visible step lists stay on the pages.
 
 export function websiteSchema() {
   return {
@@ -318,6 +306,7 @@ export function moneyPageGraph(opts: {
   service: { name: string; serviceType: string; description: string; offers?: string[] | { name: string; url: string }[] };
   faqs: { question: string; answer: string }[];
   crumbs: { name: string; href: string }[];
+  /** Accepted for existing callers but no longer emitted (HowTo retired). */
   howTo?: { name: string; description: string; steps: { name: string; text: string }[] };
   speakable?: string[];
 }) {
@@ -355,7 +344,6 @@ export function moneyPageGraph(opts: {
     },
     { ...faqSchema(opts.faqs), "@id": `${url}#faq` },
     { ...localBusinessBreadcrumb(crumbs.map((c) => ({ name: c.name, url: `${SITE_URL}${c.href}` }))), "@id": `${url}#breadcrumb` },
-    ...(opts.howTo ? [{ ...howToSchema(opts.howTo), "@id": `${url}#howto` }] : []),
   ]);
 }
 

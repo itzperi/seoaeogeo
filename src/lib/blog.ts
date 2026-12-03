@@ -799,7 +799,7 @@ export const BLOG_INDEX: BlogPostMeta[] = [
     description:
       "Nine checks before hiring a CA firm in Chennai: ICAI membership, peer review, fee clarity, response times, specialisation, data security and red flags.",
     date: "2026-09-16",
-    updated: "2026-10-06",
+    updated: "2026-12-03",
     excerpt:
       "Credentials, service breadth, responsiveness and red flags: a practical checklist for picking a chartered accountant in Chennai.",
   },
