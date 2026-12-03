@@ -14,6 +14,7 @@ import StageMatrix from "@/components/StageMatrix";
 import { JsonLd, moneyPageGraph } from "@/lib/schema";
 import { CalcSticker, CoinSticker, Ribbon, StarSticker } from "@/components/Stickers";
 import { PAGE_DATES } from "@/lib/page-dates";
+import { getPublishedPosts } from "@/lib/blog";
 import {
   ADDRESS_FULL,
   ADDRESS_SHORT,
@@ -33,6 +34,10 @@ import {
   WHATSAPP_LINK,
   YEAR_FOUNDED,
 } from "@/lib/site";
+
+// Rebuild daily so the "latest guides" strip picks up newly dated posts
+// (blog dates are a content calendar; see isPublished in src/lib/blog.ts).
+export const revalidate = 86400;
 
 // The homepage is the one canonical page for "CA firm in Chennai" /
 // "Chartered Accountants in Chennai". The old /chartered-accountant-chennai
@@ -509,6 +514,38 @@ export default function HomePage() {
               Get directions &amp; contact details
             </Link>
           </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="latest-guides" className="border-t border-carbon bg-white py-14 md:py-20">
+        <div className="container-page">
+          <p className="sticker-tag bg-white">Tax and compliance updates</p>
+          <h2 id="latest-guides" className="mt-3 max-w-2xl text-4xl text-obsidian md:text-5xl">
+            What have we written about recently?
+          </h2>
+          <ul className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-2">
+            {getPublishedPosts()
+              .sort((a, b) => ((a.updated ?? a.date) < (b.updated ?? b.date) ? 1 : -1))
+              .slice(0, 4)
+              .map((post) => (
+                <li key={post.slug} className="rounded-cards border border-carbon bg-paper p-5">
+                  <time dateTime={post.updated ?? post.date} className="text-xs text-slate">
+                    {new Date(post.updated ?? post.date).toLocaleDateString("en-IN", {
+                      year: "numeric",
+                      month: "long",
+                      day: "numeric",
+                    })}
+                  </time>
+                  <Link href={`/blog/${post.slug}`} className="mt-2 block text-lg font-medium text-obsidian underline-offset-4 hover:underline">
+                    {post.title}
+                  </Link>
+                  <p className="mt-2 text-sm text-slate">{post.excerpt}</p>
+                </li>
+              ))}
+          </ul>
+          <Link href="/blog" className="mt-6 inline-block text-sm font-medium text-royal-violet underline underline-offset-4">
+            See all guides from {BUSINESS_NAME}
+          </Link>
         </div>
       </section>
 
