@@ -8,9 +8,11 @@ import { SITE_URL } from "@/lib/site";
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-  title: { absolute: "Partnership Firm Registration in Chennai & Tamil Nadu Online" },
+  // Matches what searchers type (GSC, 3 Dec 2026): "registrar of firms", "tamil nadu firm
+  // registration online", "form c for partnership firm tamil nadu" sat at positions 5 to 8 with 0 clicks.
+  title: { absolute: "Partnership Firm Registration Tamil Nadu | tnreginet, Form I" },
   description:
-    "Partnership firm registration in Chennai, applied for online on tnreginet with the Tamil Nadu Registrar of Firms: deed drafting, stamping, PAN, GST and changes.",
+    "Register a partnership firm in Tamil Nadu on tnreginet: Form No. I, the Registrar of Firms, government fees and Form C, with deed drafting from Anna Nagar.",
   alternates: { canonical: "/partnership-firm-registration-chennai" },
   openGraph: {
     images: [{ url: "/opengraph-image", width: 1200, height: 630 }],
@@ -75,6 +77,32 @@ const CONVERSION_ROUTES = [
 export default function Page() {
   return (
     <ServicePageTemplate
+      topBanner={
+        <div className="rounded-cards border border-carbon bg-sunburst p-5 text-sm leading-relaxed text-carbon">
+          <p className="font-semibold">The official route at a glance (Tamil Nadu)</p>
+          <dl className="mt-3 grid grid-cols-1 gap-x-6 gap-y-2 sm:grid-cols-[170px_1fr]">
+            <dt className="font-medium">Where to apply</dt>
+            <dd>
+              Online on{" "}
+              <a href="https://tnreginet.gov.in/portal/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">
+                tnreginet
+              </a>
+              , the Tamil Nadu Registration Department portal
+            </dd>
+            <dt className="font-medium">Who registers the firm</dt>
+            <dd>The Registrar of Firms (the District Registrar for the area of your place of business)</dd>
+            <dt className="font-medium">Form</dt>
+            <dd>Form No. I, the statement under Section 58 of the Indian Partnership Act, 1932, signed by all partners</dd>
+            <dt className="font-medium">Government fee</dt>
+            <dd>Rs. 200 for the statement, as listed on tnreginet (checked 13 November 2026); stamp duty on the deed is separate</dd>
+            <dt className="font-medium">&quot;Form C&quot;</dt>
+            <dd>
+              The name commonly used in Tamil Nadu for the registration certificate or acknowledgement issued once the firm is
+              entered in the Register of Firms (the Act itself does not use the label)
+            </dd>
+          </dl>
+        </div>
+      }
       pageUrl={`${SITE_URL}/partnership-firm-registration-chennai`}
       serviceType="Partnership Firm Registration"
       crumbLabel="Partnership Firm Registration"

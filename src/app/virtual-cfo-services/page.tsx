@@ -13,14 +13,23 @@ import HighTicketSections, { type Audience } from "@/components/HighTicketSectio
 import { JsonLd, moneyPageGraph } from "@/lib/schema";
 import { PAGE_DATES } from "@/lib/page-dates";
 import { BOOKING_LINK, SOCIALS } from "@/lib/site";
+import { isPublished } from "@/lib/blog";
 import TrackedAnchor from "@/components/TrackedAnchor";
+
+// Rebuild daily so the link to the CFO comparison guide appears on the day
+// that guide is published (blog dates are a content calendar).
+export const revalidate = 86400;
+const CFO_GUIDE_SLUG = "part-time-vs-shared-vs-virtual-cfo";
+const CFO_GUIDE_DATE = "2026-12-05";
 
 // URL kept as /virtual-cfo-services (no -chennai) to keep its indexing
 // history; every internal link and the canonical use this exact path.
 const PATH = "/virtual-cfo-services";
-const TITLE = "Virtual CFO Services in Chennai | Part-Time & Shared CFO";
+// Chennai-only intent (3 Dec 2026 review): national "hire a part-time CFO"
+// searches want guides and marketplaces, which the comparison guide serves.
+const TITLE = "Virtual CFO Services in Chennai | C S Rushil & Co., Anna Nagar";
 const DESCRIPTION =
-  "CA-led virtual CFO services in Chennai: part-time or shared CFO support for small businesses, startups and foreign subsidiaries. Monthly MIS and cash forecasts.";
+  "CA-led virtual CFO services in Chennai for startups, SMEs and foreign subsidiaries: monthly MIS, 13-week cash forecasts, budgets and board packs from Anna Nagar.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -28,7 +37,7 @@ export const metadata: Metadata = {
   alternates: { canonical: PATH },
   openGraph: {
     images: [{ url: "/opengraph-image", width: 1200, height: 630 }],
-    title: "Virtual CFO Services in Chennai: Part-Time and Shared CFO Support",
+    title: "Virtual CFO Services in Chennai from C S Rushil & Co.",
     description: DESCRIPTION,
     url: PATH,
   },
@@ -267,13 +276,13 @@ export default function VirtualCfoPage() {
         reviewedPath={PATH}
         schema={false}
         eyebrow="Virtual & Fractional CFO · Chennai"
-        h1="Virtual CFO Services in Chennai: Part-Time, Shared and Fractional CFO"
+        h1="Virtual CFO Services in Chennai"
         lead={
           <>
-            Looking for a <strong>Virtual CFO in Chennai</strong>? C S Rushil &amp; Co. is an Anna Nagar-based{" "}
-            <strong>chartered accountancy firm</strong> providing fractional CFO services, including monthly MIS
-            reporting, 13-week cash-flow forecasting, fundraising models and FEMA and ROC compliance, for Chennai
-            startups, SMEs and foreign-owned subsidiaries.
+            A <strong>virtual CFO in Chennai</strong> is a chartered accountant who runs a company&apos;s finance
+            function part-time: monthly MIS, 13-week cash-flow forecasts, budgets and board packs. C S Rushil &amp; Co.,
+            a <strong>chartered accountancy firm</strong> in J-Block, Anna Nagar, led by CA Rushil C S, provides this
+            for Chennai startups, SMEs and foreign-owned subsidiaries.
           </>
         }
         subhead="Senior financial leadership on a part-time, scheduled basis, for growing businesses that aren't ready for a full-time CFO."
@@ -323,42 +332,26 @@ export default function VirtualCfoPage() {
                 Virtual, part-time, shared or interim CFO: what is the difference, and which does a small business need?
               </h2>
               <p className="mt-4 leading-relaxed text-slate">
-                These labels overlap and are used loosely, so it helps to separate two questions: how much of a
-                senior finance person&apos;s time you get, and where that work is done.
-              </p>
-              <ul className="mt-4 list-disc space-y-3 pl-6 leading-relaxed text-slate">
-                <li>
-                  <strong>Full-time CFO.</strong> One employee who works only for your company, heads the finance
-                  team and is involved every day.
-                </li>
-                <li>
-                  <strong>Part-time or shared CFO.</strong> A senior finance person whose time is split across
-                  several companies. Each company gets an agreed share of hours or days a month, with extra time
-                  scoped in for a budget, a board meeting or a raise. &quot;Fractional CFO&quot; means the same
-                  thing.
-                </li>
-                <li>
-                  <strong>Virtual CFO.</strong> This describes how the work is delivered: remotely, from your
-                  accounting software, bank feeds and shared folders, with review calls online. A virtual CFO is
-                  usually also part-time, which is why the terms are often used together.
-                </li>
-                <li>
-                  <strong>Interim or temporary CFO.</strong> Cover for a fixed period, usually while a company
-                  recruits a permanent CFO or after one leaves. It is a different arrangement from the ongoing
-                  monthly engagement described on this page.
-                </li>
-              </ul>
-              <p className="mt-4 leading-relaxed text-slate">
-                What we provide is the part-time model, delivered largely online: a monthly MIS and cash-flow cycle
-                led by CA Rushil C S from our Anna Nagar office, with review meetings in person or by video.
+                A part-time, shared or fractional CFO gives you an agreed share of a senior finance person&apos;s
+                time each month; &quot;virtual&quot; describes how the work is delivered, online from your accounting
+                software and bank feeds. An interim CFO is temporary cover while you recruit. What we provide in
+                Chennai is the part-time model, delivered largely online: a monthly MIS and cash-flow cycle led by
+                CA Rushil C S from our Anna Nagar office, with review meetings in person or by video.
               </p>
               <p className="mt-4 leading-relaxed text-slate">
-                Which one does a small business need? For most small businesses and startups, a part-time CFO
-                rather than a full-time hire. The work that needs senior judgment, such as reading the monthly
-                numbers, forecasting cash and preparing for a bank or investor meeting, takes days a month, not
-                every day, while the day-to-day recording stays with your accountant or bookkeeper. A full-time CFO
-                starts to make sense when finance needs daily, in-house leadership of a team, as the comparison
-                table further down this page sets out.
+                For most small businesses and startups, a part-time CFO is the right first step: the work that
+                needs senior judgment takes days a month, not every day, while day-to-day recording stays with your
+                accountant. A full-time CFO makes sense when finance needs daily, in-house leadership of a team, as
+                the comparison table further down this page sets out.
+                {isPublished(CFO_GUIDE_DATE) ? (
+                  <>
+                    {" "}Our guide{" "}
+                    <Link href={`/blog/${CFO_GUIDE_SLUG}`} className="text-royal-violet underline underline-offset-2">
+                      part-time, shared or virtual CFO: which one should you hire?
+                    </Link>{" "}
+                    compares every option in detail.
+                  </>
+                ) : null}
               </p>
             </div>
 

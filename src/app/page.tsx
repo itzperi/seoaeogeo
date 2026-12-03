@@ -287,6 +287,9 @@ export default function HomePage() {
             `Led by ${FOUNDER_NAME} (${FOUNDER_CREDENTIALS})`,
             ...(ICAI_MEMBERSHIP_NO ? [`ICAI membership no. ${ICAI_MEMBERSHIP_NO}`] : []),
             ...(FIRM_REGISTRATION_NO ? [`Firm registration no. ${FIRM_REGISTRATION_NO}`] : []),
+            "Visit us at J-Block, Anna Nagar",
+            ...BUSINESS_HOURS.filter((h) => h.hours !== "Closed").map((h) => `${h.days}, ${h.hours}`),
+            `${LANGUAGES_SPOKEN.join(" and ")} spoken`,
           ].map((item, i) => (
             <li key={item} className="flex items-center gap-3">
               {i > 0 && <span aria-hidden="true">·</span>}
