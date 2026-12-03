@@ -49,6 +49,7 @@ Write `[VERIFY: question]` in drafts until the owner answers in writing. Never p
 5. ICAI CA Connect: registered or not; the profile URL once live.
 6. Any industry body, chamber or incubator membership that can be named.
 7. Any talk, article or press mention by CA Rushil C S that can be linked.
+8. ICAI membership number and firm registration number (FRN). Set `ICAI_MEMBERSHIP_NO` and `FIRM_REGISTRATION_NO` in `src/lib/site.ts`; the homepage rows appear automatically.
 
 ## 5. Hard rules (breaking one is a failure)
 
@@ -66,7 +67,7 @@ Checked 3 Dec 2026 (full detail in `seo/CA-FIRM-CHENNAI-RANK-1-TEARDOWN-2026-12-
 - **Map pack:** K.Balamurugan (keyword-stuffed name, open till 9:30 PM, 35 reviews), S. Madhavan & Associates (726 reviews), Bhaskara Mohan & Associates (142 reviews, 5.0). Signals: name match, proximity, open-now, rating and review count.
 - **Organic 1 to 8:** B S Sridhar (exact-match title, 25 years), ICAI CA Connect, CA Monk articleship list, Brahmayya, GGSH (team pages, 40 staff, regular posts), V Ramaratnam (1946), Ramesh & Ramachandran, Justdial.
 - **The page is half "near me" and half "give me a list".** Two of the top 3 organic results are lists (ICAI, CA Monk). Lists and directories also fill #37 to #50.
-- **Our homepage already wins on the page itself** (exact title, single H1, 2,564 words, rich LocalBusiness and Person schema, ICAI credentials). The gap is **authority** (links, mentions, listings, age) and the **map pack**. So do not rewrite the homepage again; spend the effort off-page.
+- **Our homepage already wins on the page itself** (exact title, single H1, 2,564 words, rich LocalBusiness and Person schema, founder credentials; the ICAI membership no. and FRN rows are hidden until the owner sends the numbers, see fact gate 8). The gap is **authority** (links, mentions, listings, age) and the **map pack**. So do not rewrite the homepage again; spend the effort off-page.
 
 ## 7. The work, in phases
 

@@ -40,7 +40,7 @@ KSJ (ksj.co.in) was not on page 1 in this check.
 | H1 | Two H1s, "Experienced Chartered Accountant Firm in Chennai" | One, list title | None | "GGSH -" | One, exact keyword |
 | Words | 665 | 2,520 | 1,840 | 1,306 | **2,564** |
 | Schema | Organization, WebSite | Article | None | WebSite, WebPage | **AccountingService, ProfessionalService, Person, FAQPage, OpeningHours, Geo, 21 types** |
-| Trust signal shown | "over 25 years" | Founding years and partner counts of 20 firms | "Established in Chennai in 1979", client logos | "Since 2017", "40 professionals", 5 named team members with own pages, timeline | ICAI membership and FRN, founder with credentials, Google reviews link |
+| Trust signal shown | "over 25 years" | Founding years and partner counts of 20 firms | "Established in Chennai in 1979", client logos | "Since 2017", "40 professionals", 5 named team members with own pages, timeline | Founder with ICAI credentials, "Established 2024", Google reviews link. ICAI membership no. and FRN rows exist but stay hidden until the owner supplies the numbers |
 | Freshness | "Tax & Compliance Updates" feed, WhatsApp channel | Dated Nov 2023 | Event calendar, bare-Act library | "Latest news", GSTAT Docket posts | Guides, but none listed by date on the homepage (fixed today, see below) |
 | Why it ranks | Exact-match title, 25-year domain, links | camonk.com authority; matches the "list" intent | 45-year-old domain and links (law library attracts links) | Team pages, regular posts, links | Not ranking yet: no link authority (absent from the Common Crawl link graph in Nov) |
 
