@@ -3,7 +3,7 @@
 export const PAGE_DATES: Record<string, string> = {
   "/": "2026-12-03",
   "/about-us": "2026-11-14",
-  "/accounting-outsourcing-chennai": "2026-11-23",
+  "/accounting-outsourcing-chennai": "2026-12-03",
   "/annual-compliance-package": "2026-11-19",
   "/audit-and-assurance": "2026-11-13",
   "/bookkeeping-services-chennai": "2026-11-14",
@@ -98,7 +98,7 @@ export const PAGE_DATES: Record<string, string> = {
   "/msme-udyam-registration-chennai": "2026-11-04",
   "/nri-property-sale-tds-chennai": "2026-11-19",
   "/nri-tax-services": "2026-11-14",
-  "/nri-tax-services-gulf": "2026-11-21",
+  "/nri-tax-services-gulf": "2026-12-03",
   "/nri-tax-services-singapore": "2026-11-19",
   "/nri-tax-services-uae": "2026-11-16",
   "/nri-tax-services-uk": "2026-11-16",
