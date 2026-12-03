@@ -3,9 +3,11 @@ import Link from "next/link";
 import ServicePageTemplate from "@/components/ServicePageTemplate";
 import { SITE_URL } from "@/lib/site";
 
-const title = "Accounting Outsourcing in Chennai | C S Rushil & Co.";
+// 3 Dec 2026: "accounting services in chennai" and "accounting and bookkeeping services in chennai"
+// reach this page at positions 18 to 44; the title and H1 now name them.
+const title = "Accounting Services & Outsourcing in Chennai, Anna Nagar";
 const description =
-  "Accounting outsourcing in Chennai: bookkeeping, payroll, GST, TDS, PF and ESI compliance, monthly MIS and Tally, Zoho Books or QuickBooks setup in one team.";
+  "Accounting and bookkeeping services in Chennai from one CA-led team: payroll, GST, TDS, PF and ESI filings, monthly MIS, and Tally, Zoho Books or QuickBooks.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -38,7 +40,7 @@ export default function Page() {
       crumbLabel="Accounting Outsourcing"
       crumbHref="/accounting-outsourcing-chennai"
       eyebrow="Accounting Outsourcing · Chennai"
-      h1="Accounting Outsourcing in Chennai"
+      h1="Accounting Services and Outsourcing in Chennai"
       subhead="Hand over the whole finance back office, from entries and payroll to GST, TDS, PF and ESI filings and a monthly MIS pack, to one accountable team of Chartered Accountants."
       introHeading="What does accounting outsourcing in Chennai cover?"
       intro="Accounting outsourcing in Chennai means handing your entire finance back office to an external team: day-to-day bookkeeping, payroll, GST, TDS, PF and ESI filings, month-end closing, management reports and accounting software administration. Unlike bookkeeping alone, the outsourced team owns the compliance calendar and the monthly numbers, so you no longer need an in-house accounts department."

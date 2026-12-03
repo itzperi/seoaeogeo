@@ -844,11 +844,11 @@ export const BLOG_INDEX: BlogPostMeta[] = [
   },
   {
     slug: "gst-appellate-tribunal-gstat-explained",
-    title: "How to File a GSTAT Appeal in Tamil Nadu: Step by Step",
+    title: "GST Appellate Tribunal (GSTAT) Chennai: How to Appeal",
     description:
       "How to file a GST Appellate Tribunal appeal in Tamil Nadu: eligibility, the 3-month limit, the further 10% pre-deposit, Form APL-05, documents and TN benches.",
     date: "2026-09-19",
-    updated: "2026-10-12",
+    updated: "2026-12-03",
     excerpt:
       "A step-by-step guide to a GSTAT second appeal from Tamil Nadu: who can file, time limits, pre-deposit, APL-05 on the e-filing portal, documents, benches and what follows.",
   },

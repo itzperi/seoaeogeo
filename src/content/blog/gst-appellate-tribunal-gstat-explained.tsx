@@ -3,11 +3,11 @@ import Link from "next/link";
 
 export const meta: BlogPostMeta = {
   slug: "gst-appellate-tribunal-gstat-explained",
-  title: "How to File a GSTAT Appeal in Tamil Nadu: Step by Step",
+  title: "GST Appellate Tribunal (GSTAT) Chennai: How to Appeal",
   description:
     "How to file a GST Appellate Tribunal appeal in Tamil Nadu: eligibility, the 3-month limit, the further 10% pre-deposit, Form APL-05, documents and TN benches.",
   date: "2026-09-19",
-  updated: "2026-10-12",
+  updated: "2026-12-03",
   excerpt:
     "A step-by-step guide to a GSTAT second appeal from Tamil Nadu: who can file, time limits, pre-deposit, APL-05 on the e-filing portal, documents, benches and what follows.",
   faqs: [
@@ -214,7 +214,7 @@ export default function Body() {
       <h2>Which Tamil Nadu bench will hear the appeal?</h2>
       <p>
         The GSTAT website lists State Benches for Tamil Nadu at Chennai,
-        Coimbatore and Madurai, with Puducherry served by a circuit bench.
+        Coimbatore and Madurai (checked on 3 December 2026), with Puducherry served by a circuit bench.
         Disputes involving place of supply go to the Principal Bench in New
         Delhi. The e-filing portal assigns the bench when you file, so confirm
         the bench and its address on the{" "}
