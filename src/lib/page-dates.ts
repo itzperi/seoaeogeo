@@ -112,9 +112,9 @@ export const PAGE_DATES: Record<string, string> = {
   "/outsourced-bookkeeping-uae": "2026-11-14",
   "/outsourced-bookkeeping-uk": "2026-11-14",
   "/outsourced-bookkeeping-usa": "2026-11-14",
-  "/partnership-firm-registration-chennai": "2026-12-02",
+  "/partnership-firm-registration-chennai": "2026-12-03",
   "/payroll-services-chennai": "2026-11-04",
-  "/private-limited-company-incorporation-chennai": "2026-12-02",
+  "/private-limited-company-incorporation-chennai": "2026-12-03",
   "/proprietorship-registration-chennai": "2026-12-02",
   "/rera": "2026-11-14",
   "/roc-compliances": "2026-11-14",
@@ -135,5 +135,5 @@ export const PAGE_DATES: Record<string, string> = {
   "/transfer-pricing-audit": "2026-11-19",
   "/trust": "2026-11-14",
   "/videos": "2026-11-04",
-  "/virtual-cfo-services": "2026-11-16",
+  "/virtual-cfo-services": "2026-12-03",
 };
