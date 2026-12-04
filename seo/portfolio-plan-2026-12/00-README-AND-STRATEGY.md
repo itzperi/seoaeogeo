@@ -45,3 +45,6 @@ This folder is the completed output of `seo/prompts/MASTER-PROMPT-PORTFOLIO-SEO-
 4. O-ADS: whether ICAI rules permit search ads.
 5. Revised-return deadline for FY 2025-26 (sources conflict: 31 December 2026 or 31 March 2027; the site states 31 March 2027).
 6. CA re-verification of the NRI property TDS pages against the 2025 Act forms.
+7. **Measurement is off (checked 4 Dec 2026):** the live site has no GA4 tag (`NEXT_PUBLIC_GA_ID` is not set in Vercel) and `/api/track` acknowledges clicks without storing them, so WhatsApp and call clicks are not recorded anywhere. Put up a privacy page, then set the GA4 ID in Vercel (`07` and `09` have the details).
+8. Old enquiry rows from the retired web form are still in Supabase (visible only behind the `/admin` login): keep, export or delete them.
+9. Profile facts: the real opening month in 2024 (LinkedIn suggests July 2024), whether the FRN "029931S" shown on Firm Dhundo is correct, and whether a Clutch listing is acceptable under ICAI rules.
