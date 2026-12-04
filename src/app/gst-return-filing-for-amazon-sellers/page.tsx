@@ -4,7 +4,7 @@ import ServicePageTemplate from "@/components/ServicePageTemplate";
 import { SITE_URL } from "@/lib/site";
 
 const title = "GST Returns for Amazon Sellers in Chennai | C S Rushil & Co.";
-const description = "GST returns for Amazon sellers: GSTR-1, GSTR-3B, Amazon TCS and settlements reconciled before each filing. Book a consultation online or visit our office.";
+const description = "Amazon sellers file GSTR-1 and GSTR-3B and must match Amazon's TCS and settlement reports to their own sales before each filing. CA-led, Chennai.";
 
 export const metadata: Metadata = {
   title: { absolute: title },

@@ -3,11 +3,11 @@ import Link from "next/link";
 
 export const meta: BlogPostMeta = {
   slug: "msme-udyam-registration-checklist",
-  title: "MSME Udyam Registration After Incorporation: A Checklist",
+  title: "Udyam Registration for New Companies: Dates and Checklist",
   description:
-    "Udyam registration for new companies: the 2025 MSME limits, documents, the 45-day payment rule under Section 43B(h), the MSME-1 return and the key benefits.",
+    "Udyam registration for new companies: which date of incorporation and commencement to enter, the 2025 MSME limits, documents, Section 43B(h) and MSME-1.",
   date: "2026-09-19",
-  updated: "2026-11-13",
+  updated: "2026-12-04",
   excerpt:
     "Udyam registration unlocks delayed-payment protection, priority lending, and tender eligibility. Here's whether you qualify and how to apply.",
   faqs: [
@@ -55,6 +55,32 @@ export default function Body() {
         only discover when a large customer pays late. It also works in the other direction: once your company buys
         from micro and small suppliers, the 45-day payment rule and the Form MSME-1 return apply to you as a buyer.
         This checklist covers both sides.
+      </p>
+
+      <h2>What date of incorporation do you enter in Udyam registration?</h2>
+      <p>
+        The Udyam application asks for two separate dates: the <strong>Date of Incorporation</strong> and the{" "}
+        <strong>Date of Commencement of Production/Business</strong> (field names on the official Udyam application
+        form, checked on 4 December 2026).
+      </p>
+      <ul>
+        <li>
+          <strong>Company or LLP:</strong> the date of incorporation is the date on the certificate of incorporation
+          issued by the Registrar.
+        </li>
+        <li>
+          <strong>Partnership firm:</strong> use the date the firm came into existence under its partnership deed, and
+          keep the deed (and the registration certificate, if the firm is registered) as proof.
+        </li>
+        <li>
+          <strong>Proprietorship:</strong> there is no incorporation, so use the date the business was set up, backed by
+          a document such as the Shops and Establishments registration or a trade licence.
+        </li>
+      </ul>
+      <p>
+        The date of commencement is when the business actually began operating or producing. It can be the same day as
+        incorporation or later, for example when a new company starts trading a few weeks after it is registered. Enter
+        what your records show, because the dates appear on the Udyam certificate and banks and buyers may check them.
       </p>
 
       <h2>Who is eligible for Udyam registration, and what are the current limits?</h2>

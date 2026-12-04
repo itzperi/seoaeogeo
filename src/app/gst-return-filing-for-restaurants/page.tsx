@@ -4,7 +4,7 @@ import ServicePageTemplate from "@/components/ServicePageTemplate";
 import { SITE_URL } from "@/lib/site";
 
 const title = "GST Returns for Restaurants in Chennai | C S Rushil & Co.";
-const description = "GST returns for restaurants: composition or regular scheme, delivery platform sales, GSTR-1 and GSTR-3B. Book a consultation online or visit our office.";
+const description = "Restaurants file GST under composition (CMP-08, GSTR-4) or the regular scheme (GSTR-1, GSTR-3B), with delivery platform sales matched each month.";
 
 export const metadata: Metadata = {
   title: { absolute: title },

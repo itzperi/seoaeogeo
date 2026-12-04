@@ -144,7 +144,7 @@ export default function Page() {
         { question: "Do I need GST registration in addition to filing income tax?", href: "/gst-registration-chennai" },
       ]}
       relatedSlugs={["income-tax-consultant-for-hni-chennai", "income-tax-notice-reply-chennai", "nri-tax-services", "direct-tax"]}
-      relatedPosts={["capital-gains-tax-property-sale", "old-vs-new-tax-regime", "advance-tax-deadlines", "nri-itr-filing"]}
+      relatedPosts={["belated-and-revised-income-tax-return", "capital-gains-tax-property-sale", "old-vs-new-tax-regime", "advance-tax-deadlines", "nri-itr-filing"]}
     >
       <h2 className={h2Class}>How does the change to the Income-tax Act, 2025 affect your return?</h2>
       <p className={pClass}>

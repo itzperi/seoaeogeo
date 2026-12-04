@@ -171,6 +171,8 @@ const modules = {
     import("@/content/blog/add-remove-director"),
   "advance-tax-deadlines": () =>
     import("@/content/blog/advance-tax-deadlines"),
+  "belated-and-revised-income-tax-return": () =>
+    import("@/content/blog/belated-and-revised-income-tax-return"),
   "after-gst-show-cause-reply": () =>
     import("@/content/blog/after-gst-show-cause-reply"),
   "capital-gains-tax-property-sale": () =>
@@ -864,11 +866,11 @@ export const BLOG_INDEX: BlogPostMeta[] = [
   },
   {
     slug: "msme-udyam-registration-checklist",
-    title: "MSME Udyam Registration After Incorporation: A Checklist",
+    title: "Udyam Registration for New Companies: Dates and Checklist",
     description:
-      "Udyam registration for new companies: the 2025 MSME limits, documents, the 45-day payment rule under Section 43B(h), the MSME-1 return and the key benefits.",
+      "Udyam registration for new companies: which date of incorporation and commencement to enter, the 2025 MSME limits, documents, Section 43B(h) and MSME-1.",
     date: "2026-09-19",
-    updated: "2026-11-13",
+    updated: "2026-12-04",
     excerpt:
       "Udyam registration unlocks delayed-payment protection, priority lending, and tender eligibility. Here's whether you qualify and how to apply.",
   },
@@ -911,6 +913,15 @@ export const BLOG_INDEX: BlogPostMeta[] = [
     updated: "2026-11-14",
     excerpt:
       "Founders in Chennai often need to add a co founder as a director, bring on an investor's nominee, or remove a director who is exiting the...",
+  },
+  {
+    slug: "belated-and-revised-income-tax-return",
+    title: "Belated and Revised ITR for FY 2025-26: Last Date and Fee",
+    description:
+      "Missed the ITR due date or made a mistake? The last date for belated and revised returns for FY 2025-26, the late fee, interest and what to do next.",
+    date: "2026-12-04",
+    excerpt:
+      "A belated return for FY 2025-26 can be filed until 31 December 2026 and a revised return until 31 March 2027. The fees, the interest, and what you lose by filing late.",
   },
   {
     slug: "advance-tax-deadlines",
