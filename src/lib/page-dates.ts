@@ -114,6 +114,7 @@ export const PAGE_DATES: Record<string, string> = {
   "/outsourced-bookkeeping-usa": "2026-11-14",
   "/partnership-firm-registration-chennai": "2026-12-03",
   "/payroll-services-chennai": "2026-11-04",
+  "/privacy-policy": "2026-12-04",
   "/private-limited-company-incorporation-chennai": "2026-12-03",
   "/proprietorship-registration-chennai": "2026-12-02",
   "/rera": "2026-11-14",
