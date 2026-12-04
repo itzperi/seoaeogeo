@@ -18,7 +18,7 @@ This file takes the strategy and "master context prompt" the owner pasted on 4 D
 | 8 | Google Ads plan with budget and bidding | Held. Ads only after the owner confirms in writing that ICAI rules permit search ads for this firm (decision O-ADS) | ICAI advertising rules unconfirmed; ad clicks also never count in Search Console |
 | 9 | Comparison pages such as "India vs Philippines" | Comparisons of structures and options only (Pvt Ltd vs LLP, EOR vs subsidiary, in-house vs outsourced). Never a comparison with named firms | ICAI: no comparisons with other firms |
 | 10 | "HowTo schema where appropriate" | No HowTo markup (removed site-wide on 3 Dec 2026). FAQPage only where questions and answers are visible on the page | Google retired HowTo rich results in 2023 |
-| 11 | Team size 8; inter-qualified accountants and MBA staff; languages English, Tamil and Hindi | **Marked "to confirm" and kept off the site until the owner confirms in writing** | The site states no team size; the founder's LinkedIn says "16-member", which conflicts with 8. The site lists English and Tamil; only the Tamil FAQ mentions Hindi |
+| 11 | Team size 8; inter-qualified accountants and MBA staff; languages English, Tamil and Hindi | **Owner decided on 4 Dec 2026: no team size on the site; client languages are English and Tamil only (Hindi removed from the Tamil FAQ)** | The site states no team size; the founder's LinkedIn says "16-member", which conflicts with 8. The site lists English and Tamil; only the Tamil FAQ mentions Hindi |
 | 12 | Audit list adds internal, forensic and stock audit | Kept: the audit page already covers these as part of audit and assurance | Matches the live page |
 | 13 | "Form 15CA and 15CB" | Kept, noting the Income-tax Act 2025 forms (Forms 145 and 146) as the site already does | Act transition from 1 April 2026 |
 | 14 | 15 to 25 new assets a month | 4 to 6 substantial assets a month (one national deadline or how-to guide a week, one tool a month), each checked against primary sources | Quality and fact-checking capacity of an 8 to 16 person practice; thin volume would hurt |
@@ -41,7 +41,8 @@ FIRM FACTS (confirmed unless marked):
 - Phone and WhatsApp: +91 72001 49711. Email: admin@csrushil.com
 - Founded: 2024. Led by CA Rushil C S, practising Chartered Accountant, ICAI Certificate in Forensic Accounting and Fraud Detection (FAFD), Start-up Mentor
 - Service model: in person at Anna Nagar; online across Tamil Nadu and India; remote for NRIs and overseas businesses. Every place other than Anna Nagar is "served online"
-- TO CONFIRM before any use on the site: team size (owner's brief says 8; the founder's LinkedIn says 16); staff qualifications (inter-qualified accountants, MBA support); Hindi as a client language; ICAI membership number and firm registration number
+- Client languages: English and Tamil (owner, 4 Dec 2026). Team size: not stated anywhere on the site (owner, 4 Dec 2026)
+- TO CONFIRM before any use on the site: staff qualifications; ICAI membership number and firm registration number
 
 SERVICES: exactly the 72 service pages in src/lib/services.ts (SERVICE_GROUPS): company and LLP registration (7), India entry for foreign companies (8), business licences (6), GST (13), income tax and NRI (14), audit (4, including internal, forensic and stock audit within audit and assurance), compliance and accounting (9), overseas outsourced bookkeeping (6), advisory (2). Do not add a service the firm has not confirmed.
 
@@ -97,7 +98,9 @@ WRITING RULES: begin with a direct answer; simple English; short paragraphs; tab
 
 ## Part C: what the owner needs to confirm before Part B is used
 
-1. Team size, and the staff qualifications to state (the brief says 8 with inter-qualified accountants and MBA staff; LinkedIn says 16).
-2. Whether clients are served in Hindi.
-3. ICAI membership number and firm registration number.
-4. O-ADS: whether search ads are permitted for the firm under ICAI rules.
+Decided 4 Dec 2026: no team size on the site; languages English and Tamil. The founder's LinkedIn "16-member" line should be brought in line (the owner's brief said 8).
+
+Still open:
+1. Staff qualifications to state, if any.
+2. ICAI membership number and firm registration number.
+3. O-ADS: whether search ads are permitted for the firm under ICAI rules.
