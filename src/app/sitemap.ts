@@ -24,6 +24,7 @@ const STATIC_PATHS = [
   "videos",
   "faq",
   "how-we-work",
+  "privacy-policy",
   "locations",
   "tools",
   "tools/nri-residential-status-calculator",

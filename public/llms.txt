@@ -212,6 +212,7 @@ The only office is in Anna Nagar. Each area page covers that area's typical clie
 - [About Us](https://www.csrushil.com/about-us): Firm background, founder credentials, team
 - [FAQ](https://www.csrushil.com/faq): Common questions across all services
 - [Blog](https://www.csrushil.com/blog): GST, incorporation, audit, and Chennai compliance guides
+- [Privacy Policy](https://www.csrushil.com/privacy-policy): What personal data the website and enquiry channels handle, and rights under the DPDP Act 2023
 
 ## Markdown copies of service pages (for AI agents)
 Every service, area and city page has a plain Markdown copy at `https://www.csrushil.com/md/<slug>` (homepage: `/md/index`). The HTML page stays canonical. Examples:

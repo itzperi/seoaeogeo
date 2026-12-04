@@ -93,7 +93,12 @@ export default function Footer() {
       </div>
       <div className="border-t border-ash">
         <div className="container-page flex flex-col gap-2 py-6 text-xs text-slate md:flex-row md:items-center md:justify-between">
-          <p>© {year} C S Rushil &amp; Co. All rights reserved.</p>
+          <p>
+            © {year} C S Rushil &amp; Co. All rights reserved. ·{" "}
+            <Link href="/privacy-policy" className="underline underline-offset-2 hover:text-obsidian">
+              Privacy Policy
+            </Link>
+          </p>
           <p>
             Chartered Accountants · {ADDRESS_SHORT}
             {FIRM_REGISTRATION_NO && <> · ICAI FRN {FIRM_REGISTRATION_NO}</>}
