@@ -44,7 +44,7 @@ FIRM FACTS (confirmed unless marked):
 - Client languages: English and Tamil (owner, 4 Dec 2026). Team size: not stated anywhere on the site (owner, 4 Dec 2026)
 - TO CONFIRM before any use on the site: staff qualifications; ICAI membership number and firm registration number
 
-SERVICES: exactly the 72 service pages in src/lib/services.ts (SERVICE_GROUPS): company and LLP registration (7), India entry for foreign companies (8), business licences (6), GST (13), income tax and NRI (14), audit (4, including internal, forensic and stock audit within audit and assurance), compliance and accounting (9), overseas outsourced bookkeeping (6), advisory (2). Do not add a service the firm has not confirmed.
+SERVICES: exactly the 69 service pages in src/lib/services.ts (SERVICE_GROUPS): company and LLP registration (7), India entry for foreign companies (8), business licences (6), GST (13), income tax and NRI (14), audit (4, including internal, forensic and stock audit within audit and assurance), compliance and accounting (9), overseas outsourced bookkeeping (6), advisory (2). Do not add a service the firm has not confirmed.
 
 TODAY'S BASELINE (Search Console, 7 days to 1 Dec 2026): 6,063 impressions, 84 clicks, 1.4% click rate, average position 15.9. Impressions per day grew from 311 (late September) to 832 (late November). Page 1 today: ca firm in anna nagar (#2 to #6), gst notice reply chennai (#8), gst litigation chennai (#8), roc coimbatore (#2.5), partnership firm queries (#4 to #10), capital gains on property sale (#3.4). Full detail: seo/FULL-ANALYSIS-GSC-AND-SPECIALISTS-2026-12-03.md.
 
