@@ -186,7 +186,7 @@ export default function Body() {
       <p>
         If your Chennai NGO or trust is planning to accept foreign funding and needs FCRA registration handled
         correctly, C S Rushil &amp; Co. in Anna Nagar can guide you through eligibility, the application and the annual
-        compliance. Book a free 15-minute consultation.
+        compliance. Book a 15-minute consultation.
       </p>
     </>
   );

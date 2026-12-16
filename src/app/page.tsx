@@ -119,8 +119,8 @@ const CHOOSING_CRITERIA: { title: string; text: string; firmFact?: string }[] = 
             : undefined,
   },
   {
-    title: "An itemised quote",
-    text: "A clear quote separates government fees (MCA filing fees, stamp duty, DSC charges) from the firm's professional fees, so you can see exactly what you are paying for.",
+    title: "A written scope before any work",
+    text: "A written scope lists every filing, deliverable and deadline, and what is excluded, so you know exactly what will be done before you approve the engagement.",
   },
   {
     title: "A physical office you can visit",

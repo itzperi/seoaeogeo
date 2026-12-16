@@ -83,7 +83,7 @@ const VALUES = [
   { title: "Scoped in writing", text: "Each engagement starts with a scoping call and a written engagement letter that lists what is and is not included." },
   { title: "Explained in plain language", text: "Filings, notices and reports are explained in English or Tamil before anything is signed or submitted." },
   { title: "Independence checked", text: "A conflict and independence check runs before we accept work. The firm does not audit a company whose books it keeps." },
-  { title: "Fees agreed first", text: "Professional fees are agreed in the engagement letter before work begins. Government fees are shown separately." },
+  { title: "Scope agreed first", text: "The scope, deliverables and timelines are agreed in an engagement letter before work begins." },
 ];
 
 export default function AboutPage() {

@@ -183,7 +183,7 @@ export default function Body() {
 
       <p>
         If you are unsure which audits apply to your Chennai business this year, C S Rushil &amp; Co. in Anna Nagar can
-        review your numbers and confirm your obligations before a deadline catches you off guard. Book a free 15-minute
+        review your numbers and confirm your obligations before a deadline catches you off guard. Book a 15-minute
         consultation.
       </p>
     </>

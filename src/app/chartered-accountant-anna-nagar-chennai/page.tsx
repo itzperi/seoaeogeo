@@ -184,12 +184,10 @@ export default function Page() {
           ),
         },
         {
-          heading: "How does our quote work for Anna Nagar clients?",
+          heading: "How does an engagement start for Anna Nagar clients?",
           body: (
             <p>
-              You start with a free 15-minute consultation, at our J-Block office or by video. We then send an itemised
-              quote that shows government fees separately from our professional fees, so you know exactly what is paid to
-              each authority. No work starts until you approve the quote. Book through this page or call +91 72001 49711.
+              You start with a 15-minute consultation, at our J-Block office or by video. We then send a written scope that lists each filing, deliverable and deadline, so you know exactly what will be done. No work starts until you approve the scope. Book through this page or call +91 72001 49711.
             </p>
           ),
         },

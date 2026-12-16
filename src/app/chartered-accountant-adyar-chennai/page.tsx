@@ -174,12 +174,11 @@ export default function Page() {
           ),
         },
         {
-          heading: "How does our quote work for Adyar clients?",
+          heading: "How does an engagement start for Adyar clients?",
           body: (
             <p>
-              Trustees, professionals and families in Adyar begin with a free 15-minute consultation, usually by video or,
-              if you prefer, at Anna Nagar. We then prepare an itemised quote showing government fees apart from our
-              professional fees. No work is started until you approve the quote in writing or by message. Call +91 72001
+              Trustees, professionals and families in Adyar begin with a 15-minute consultation, usually by video or,
+              if you prefer, at Anna Nagar. We then prepare a written scope that lists the filings, deliverables and timelines. No work is started until you approve the scope in writing or by message. Call +91 72001
               49711 to schedule.
             </p>
           ),

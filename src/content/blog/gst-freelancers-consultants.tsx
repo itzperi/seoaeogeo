@@ -160,7 +160,7 @@ export default function Body() {
       </ul>
 
       <p>
-        If you are a freelancer or consultant in Chennai unsure whether GST registration applies to you yet, C S Rushil &amp; Co. can review your income pattern and client mix and tell you plainly whether you need to register now or can wait. Book a free 15-minute consultation through our <Link href="/contact">contact page</Link>.
+        If you are a freelancer or consultant in Chennai unsure whether GST registration applies to you yet, C S Rushil &amp; Co. can review your income pattern and client mix and tell you plainly whether you need to register now or can wait. Book a 15-minute consultation through our <Link href="/contact">contact page</Link>.
       </p>
     </>
   );

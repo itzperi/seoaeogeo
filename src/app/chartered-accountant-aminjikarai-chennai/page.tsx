@@ -164,12 +164,10 @@ export default function Page() {
           ),
         },
         {
-          heading: "How does our quote work for Aminjikarai clients?",
+          heading: "How does an engagement start for Aminjikarai clients?",
           body: (
             <p>
-              The first step is a free 15-minute consultation, at our Anna Nagar office or over video. We follow it with an
-              itemised quote that separates government fees from our professional fees line by line. Nothing is filed and
-              no work begins until you approve the quote. To book, call +91 72001 49711 or message us on WhatsApp.
+              The first step is a 15-minute consultation, at our Anna Nagar office or over video. We follow it with a written scope that lists each filing and deliverable line by line. Nothing is filed and no work begins until you approve the scope. To book, call +91 72001 49711 or message us on WhatsApp.
             </p>
           ),
         },

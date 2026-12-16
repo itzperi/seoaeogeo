@@ -244,7 +244,7 @@ export default function Body() {
         C S Rushil &amp; Co. is a{" "}
         <Link href="/">CA firm in Chennai</Link> with its office in J-Block,
         Anna Nagar. Consultations are held in English and Tamil, in person or
-        by video call. Book a free 15-minute consultation through our{" "}
+        by video call. Book a 15-minute consultation through our{" "}
         <Link href="/contact">contact page</Link>.
       </p>
     </>

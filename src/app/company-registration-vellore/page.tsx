@@ -180,12 +180,11 @@ export default function Page() {
         .
       </p>
 
-      <h2 className="mt-14 text-2xl text-obsidian">How does our quote work for a Vellore registration?</h2>
+      <h2 className="mt-14 text-2xl text-obsidian">How does an engagement start for a Vellore registration?</h2>
       <p className="mt-4 max-w-3xl leading-relaxed text-slate">
         It begins with a{" "}
-        <a href={BOOKING_LINK} target="_blank" rel="noopener noreferrer" className={LINK}>free 15-minute consultation</a>{" "}
-        by video call. Afterwards we email an itemised quote in which government fees, such as MCA filing fees and stamp
-        duty, appear on separate lines from our professional fees. Nothing is filed and no work begins until you approve it.
+        <a href={BOOKING_LINK} target="_blank" rel="noopener noreferrer" className={LINK}>15-minute consultation</a>{" "}
+        by video call. Afterwards we email a written scope in which each incorporation filing and follow-on registration appears on its own line. Nothing is filed and no work begins until you approve it.
       </p>
     </ServicePageTemplate>
   );

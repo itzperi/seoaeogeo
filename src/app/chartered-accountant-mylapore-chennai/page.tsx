@@ -171,12 +171,11 @@ export default function Page() {
           ),
         },
         {
-          heading: "How does our quote work for Mylapore clients?",
+          heading: "How does an engagement start for Mylapore clients?",
           body: (
             <p>
-              It starts with a free 15-minute consultation, on a video call or at our Anna Nagar office if you are
-              visiting. We then email an itemised quote that lists government fees on separate lines from our
-              professional fees, so a trust or family sees exactly what goes to the department. Nothing begins until you
+              It starts with a 15-minute consultation, on a video call or at our Anna Nagar office if you are
+              visiting. We then email a written scope that lists each filing, deliverable and deadline on its own line, so a trust or family sees exactly what will be done and when. Nothing begins until you
               approve it. Call +91 72001 49711.
             </p>
           ),

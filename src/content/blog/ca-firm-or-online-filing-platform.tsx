@@ -181,7 +181,7 @@ export default function Body() {
         </Link>{" "}
         explains how we work, and you can{" "}
         <Link href="/contact" className={link}>
-          book a free 15-minute consultation
+          book a 15-minute consultation
         </Link>{" "}
         with C S Rushil &amp; Co. in Anna Nagar.
       </p>

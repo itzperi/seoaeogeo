@@ -197,7 +197,7 @@ export default function Body() {
         <Link href="/blog/virtual-cfo-omr-startups">virtual CFO support for OMR startups</Link>. If you want this kind
         of monthly financial oversight for your Chennai business without hiring a full-time CFO, C S Rushil &amp; Co.
         provides <Link href="/virtual-cfo-services">virtual CFO services</Link> structured around exactly this rhythm.
-        Book a free 15-minute consultation to see how it would work for you.
+        Book a 15-minute consultation to see how it would work for you.
       </p>
     </>
   );

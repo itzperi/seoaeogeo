@@ -276,7 +276,7 @@ export default function Body() {
         Yes, and we would encourage it. C S Rushil &amp; Co. is a{" "}
         <Link href="/">CA firm in Chennai</Link> led by CA Rushil C S, a
         practising chartered accountant and ICAI member. Ask us for our
-        membership and firm registration details at your free 15-minute
+        membership and firm registration details at your 15-minute
         consultation, which you can book through our{" "}
         <Link href="/contact">contact page</Link>.
       </p>

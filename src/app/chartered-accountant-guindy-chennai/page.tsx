@@ -169,12 +169,10 @@ export default function Page() {
           ),
         },
         {
-          heading: "How does our quote work for Guindy clients?",
+          heading: "How does an engagement start for Guindy clients?",
           body: (
             <p>
-              Each Guindy engagement opens with a free 15-minute consultation, by video or at our Anna Nagar office. We
-              then send an itemised quote, with government fees shown separately from our professional fees, covering the
-              audit, filings or notice work discussed. Work starts only after you approve the quote. Call +91 72001 49711
+              Each Guindy engagement opens with a 15-minute consultation, by video or at our Anna Nagar office. We then send a written scope covering the audit, filings or notice work discussed, with the timeline for each. Work starts only after you approve the scope. Call +91 72001 49711
               to set a time.
             </p>
           ),

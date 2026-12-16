@@ -182,7 +182,7 @@ export default function Body() {
       </ul>
 
       <p>
-        If you are a landlord or tenant in Chennai unsure which TDS provision applies to your rent arrangement, C S Rushil &amp; Co. can confirm the correct treatment and help you stay compliant on both sides. Book a free 15-minute consultation through our <Link href="/contact">contact page</Link>.
+        If you are a landlord or tenant in Chennai unsure which TDS provision applies to your rent arrangement, C S Rushil &amp; Co. can confirm the correct treatment and help you stay compliant on both sides. Book a 15-minute consultation through our <Link href="/contact">contact page</Link>.
       </p>
     </>
   );

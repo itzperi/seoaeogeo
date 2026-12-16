@@ -155,12 +155,11 @@ export default function Page() {
           ),
         },
         {
-          heading: "How does our quote work for Arumbakkam clients?",
+          heading: "How does an engagement start for Arumbakkam clients?",
           body: (
             <p>
-              Arumbakkam clients start with a free 15-minute consultation, in person at our Anna Nagar office or by video.
-              After it we send an itemised quote that keeps government fees apart from our professional fees, line by line.
-              No work begins and nothing is filed until you approve that quote. Book by calling +91 72001 49711.
+              Arumbakkam clients start with a 15-minute consultation, in person at our Anna Nagar office or by video.
+              After it we send a written scope that lists the filings, deliverables and timelines, line by line. No work begins and nothing is filed until you approve that scope. Book by calling +91 72001 49711.
             </p>
           ),
         },

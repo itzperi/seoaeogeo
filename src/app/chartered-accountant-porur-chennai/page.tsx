@@ -167,12 +167,11 @@ export default function Page() {
           ),
         },
         {
-          heading: "How does our quote work for Porur clients?",
+          heading: "How does an engagement start for Porur clients?",
           body: (
             <p>
-              We start with a free 15-minute consultation, either at our Anna Nagar office or on a video call from Porur.
-              You then get an itemised quote listing government fees separately from our professional fees, so you can see
-              what goes to the authorities. We do not begin any work until you approve it. Call +91 72001 49711 to book.
+              We start with a 15-minute consultation, either at our Anna Nagar office or on a video call from Porur.
+              You then get a written scope listing the filings, deliverables and timelines, so you can see what is covered. We do not begin any work until you approve it. Call +91 72001 49711 to book.
             </p>
           ),
         },

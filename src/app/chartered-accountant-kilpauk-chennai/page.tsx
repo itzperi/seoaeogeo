@@ -168,12 +168,10 @@ export default function Page() {
           ),
         },
         {
-          heading: "How does our quote work for Kilpauk clients?",
+          heading: "How does an engagement start for Kilpauk clients?",
           body: (
             <p>
-              Every engagement starts with a free 15-minute consultation, in person at Anna Nagar or by video. After it, we
-              send an itemised quote that shows government fees separately from our professional fees, so you can see what
-              goes to the authorities. No work starts until you approve the quote. Call +91 72001 49711 to book.
+              Every engagement starts with a 15-minute consultation, in person at Anna Nagar or by video. After it, we send a written scope that lists the filings, deliverables and timelines, so you can see what is covered and what is not. No work starts until you approve the scope. Call +91 72001 49711 to book.
             </p>
           ),
         },

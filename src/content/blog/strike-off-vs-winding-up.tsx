@@ -186,7 +186,7 @@ export default function Body() {
       <p>
         If you are considering closing a company in Chennai and are unsure whether strike off or winding up is the right
         route, C S Rushil &amp; Co. in Anna Nagar can assess your company&apos;s situation and guide you through the
-        correct process. Book a free 15-minute consultation.
+        correct process. Book a 15-minute consultation.
       </p>
     </>
   );

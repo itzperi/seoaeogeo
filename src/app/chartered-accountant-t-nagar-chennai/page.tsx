@@ -168,12 +168,11 @@ export default function Page() {
           ),
         },
         {
-          heading: "How does our quote work for T Nagar clients?",
+          heading: "How does an engagement start for T Nagar clients?",
           body: (
             <p>
-              Shop owners in T Nagar can book a free 15-minute consultation outside their peak trading hours, at Anna
-              Nagar or on video. We follow it with an itemised quote where government fees sit on separate lines from
-              our professional fees, so you know what is a statutory charge. Work starts only once you approve the quote.
+              Shop owners in T Nagar can book a 15-minute consultation outside their peak trading hours, at Anna
+              Nagar or on video. We follow it with a written scope where each filing and deadline sits on its own line, so you know what will be done before the next due date. Work starts only once you approve the scope.
               Ring +91 72001 49711.
             </p>
           ),

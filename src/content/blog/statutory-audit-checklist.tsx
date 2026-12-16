@@ -219,7 +219,7 @@ export default function Body() {
       <p>
         Our <Link href="/audit-and-assurance">Audit &amp; Assurance service</Link> includes a pre-audit readiness
         review, so gaps in this checklist surface before fieldwork begins rather than during it. To talk through your
-        company&apos;s position, book a free 15-minute consultation with C S Rushil &amp; Co. in Anna Nagar.
+        company&apos;s position, book a 15-minute consultation with C S Rushil &amp; Co. in Anna Nagar.
       </p>
     </>
   );

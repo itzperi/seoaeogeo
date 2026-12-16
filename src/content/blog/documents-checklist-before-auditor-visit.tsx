@@ -193,7 +193,7 @@ export default function Body() {
         If preparing for your annual <Link href="/statutory-audit-chennai">statutory audit</Link> feels overwhelming,
         or your books need tidying first through{" "}
         <Link href="/bookkeeping-services-chennai">bookkeeping support</Link>, C S Rushil &amp; Co. in Anna Nagar can
-        walk you through exactly what to organise before the visit. Book a free 15-minute consultation.
+        walk you through exactly what to organise before the visit. Book a 15-minute consultation.
       </p>
     </>
   );

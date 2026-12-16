@@ -249,10 +249,8 @@ export default function Page() {
       <h2 className="mt-14 text-2xl text-obsidian">How is a Kanchipuram registration quoted?</h2>
       <p className="mt-4 max-w-3xl leading-relaxed text-slate">
         Before anything is filed, we offer a{" "}
-        <a href={BOOKING_LINK} target="_blank" rel="noopener noreferrer" className={LINK}>free 15-minute consultation</a>,
-        by video or at our Anna Nagar office. You then receive an itemised quote in two clearly separated parts: the
-        government fees payable to MCA and towards stamp duty, and our own professional fees. We begin only after you have
-        approved the quote.
+        <a href={BOOKING_LINK} target="_blank" rel="noopener noreferrer" className={LINK}>15-minute consultation</a>,
+        by video or at our Anna Nagar office. You then receive a written scope that lists the incorporation filings, the post-incorporation steps and the documents we need from you. We begin only after you have approved the scope.
       </p>
     </ServicePageTemplate>
   );

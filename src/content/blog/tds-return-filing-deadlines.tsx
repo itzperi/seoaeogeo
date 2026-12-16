@@ -197,8 +197,7 @@ export default function Body() {
         employee categories, a structured quarterly calendar avoids the
         compounding cost of repeated late fees. Our{" "}
         <Link href="/direct-tax">Direct Tax service</Link> includes TDS compliance
-        management as part of ongoing engagements. To check where your TDS stands before the 31 January deadline, book a free
-        15-minute consultation through our <Link href="/contact">contact page</Link>.
+        management as part of ongoing engagements. To check where your TDS stands before the 31 January deadline, book a 15-minute consultation through our <Link href="/contact">contact page</Link>.
       </p>
     </>
   );

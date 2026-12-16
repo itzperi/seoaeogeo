@@ -163,7 +163,7 @@ export default function Body() {
       </ol>
 
       <p>
-        If you have received a notice and are not sure which of these it actually is, C S Rushil &amp; Co. can identify the real trigger and draft the correct <Link href="/income-tax-notice-reply-chennai">income tax notice reply</Link>. Book a free 15-minute consultation through our <Link href="/contact">contact page</Link>.
+        If you have received a notice and are not sure which of these it actually is, C S Rushil &amp; Co. can identify the real trigger and draft the correct <Link href="/income-tax-notice-reply-chennai">income tax notice reply</Link>. Book a 15-minute consultation through our <Link href="/contact">contact page</Link>.
       </p>
     </>
   );

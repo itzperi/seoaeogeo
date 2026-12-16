@@ -189,13 +189,11 @@ export default function Page() {
           ),
         },
         {
-          heading: "How does our quote work for Ambattur clients?",
+          heading: "How does an engagement start for Ambattur clients?",
           body: (
             <p>
-              Ambattur owners can start with a free 15-minute consultation at Anna Nagar or on a video call between
-              shifts. Afterwards we send an itemised quote in which government fees appear separately from our
-              professional fees, so filing charges and our work are never mixed. No work begins until you approve that
-              quote. Phone +91 72001 49711 to book.
+              Ambattur owners can start with a 15-minute consultation at Anna Nagar or on a video call between
+              shifts. Afterwards we send a written scope that lists each filing and deliverable with its timeline, so you know exactly what is covered. No work begins until you approve that scope. Phone +91 72001 49711 to book.
             </p>
           ),
         },

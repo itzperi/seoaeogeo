@@ -198,7 +198,7 @@ export default function Body() {
         handle on runway, C S Rushil &amp; Co. provides <Link href="/virtual-cfo-services">virtual CFO support</Link>{" "}
         built around this profile from our Anna Nagar office. You can also read about our work as a{" "}
         <Link href="/chartered-accountant-omr-sholinganallur-chennai">chartered accountant for OMR and Sholinganallur businesses</Link>.
-        Book a free 15-minute consultation to see what it would look like for your stage.
+        Book a 15-minute consultation to see what it would look like for your stage.
       </p>
     </>
   );

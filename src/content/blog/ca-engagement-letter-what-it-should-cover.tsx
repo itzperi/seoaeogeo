@@ -232,7 +232,7 @@ export default function Body() {
         Every engagement starts with a written engagement letter covering the
         points above, as described on our{" "}
         <Link href="/how-we-work">how we work</Link> page. To talk through what
-        your letter should include, book a free 15-minute consultation through
+        your letter should include, book a 15-minute consultation through
         our <Link href="/contact">contact page</Link>.
       </p>
     </>

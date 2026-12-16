@@ -162,12 +162,11 @@ export default function Page() {
           ),
         },
         {
-          heading: "How does our quote work for Shenoy Nagar clients?",
+          heading: "How does an engagement start for Shenoy Nagar clients?",
           body: (
             <p>
-              Every engagement starts with a free 15-minute consultation, either at our Anna Nagar office or on a video call.
-              You then get an itemised quote that shows government fees on separate lines from our professional fees. We do
-              not begin any work until you approve that quote. Call +91 72001 49711 or send a WhatsApp message to book.
+              Every engagement starts with a 15-minute consultation, either at our Anna Nagar office or on a video call.
+              You then get a written scope that shows each filing and deliverable on its own line. We do not begin any work until you approve that scope. Call +91 72001 49711 or send a WhatsApp message to book.
             </p>
           ),
         },

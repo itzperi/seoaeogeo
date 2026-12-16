@@ -205,7 +205,7 @@ export default function Body() {
       <p>
         Our <Link href="/rera">RERA compliance service</Link> handles the recurring cycle, including quarterly updates,
         escrow withdrawal certificates, the annual project audit and extension applications, from our Anna Nagar office.
-        Book a free 15-minute consultation to review your project calendar.
+        Book a 15-minute consultation to review your project calendar.
       </p>
     </>
   );

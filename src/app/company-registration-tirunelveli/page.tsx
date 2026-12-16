@@ -183,7 +183,7 @@ export default function Page() {
       <h2 className="mt-14 text-2xl text-obsidian">How do we quote for a Tirunelveli company?</h2>
       <p className="mt-4 max-w-3xl leading-relaxed text-slate">
         Every engagement opens with a{" "}
-        <a href={BOOKING_LINK} target="_blank" rel="noopener noreferrer" className={LINK}>free 15-minute consultation</a>{" "}
+        <a href={BOOKING_LINK} target="_blank" rel="noopener noreferrer" className={LINK}>15-minute consultation</a>{" "}
         over video. We follow it with a quote broken down item by item, where the government&apos;s filing fees and stamp
         duty sit apart from our professional fees. We do not start the filing, or any other work, until you say yes to that
         quote.

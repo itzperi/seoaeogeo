@@ -164,12 +164,10 @@ export default function Page() {
           ),
         },
         {
-          heading: "How does our quote work for Mogappair clients?",
+          heading: "How does an engagement start for Mogappair clients?",
           body: (
             <p>
-              We begin with a free 15-minute consultation, at our Anna Nagar office or on a video call. You then receive an
-              itemised quote in which government fees are listed separately from our professional fees, so nothing is
-              bundled. We do not start any work until you have approved that quote. Call +91 72001 49711 to book a time.
+              We begin with a 15-minute consultation, at our Anna Nagar office or on a video call. You then receive a written scope in which each filing and deliverable is listed separately, so nothing is bundled. We do not start any work until you have approved that scope. Call +91 72001 49711 to book a time.
             </p>
           ),
         },

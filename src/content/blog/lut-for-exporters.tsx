@@ -153,7 +153,7 @@ export default function Body() {
 
       <p>
         Exporters with regular shipments can read how we handle{" "}
-        <Link href="/gst-return-filing-for-import-export-businesses">GST return filing for import and export businesses</Link>. If you export goods or services from Chennai and want your LUT filed correctly and renewed on time every year, C S Rushil &amp; Co. handles this as part of ongoing GST compliance. Book a free 15-minute consultation through our <Link href="/contact">contact page</Link>.
+        <Link href="/gst-return-filing-for-import-export-businesses">GST return filing for import and export businesses</Link>. If you export goods or services from Chennai and want your LUT filed correctly and renewed on time every year, C S Rushil &amp; Co. handles this as part of ongoing GST compliance. Book a 15-minute consultation through our <Link href="/contact">contact page</Link>.
       </p>
     </>
   );

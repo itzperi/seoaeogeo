@@ -191,13 +191,11 @@ export default function Page() {
           ),
         },
         {
-          heading: "How does our quote work for OMR / Sholinganallur clients?",
+          heading: "How does an engagement start for OMR / Sholinganallur clients?",
           body: (
             <p>
-              OMR founders and employees usually take the free 15-minute consultation on a video call, though you are
-              welcome at Anna Nagar. We then share an itemised quote that shows government fees separately from our
-              professional fees, which helps when a finance team needs to approve the spend. No work starts until the
-              quote is approved. Call +91 72001 49711.
+              OMR founders and employees usually take the 15-minute consultation on a video call, though you are
+              welcome at Anna Nagar. We then share a written scope that lists the filings, deliverables and timelines, which helps when a finance team needs to approve the engagement. No work starts until the scope is approved. Call +91 72001 49711.
             </p>
           ),
         },

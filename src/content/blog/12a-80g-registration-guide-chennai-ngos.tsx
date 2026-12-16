@@ -172,7 +172,7 @@ export default function Body() {
       <p>
         Our <Link href="/trust">Trust &amp; NGO registration service</Link> handles formation, 12A and 80G
         applications, and renewal tracking so your organisation does not slip into taxable status. To discuss your
-        NGO&apos;s position, book a free 15-minute consultation with C S Rushil &amp; Co. in Anna Nagar.
+        NGO&apos;s position, book a 15-minute consultation with C S Rushil &amp; Co. in Anna Nagar.
       </p>
     </>
   );

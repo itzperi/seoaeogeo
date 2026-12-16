@@ -186,7 +186,7 @@ export default function Body() {
       <p>
         C S Rushil &amp; Co. handles <Link href="/llp-registration-chennai">LLP registration in Chennai</Link> and the
         ongoing Form 8 and Form 11 calendar as part of our <Link href="/roc-compliances">ROC compliance</Link> work for
-        LLPs across Chennai from our Anna Nagar office. Book a free 15-minute consultation.
+        LLPs across Chennai from our Anna Nagar office. Book a 15-minute consultation.
       </p>
     </>
   );

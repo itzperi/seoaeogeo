@@ -163,12 +163,10 @@ export default function Page() {
           ),
         },
         {
-          heading: "How does our quote work for Koyambedu clients?",
+          heading: "How does an engagement start for Koyambedu clients?",
           body: (
             <p>
-              Koyambedu clients begin with a free 15-minute consultation, at our Anna Nagar office or by video. We then
-              prepare an itemised quote in which government fees are shown apart from our professional fees, so you can see
-              each one. We do not start work until you approve the quote. Call +91 72001 49711 to book your slot.
+              Koyambedu clients begin with a 15-minute consultation, at our Anna Nagar office or by video. We then prepare a written scope in which each filing and deliverable is listed with its timeline, so you can see each one. We do not start work until you approve the scope. Call +91 72001 49711 to book your slot.
             </p>
           ),
         },

@@ -182,10 +182,8 @@ export default function Page() {
       <h2 className="mt-14 text-2xl text-obsidian">What happens before we start work on your Thoothukudi company?</h2>
       <p className="mt-4 max-w-3xl leading-relaxed text-slate">
         A{" "}
-        <a href={BOOKING_LINK} target="_blank" rel="noopener noreferrer" className={LINK}>free 15-minute consultation</a>,
-        by phone or video, comes first. If you want us to go ahead, we send an itemised quote that keeps government fees,
-        such as MCA filing fees and stamp duty, separate from our professional fees, with IEC and other follow-on
-        registrations listed line by line. Work starts only once you approve.
+        <a href={BOOKING_LINK} target="_blank" rel="noopener noreferrer" className={LINK}>15-minute consultation</a>,
+        by phone or video, comes first. If you want us to go ahead, we send a written scope that lists the incorporation filings, with IEC and other follow-on registrations listed line by line. Work starts only once you approve.
       </p>
     </ServicePageTemplate>
   );

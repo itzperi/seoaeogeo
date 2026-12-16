@@ -75,7 +75,7 @@ export default function Page() {
         { question: "How long does GST registration take?", answer: "It depends on the officer and on Aadhaar authentication. When authentication is completed and no query is raised, registration is usually granted within a few working days. If the officer raises a REG-03 query or orders physical verification of the premises, it takes longer. Clean, matching documents are the best way to avoid delays." },
         { question: "Why do GST officers raise queries on new applications?", answer: "The most common reasons are a name on the electricity bill or property tax receipt that differs from the owner who signed the NOC, a missing or unsigned rent agreement, unclear scans, a mismatch between PAN and Aadhaar details, and a vague description of the business. Each query must be answered in REG-04 within the time stated in the notice." },
         { question: "What returns must I file after GST registration?", answer: "A regular taxpayer files GSTR-1 for outward supplies and GSTR-3B to pay tax, monthly or quarterly under the QRMP scheme where eligible, plus an annual return where applicable. Composition taxpayers file CMP-08 quarterly and GSTR-4 annually. Returns are due even when there is no business in the period." },
-        { question: "How do you quote for GST registration?", answer: "Start with a free 15-minute consultation. We then send an itemised quote that shows government fees separately from our professional fees; the GST portal charges no government fee for registration itself. No work starts until you approve the quote." },
+        { question: "How does a GST registration engagement start?", answer: "Start with a 15-minute consultation. We then send a written scope that lists the application, the documents we need and the expected steps. No work starts until you approve the scope." },
       ]}
       relatedQuestions={[
         { question: "What GST returns and services do businesses need after registration?", href: "/goods-and-services-tax" },
@@ -135,12 +135,11 @@ export default function Page() {
         for the order in which registrations are usually done.
       </p>
 
-      <h2 className={H2}>How does our quote work?</h2>
+      <h2 className={H2}>How does an engagement start?</h2>
       <p className={P}>
         Every engagement starts with a{" "}
-        <a href={BOOKING_LINK} target="_blank" rel="noopener noreferrer" className={LINK}>free 15-minute consultation</a>.
-        We then send an itemised quote that shows government fees separately from our professional fees. The GST portal
-        does not charge a government fee for registration itself. No work starts until you approve the quote.
+        <a href={BOOKING_LINK} target="_blank" rel="noopener noreferrer" className={LINK}>15-minute consultation</a>.
+        We then send a written scope that lists the application, the documents we need and the expected steps. No work starts until you approve the scope.
       </p>
     </ServicePageTemplate>
   );

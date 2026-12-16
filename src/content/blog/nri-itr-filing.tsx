@@ -180,7 +180,7 @@ export default function Body() {
       </ul>
 
       <p>
-        If you are an NRI with property, investments or family financial matters in Chennai and are unsure about your Indian filing obligation, C S Rushil &amp; Co. handles <Link href="/nri-tax-services">NRI tax filing</Link> and can review your situation remotely. Book a free 15-minute consultation through our <Link href="/contact">contact page</Link>.
+        If you are an NRI with property, investments or family financial matters in Chennai and are unsure about your Indian filing obligation, C S Rushil &amp; Co. handles <Link href="/nri-tax-services">NRI tax filing</Link> and can review your situation remotely. Book a 15-minute consultation through our <Link href="/contact">contact page</Link>.
       </p>
     </>
   );

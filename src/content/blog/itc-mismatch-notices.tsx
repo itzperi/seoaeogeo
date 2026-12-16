@@ -159,7 +159,7 @@ export default function Body() {
         shows the appeal deadline and the pre-deposit.
       </p>
       <p>
-        If you have received a GST mismatch notice and are not sure how much of it is genuinely your liability versus a supplier filing delay, C S Rushil &amp; Co. reviews the reconciliation and drafts the <Link href="/gst-notice-reply-chennai">GST notice reply</Link> on your behalf. Book a free 15-minute consultation through our <Link href="/contact">contact page</Link> before the reply deadline passes.
+        If you have received a GST mismatch notice and are not sure how much of it is genuinely your liability versus a supplier filing delay, C S Rushil &amp; Co. reviews the reconciliation and drafts the <Link href="/gst-notice-reply-chennai">GST notice reply</Link> on your behalf. Book a 15-minute consultation through our <Link href="/contact">contact page</Link> before the reply deadline passes.
       </p>
     </>
   );

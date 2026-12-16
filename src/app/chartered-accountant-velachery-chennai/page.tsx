@@ -160,12 +160,10 @@ export default function Page() {
           ),
         },
         {
-          heading: "How does our quote work for Velachery clients?",
+          heading: "How does an engagement start for Velachery clients?",
           body: (
             <p>
-              Your first step is a free 15-minute consultation, by video from Velachery or in person at Anna Nagar. We
-              follow it with an itemised quote that keeps government fees apart from our professional fees, so each charge
-              is visible on its own line. Nothing begins until you approve that quote. Call +91 72001 49711 to arrange a
+              Your first step is a 15-minute consultation, by video from Velachery or in person at Anna Nagar. We follow it with a written scope that lists the filings, deliverables and timelines, so each task is visible on its own line. Nothing begins until you approve that scope. Call +91 72001 49711 to arrange a
               time.
             </p>
           ),

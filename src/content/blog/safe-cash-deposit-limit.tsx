@@ -161,7 +161,7 @@ export default function Body() {
       </p>
 
       <p>
-        If you are not sure whether a cash transaction in your business crosses one of these thresholds, C S Rushil &amp; Co. can check your specific situation before it becomes a filing-season surprise. Book a free 15-minute consultation through our <Link href="/contact">contact page</Link>.
+        If you are not sure whether a cash transaction in your business crosses one of these thresholds, C S Rushil &amp; Co. can check your specific situation before it becomes a filing-season surprise. Book a 15-minute consultation through our <Link href="/contact">contact page</Link>.
       </p>
     </>
   );

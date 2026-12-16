@@ -1,19 +1,20 @@
 import { BOOKING_LINK } from "@/lib/site";
 
-// "How our quote works" (owner's brief, Task 4.1). States the process only:
-// no amounts, ranges, "from" prices or discounts, here or anywhere else.
+// How an engagement starts (owner's brief, Task 4.1; fee wording removed 16 Dec 2026).
+// States the process only: no fees of any kind, professional or government, and no
+// amounts, ranges, "from" prices or discounts, here or anywhere else.
 const STEPS = [
   {
-    name: "Free 15-minute consultation",
+    name: "15-minute consultation",
     text: "Tell a chartered accountant what you need, in person at our Anna Nagar office, by phone or on a video call.",
   },
   {
-    name: "Itemised quote",
-    text: "We send a written quote that lists government fees separately from our professional fees, so you can see exactly what goes to the government and what is for our work.",
+    name: "Written scope",
+    text: "We send a written scope that lists the filings, deliverables and timelines, and what is excluded, so you know exactly what will be done.",
   },
   {
     name: "Your approval first",
-    text: "No work starts until you approve the quote. If the scope changes later, we send a revised quote before doing the extra work.",
+    text: "No work starts until you approve the scope in an engagement letter. If the scope changes later, we confirm the change in writing before doing the extra work.",
   },
 ];
 
@@ -21,11 +22,11 @@ export default function QuoteProcess({ service }: { service?: string }) {
   return (
     <section aria-labelledby="quote-process" className="mt-14 max-w-3xl">
       <h2 id="quote-process" className="text-2xl text-obsidian">
-        {service ? `How does our quote work for ${service}?` : "How does our quote work?"}
+        {service ? `How does an engagement start for ${service}?` : "How does an engagement start?"}
       </h2>
       <p className="mt-4 leading-relaxed text-slate">
-        Every engagement follows the same three steps, and we do not publish fees on the website. Your quote depends on
-        the scope of the work, such as the entity type, transaction volume and the filings involved.
+        Every engagement follows the same three steps. The scope depends on the work itself: the entity type, the number
+        of transactions, states and employees, any backlog, the filings involved and the turnaround you need.
       </p>
       <ol className="mt-6 space-y-4">
         {STEPS.map((s, i) => (
@@ -46,7 +47,7 @@ export default function QuoteProcess({ service }: { service?: string }) {
         rel="noopener noreferrer"
         className="mt-6 inline-flex min-h-[44px] items-center rounded-full border border-carbon bg-carbon px-6 text-sm font-bold uppercase tracking-[0.032em] text-white hover:opacity-85"
       >
-        Book the free 15-minute consultation
+        Book a 15-minute consultation
       </a>
     </section>
   );

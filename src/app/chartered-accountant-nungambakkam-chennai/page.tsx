@@ -165,12 +165,11 @@ export default function Page() {
           ),
         },
         {
-          heading: "How does our quote work for Nungambakkam clients?",
+          heading: "How does an engagement start for Nungambakkam clients?",
           body: (
             <p>
-              The first conversation is a free 15-minute consultation, held at our Anna Nagar office or over video. After
-              it, you receive an itemised quote that sets out government fees separately from our professional fees for
-              each filing or engagement. We start work only once you have approved that quote. Call +91 72001 49711 to fix
+              The first conversation is a 15-minute consultation, held at our Anna Nagar office or over video. After
+              it, you receive a written scope that sets out the deliverables and timelines for each filing or engagement. We start work only once you have approved that scope. Call +91 72001 49711 to fix
               a time.
             </p>
           ),

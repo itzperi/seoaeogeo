@@ -165,7 +165,7 @@ export default function Body() {
       </p>
 
       <p>
-        If you have been filing GST returns yourself and want a second look at whether anything has accumulated, C S Rushil &amp; Co. in Anna Nagar, Chennai can review your filing history. Book a free 15-minute consultation through our <Link href="/contact">contact page</Link>.
+        If you have been filing GST returns yourself and want a second look at whether anything has accumulated, C S Rushil &amp; Co. in Anna Nagar, Chennai can review your filing history. Book a 15-minute consultation through our <Link href="/contact">contact page</Link>.
       </p>
     </>
   );

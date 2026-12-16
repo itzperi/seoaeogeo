@@ -210,7 +210,7 @@ export default function Body() {
 
       <p>
         If your company in Chennai needs to add or remove a director and you want the paperwork handled correctly and on
-        time, C S Rushil &amp; Co. in Anna Nagar manages the full process end to end. Book a free 15-minute
+        time, C S Rushil &amp; Co. in Anna Nagar manages the full process end to end. Book a 15-minute
         consultation.
       </p>
     </>

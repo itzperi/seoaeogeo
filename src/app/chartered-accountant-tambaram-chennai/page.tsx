@@ -165,12 +165,11 @@ export default function Page() {
           ),
         },
         {
-          heading: "How does our quote work for Tambaram clients?",
+          heading: "How does an engagement start for Tambaram clients?",
           body: (
             <p>
-              For Tambaram clients the first step is a free 15-minute consultation by phone or video, so there is no
-              need to travel. You then get an itemised quote that separates government fees from our professional fees
-              line by line. We start work only after you approve it in writing, even by WhatsApp. Call +91 72001 49711 to
+              For Tambaram clients the first step is a 15-minute consultation by phone or video, so there is no
+              need to travel. You then get a written scope that lists each filing and deliverable line by line. We start work only after you approve it in writing, even by WhatsApp. Call +91 72001 49711 to
               fix a time.
             </p>
           ),

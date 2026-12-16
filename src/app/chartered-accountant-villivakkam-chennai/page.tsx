@@ -151,12 +151,11 @@ export default function Page() {
           ),
         },
         {
-          heading: "How does our quote work for Villivakkam clients?",
+          heading: "How does an engagement start for Villivakkam clients?",
           body: (
             <p>
-              We start with a free 15-minute consultation for Villivakkam clients, at our Anna Nagar office or on a video
-              call. You then receive an itemised quote listing government fees separately from our professional fees. We do
-              not start any work until you have approved that quote. Call +91 72001 49711 to fix a convenient time.
+              We start with a 15-minute consultation for Villivakkam clients, at our Anna Nagar office or on a video
+              call. You then receive a written scope listing the filings, deliverables and timelines. We do not start any work until you have approved that scope. Call +91 72001 49711 to fix a convenient time.
             </p>
           ),
         },

@@ -152,12 +152,11 @@ export default function Page() {
           ),
         },
         {
-          heading: "How does our quote work for Kolathur clients?",
+          heading: "How does an engagement start for Kolathur clients?",
           body: (
             <p>
-              For Kolathur clients, the first step is a free 15-minute consultation, on a video call or at our Anna Nagar
-              office. We then send an itemised quote in which government fees appear separately from our professional fees.
-              Work begins only after you approve that quote, never before. Call +91 72001 49711 to arrange a time.
+              For Kolathur clients, the first step is a 15-minute consultation, on a video call or at our Anna Nagar
+              office. We then send a written scope that lists the filings, deliverables and timelines. Work begins only after you approve that scope, never before. Call +91 72001 49711 to arrange a time.
             </p>
           ),
         },
