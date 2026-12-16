@@ -97,3 +97,23 @@ Striking distance (position 8 to 25, real queries): "ca firms in chennai" #10.4 
 | Blog-to-service mapping widened: verify/choose-a-CA posts to the about page, 3CEB to transfer pricing, NRI posts to NRI tax, TDS, income tax, partnership, proprietorship, FEMA, Udyam, audit; only 6 posts still fall back to the homepage | 3CEB, capital gains, NRI and TDS posts previously all pointed to the homepage |
 
 Still to do (in order): owner sets `NEXT_PUBLIC_GA_ID`; owner approves the push (D3); IndexNow; re-measure these six pages on 6 Jan 2027; then workstream C on virtual CFO.
+
+## 8. Executed on 16 Dec 2026, second run ("execute the master prompt")
+
+| Workstream | Change | Evidence |
+|---|---|---|
+| F (technical) | Sitemap renders on every request (`dynamic = "force-dynamic"`) instead of `revalidate = 86400` | The live sitemap was a 7-day-old cache hit (Age 620,307 s, Last-Modified 9 Dec) and lacked `/blog/part-time-vs-shared-vs-virtual-cfo` (published 5 Dec) and `/blog/returning-to-india-from-singapore-tax-checklist` (15 Dec), both live with status 200. The CFO guide, built for the 4,161 lost virtual CFO impressions, had 0 impressions as a result |
+| B (snippets) | Retitled: company name rejection (RUN and SPICe+ Part A), capital gains on property (12.5% or 20%), Section 74A (CGST Act, time limits); DRC-01A description now opens with the two options | Each title unchanged for 4 to 9 weeks; CTR 0.8% to 2.7% at positions 4.2 to 5.9 |
+| E (schema) | Blog posts: `reviewedBy` and `lastReviewed` moved from Article to its WebPage (schema.org places them on WebPage); Article gets an `@id`; WebPage links its BreadcrumbList. Service and area pages: WebPage links its BreadcrumbList. About page: ProfilePage node with the firm as main entity, and the visible author and updated line | Schema audit fixes 1 to 3 |
+| D (answers) | No change needed on NRI, Form 15CA/15CB and transfer pricing: each already has a 50 to 60 word answer under a question heading (`#direct-answer`), which the GEO audit's first-paragraph check missed | Read the pages |
+| J (conversion) | About page FAQ: "scope and fees" changed to "scope, deliverables and timelines" (matches the no-pricing change) | Brief rule 2 |
+| J (conversion) | Calendly event checked: it is a **30 min** event; the site says 15 minutes everywhere | Owner to set the event to 15 minutes in Calendly |
+| C (intent) | Virtual CFO page left alone: changed 3 Dec, so the 3-week rule holds until 24 Dec; the national queries are meant to land on the comparison guide, which the sitemap fix now exposes | Re-check on 6 Jan 2027 |
+
+Owner actions, in order of value:
+1. Approve the push of branch `seo/no-pricing-brief-2026-12-16` (3 commits today) to master.
+2. After it is live: Search Console, URL Inspection, "Request indexing" for `/blog/part-time-vs-shared-vs-virtual-cfo`, `/blog/returning-to-india-from-singapore-tax-checklist` and `/sitemap.xml` resubmit; approve IndexNow.
+3. Set `NEXT_PUBLIC_GA_ID` in Vercel.
+4. Change the Calendly event from 30 to 15 minutes.
+5. D1 (statutory amounts) and D8 (ICAI membership number, FRN, personal LinkedIn, photo).
+6. Reviews asked for in person; NAP fixes on Justdial, YouTube and Firm Dhundo.

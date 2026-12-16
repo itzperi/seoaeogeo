@@ -156,15 +156,22 @@ export default function BlogPostLayout({
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
+    "@id": `${SITE_URL}/blog/${slug}#article`,
     headline: title,
     description,
     image: `${SITE_URL}/blog/${slug}/opengraph-image`,
     datePublished: date,
     dateModified: updated ?? date,
     author: { "@type": "Person", "@id": PERSON_ID, name: "Rushil C S", url: `${SITE_URL}/about-us` },
-    ...(review && { reviewedBy: { "@id": PERSON_ID }, lastReviewed: review.reviewedOn }),
     publisher: { "@id": ORG_ID },
-    mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE_URL}/blog/${slug}` },
+    // reviewedBy and lastReviewed are WebPage properties in schema.org, not Article ones
+    // (schema audit, 16 Dec 2026), so the CA review sits on the page node.
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": `${SITE_URL}/blog/${slug}`,
+      breadcrumb: { "@id": `${SITE_URL}/blog/${slug}#breadcrumb` },
+      ...(review && { reviewedBy: { "@id": PERSON_ID }, lastReviewed: review.reviewedOn }),
+    },
     ...(summary && { speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "#lead-answer"] } }),
   };
 

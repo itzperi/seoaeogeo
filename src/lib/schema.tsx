@@ -260,6 +260,8 @@ export function webPageSchema(path: string, name: string, date: string) {
     isPartOf: { "@id": `${SITE_URL}/#website` },
     about: { "@id": ORG_ID },
     publisher: { "@id": ORG_ID },
+    // Ties the page to the BreadcrumbList that localBusinessBreadcrumb() gives the same URL.
+    ...(path !== "/" && { breadcrumb: { "@id": `${SITE_URL}${path}#breadcrumb` } }),
     ...(review && { reviewedBy: { "@id": PERSON_ID }, lastReviewed: review.reviewedOn }),
     dateModified: date,
   };

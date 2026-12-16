@@ -396,9 +396,11 @@ export const BLOG_INDEX: BlogPostMeta[] = [
   },
   {
     slug: "drc-01a-gst-intimation",
+    // GSC 3 months to 14 Dec 2026: 414 impressions at #5.9, 3 clicks. The description now opens with
+    // the two options a taxpayer has (pay through DRC-03 or reply in Part B).
     title: "DRC-01A GST Intimation 2026: What It Means, How to Reply",
     description:
-      "DRC-01A is the GST officer's intimation before a show cause notice under Rule 142(1A). Whether it is mandatory, Part A and Part B, paying vs contesting.",
+      "Got a DRC-01A? It is the officer's pre-notice intimation under Rule 142(1A). Your options: pay through DRC-03, or reply in Part B with submissions or part payment.",
     date: "2026-11-13",
     excerpt:
       "A DRC-01A is not yet a show cause notice, but it usually comes just before one. Here is what Part A tells you, how to answer in Part B, and when paying through DRC-03 makes sense.",
@@ -442,7 +444,9 @@ export const BLOG_INDEX: BlogPostMeta[] = [
   },
   {
     slug: "section-74a-gst-notice",
-    title: "Section 74A GST Notice: Time Limits, Penalty and Reply",
+    // GSC 3 months to 14 Dec 2026: 776 impressions at #5.0, 21 clicks (2.7% CTR); unchanged since
+    // 13 Oct. Searchers write "section 74a of cgst act time limit" and "section 74a(9)".
+    title: "Section 74A CGST Act: Time Limits, Penalty and How to Reply",
     description:
       "Section 74A GST notices for FY 2024-25 onwards: how it replaces Sections 73 and 74, the 42-month and 12-month limits, fraud vs non-fraud penalty, and replies.",
     date: "2026-10-12",
@@ -492,9 +496,11 @@ export const BLOG_INDEX: BlogPostMeta[] = [
   },
   {
     slug: "company-name-rejection-reasons",
-    title: "Company Name Rejected by MCA? 8 Reasons and How to Fix It",
+    // GSC 3 months to 14 Dec 2026: 1,327 impressions at #5.4, 11 clicks (0.8% CTR). Title unchanged
+    // since 16 Nov; the snippet now names RUN and SPICe+ Part A, where the rejection actually happens.
+    title: "Company Name Rejected? RUN and SPICe+ Part A Reasons, Next Steps",
     description:
-      "Company name rejected by MCA? The 8 common reasons, how to check name availability and trademarks before you file, and what to do after a rejection.",
+      "Why the MCA rejects company names in RUN or SPICe+ Part A, how to check name availability and IP India trademarks first, and how to resubmit after a rejection.",
     date: "2026-10-13",
     updated: "2026-11-13",
     excerpt:
@@ -949,7 +955,9 @@ export const BLOG_INDEX: BlogPostMeta[] = [
   },
   {
     slug: "capital-gains-tax-property-sale",
-    title: "Capital Gains Tax on Selling Property in Chennai: 2026 Guide",
+    // GSC 3 months to 14 Dec 2026: 707 impressions at #4.2, 18 clicks (2.5% CTR); unchanged since
+    // 13 Oct. The 12.5% vs 20% choice, the question most sellers have, now leads the title.
+    title: "Capital Gains Tax on Property Sale 2026: 12.5% or 20%? (Chennai)",
     description:
       "How capital gains on a Chennai flat, house or plot are taxed in 2026: 12.5% vs 20% indexed, guideline value, reinvestment exemptions, TDS and joint owners.",
     date: "2026-09-19",

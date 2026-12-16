@@ -8,12 +8,15 @@ import ProfessionalVerification from "@/components/ProfessionalVerification";
 import AboutTheCA from "@/components/AboutTheCA";
 import Image from "next/image";
 import { AREAS } from "@/lib/areas";
+import { PAGE_DATES } from "@/lib/page-dates";
+import { JsonLd, ORG_ID, PERSON_ID } from "@/lib/schema";
 import {
   ADDRESS_FULL,
   FIRM_REGISTRATION_NO,
   FOUNDER_CREDENTIALS,
   FOUNDER_NAME,
   ICAI_MEMBERSHIP_NO,
+  SITE_URL,
   SOCIALS,
   YEAR_FOUNDED,
   YEAR_QUALIFIED,
@@ -53,7 +56,7 @@ const ABOUT_FAQS = [
   {
     question: "How does an engagement with the firm start?",
     answer:
-      "It starts with a 15-minute consultation. If the work suits the firm, a conflict and independence check follows, then a scoping call and a written engagement letter that sets out the scope and fees before any work begins.",
+      "It starts with a 15-minute consultation. If the work suits the firm, a conflict and independence check follows, then a scoping call and a written engagement letter that sets out the scope, deliverables and timelines before any work begins.",
   },
   {
     question: "How can I check that a chartered accountant is an ICAI member?",
@@ -89,8 +92,25 @@ const VALUES = [
 export default function AboutPage() {
   return (
     <>
+      {/* One page node for the about page (schema audit, 16 Dec 2026): a ProfilePage whose main
+          entity is the firm, sharing the #webpage @id that PageHero's speakable block uses. */}
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "ProfilePage",
+          "@id": `${SITE_URL}/about-us#webpage`,
+          url: `${SITE_URL}/about-us`,
+          name: "About C S Rushil & Co., Chartered Accountants in Anna Nagar, Chennai",
+          isPartOf: { "@id": `${SITE_URL}/#website` },
+          mainEntity: { "@id": ORG_ID },
+          mentions: { "@id": PERSON_ID },
+          breadcrumb: { "@id": `${SITE_URL}/about-us#breadcrumb` },
+          ...(PAGE_DATES["/about-us"] && { dateModified: PAGE_DATES["/about-us"] }),
+        }}
+      />
       <Breadcrumbs items={[{ name: "About Us", href: "/about-us" }]} />
       <PageHero
+        reviewedPath="/about-us"
         eyebrow="About the firm"
         h1="About C S Rushil & Co., Chartered Accountants in Anna Nagar, Chennai"
         lead={

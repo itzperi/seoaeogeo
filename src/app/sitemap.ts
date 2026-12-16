@@ -36,8 +36,12 @@ const STATIC_PATHS = [
   "tools/foreign-subsidiary-compliance-calendar",
 ];
 
-// Re-validate daily so scheduled posts appear on their publish date.
-export const revalidate = 86400;
+// Render on every request so scheduled posts appear on their publish date.
+// `revalidate = 86400` did not work on Vercel: on 16 Dec 2026 the live
+// sitemap was a 7-day-old cache HIT (Age 620307, Last-Modified 9 Dec) and
+// still lacked the guides dated 5 Dec and 15 Dec, which already returned 200.
+// lastModified values come from PAGE_DATES, so they stay stable per request.
+export const dynamic = "force-dynamic";
 
 const entry = (slug: string) => ({ url: `${SITE_URL}/${slug}`, lastModified: lastModified(`/${slug}`) });
 
