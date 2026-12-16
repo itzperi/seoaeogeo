@@ -1,0 +1,18 @@
+pages 234
+non200 []
+h1!=1 []
+canon bad []
+noindex []
+title>65 0 desc missing 0
+no schema []
+thin<600 []
+no WA 0 no tel 0 no calendly 0
+
+== rupee_amount: 138 pages
+   /blog 3 :: Traceback (most recent call last):
+  File "D:\csr-scratch-1216\crawl.py", line 81, in <module>
+    print("  ", r["url"].replace("https://www.csrushil.com", ""), r["hits"][k], "::", r["samples"][k][:300])
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 6: character maps to <undefined>
