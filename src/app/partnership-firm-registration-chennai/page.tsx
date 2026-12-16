@@ -10,9 +10,11 @@ export const revalidate = 86400;
 export const metadata: Metadata = {
   // Matches what searchers type (GSC, 3 Dec 2026): "registrar of firms", "tamil nadu firm
   // registration online", "form c for partnership firm tamil nadu" sat at positions 5 to 8 with 0 clicks.
-  title: { absolute: "Partnership Firm Registration Tamil Nadu | tnreginet, Form I" },
+  // 16 Dec 2026: the 3 Dec title still drew 1.8% CTR at #5.9 over the last 7 days (607 impressions,
+  // 11 clicks); "registrar of firms" #5.2 and "firm registration online" #4.1 now lead.
+  title: { absolute: "Registrar of Firms Tamil Nadu: Partnership Registration Online" },
   description:
-    "Register a partnership firm in Tamil Nadu on tnreginet: Form No. I, the Registrar of Firms, government fees and Form C, with deed drafting from Anna Nagar.",
+    "Register a partnership firm online on tnreginet: Form No. I to the Registrar of Firms, the documents needed, Form C for later changes, and deed drafting.",
   alternates: { canonical: "/partnership-firm-registration-chennai" },
   openGraph: {
     images: [{ url: "/opengraph-image", width: 1200, height: 630 }],

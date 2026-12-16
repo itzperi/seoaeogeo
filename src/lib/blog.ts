@@ -303,9 +303,11 @@ export const BLOG_INDEX: BlogPostMeta[] = [
   },
   {
     slug: "how-to-verify-a-chartered-accountant-in-india",
-    title: "How to Verify a Chartered Accountant or CA Firm in India",
+    // GSC 3 months to 14 Dec 2026: 5,616 impressions at #7.3, 1.9% CTR. Searchers type "ca membership
+    // verification", "ca check", "ca membership check", "trace a member icai", "frn number check".
+    title: "CA Membership Verification: ICAI Trace a Member, FRN and UDIN",
     description:
-      "Check a CA before you hire: ICAI Trace a Member, certificate of practice, firm registration number, UDIN on signed reports and a written engagement letter.",
+      "Step by step: verify a CA's membership number on ICAI Trace a Member, check the firm's FRN and certificate of practice, and match the UDIN on signed reports.",
     date: "2026-11-14",
     excerpt:
       "Five checks you can run yourself before hiring a chartered accountant: ICAI membership, certificate of practice, firm registration number, UDIN on signed documents and the engagement letter.",
@@ -469,9 +471,11 @@ export const BLOG_INDEX: BlogPostMeta[] = [
   },
   {
     slug: "roc-chennai-vs-roc-coimbatore",
-    title: "ROC Chennai vs ROC Coimbatore: Which ROC Is Yours?",
+    // GSC 3 months to 14 Dec 2026: "roc coimbatore" #3.5 (173 impressions, 7 clicks), "registrar of
+    // companies coimbatore" #8.3, "roc chennai" #6.3, "roc coimbatore address" #4.5.
+    title: "ROC Coimbatore vs ROC Chennai: Districts, Address, Contacts",
     description:
-      "Which ROC handles your Tamil Nadu company? District-wise ROC Chennai and Coimbatore list, Puducherry, the Regional Director and official MCA contacts.",
+      "Which ROC is yours? District-wise list for ROC Coimbatore and ROC Chennai, the office addresses the MCA lists, Puducherry, and the Regional Director's role.",
     date: "2026-10-12",
     updated: "2026-11-14",
     excerpt:
@@ -975,9 +979,11 @@ export const BLOG_INDEX: BlogPostMeta[] = [
   },
   {
     slug: "form-3ceb-due-date-applicability",
-    title: "Form 3CEB Due Date 2026, Late Filing Penalty and Form 48",
+    // GSC 3 months to 14 Dec 2026: 2,751 impressions at #8.9, 13 clicks. "3ceb due date" #8.9 and
+    // "3ceb applicability" #8.3 had 0 clicks; the date and "applicability" now lead the snippet.
+    title: "Form 3CEB Due Date (31 Oct 2026), Applicability and Form 48",
     description:
-      "Form 3CEB for FY 2025-26 was due 31 October 2026. Missed it? The late-filing penalty, who must file, the ₹20 crore domestic rule and Form 48 from 2026-27.",
+      "Form 3CEB for FY 2025-26 was due 31 October 2026. Who must file it (applicability), the late-filing penalty, the ₹20 crore domestic rule and Form 48 from 2026-27.",
     date: "2026-09-25",
     updated: "2026-11-13",
     excerpt:
@@ -985,9 +991,11 @@ export const BLOG_INDEX: BlogPostMeta[] = [
   },
   {
     slug: "gst-freelancers-consultants",
-    title: "GST on Freelancers and Consultants: Do You Need to Register?",
+    // GSC 3 months to 14 Dec 2026: 1,161 impressions at #7.2, 8 clicks; 227 impressions and 0 clicks
+    // in the last 7 days. The threshold and foreign-client answer now lead the snippet.
+    title: "GST for Freelancers: ₹20 Lakh Limit, Foreign Clients and LUT",
     description:
-      "When freelance designers, consultants and developers in Chennai need GST registration, how export of services under LUT works, and what returns follow.",
+      "Do freelancers and consultants need GST? The ₹20 lakh limit, whether foreign client income counts, exporting services under LUT, invoice rates and returns.",
     date: "2026-09-19",
     updated: "2026-11-14",
     excerpt:
