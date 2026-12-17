@@ -98,7 +98,7 @@ Report the multiplier against the 6 Dec baseline every week (for example "clicks
 Each item: what to do, done when, and who is blocking if anyone.
 
 ### W0. Release and measurement (blocks honest reporting of everything else)
-1. When the owner approves: fast-forward the held branch to master, watch the live site until titles and the sitemap change, then ask approval for IndexNow and list the URLs for Search Console "Request indexing" (virtual CFO comparison guide, Singapore returning-NRI guide, sitemap). Done when: live crawl shows the new titles and `/sitemap.xml` has no `Age` older than a day.
+1. When the owner approves: fast-forward the held branch to master, watch the live site until titles and the sitemap change, then ask approval for IndexNow and list the URLs for Search Console "Request indexing" (virtual CFO comparison guide `/blog/part-time-vs-shared-vs-virtual-cfo`, Singapore reverse-flip guide `/blog/reverse-flip-singapore-to-india`, sitemap). Done when: live crawl shows the new titles and `/sitemap.xml` has no `Age` older than a day.
 2. Owner sets `NEXT_PUBLIC_GA_ID`. You then confirm in GA4 Realtime that `whatsapp_click`, `call_click`, `consultation_booking_click`, `calculator_lead_click` and `enquiry_open` arrive with page and service. Mark them as key events.
 3. Propose a simple CRM sheet (date, source page, service, country, stage, value band) and a weekly 10-minute owner routine to fill it. Done when: one week of rows exists.
 4. Owner changes the Calendly event to 15 minutes, or approves changing the site wording; never leave them mismatched.

@@ -41,7 +41,62 @@ export function enquiryMessage(service: string | undefined, path: string) {
       sent,
     ].join("\n");
   }
+  const questions = qualifyingQuestions(service);
+  if (questions) return [`Hi C S Rushil & Co., ${topic}`, ...questions, "", sent].join("\n");
   return `Hi C S Rushil & Co., ${topic} Please share the next steps.\n\n${sent}`;
+}
+
+// The country named in a service ("NRI Tax Services: UK", "India Subsidiary for
+// US Companies"), so an NRI or a foreign parent does not have to say it again.
+const COUNTRY = /(?:: |for )(UK|USA|US|UAE|Gulf|Singapore|Australian|Dubai)\b/;
+function countryIn(service: string) {
+  const m = service.match(COUNTRY);
+  if (!m) return "";
+  return m[1] === "Australian" ? "Australia" : m[1] === "Dubai" ? "UAE" : m[1] === "Gulf" ? "" : m[1];
+}
+
+// Three questions per service family: what the CA needs before the first reply
+// (master prompt W1.2, 17 Dec 2026). Order matters: specific families first.
+// No question asks about budget or fees (ICAI and the no-pricing brief).
+function qualifyingQuestions(service: string | undefined): string[] | null {
+  if (!service) return null;
+  const country = countryIn(service);
+  if (/gst (litigation|notice)|gst.*appeal/i.test(service)) {
+    return ["Notice or order type (for example DRC-01, ASMT-10, DRC-07): ", "Date of the notice and the reply due date: ", "State of GST registration: "];
+  }
+  if (/income tax (notice|assessment|appeal)/i.test(service)) {
+    return ["Section or notice type: ", "Assessment year: ", "Reply due date: "];
+  }
+  if (/nri|15ca|non-resident/i.test(service)) {
+    return [
+      `Country I live in: ${country}`,
+      "What it is about (property sale, rent, NRO interest, tax return, sending money abroad): ",
+      "Deadline, if any: ",
+      "Best time for a video call (my time zone): ",
+    ];
+  }
+  if (/transfer pricing|fema|subsidiary|foreign|eor/i.test(service)) {
+    return [`Parent company country: ${country}`, "What the Indian entity does or will do: ", "Financial year or filing this is about: "];
+  }
+  if (/outsourced|cpa|practices/i.test(service)) {
+    return [`Country the business or practice is in: ${country}`, "Accounting software used: ", "Rough number of transactions a month: "];
+  }
+  if (/cfo|bookkeeping|accounting|payroll|management/i.test(service)) {
+    return ["What the business does: ", "Accounting software used: ", "What you need each month (books, MIS, cash flow, board pack, payroll): "];
+  }
+  if (/audit/i.test(service)) {
+    return ["Entity type (company, LLP, firm, trust): ", "Financial year: ", "Audit due date, if known: "];
+  }
+  if (/tds/i.test(service)) {
+    return ["Deductor type (company, firm, individual): ", "Quarter or year this is about: ", "Any default notice received (yes/no): "];
+  }
+  if (/income tax|hni|itr/i.test(service)) {
+    return ["Income types (salary, business, capital gains, rent, foreign income): ", "Financial year: ", "Any notice received (yes/no): "];
+  }
+  if (/gst/i.test(service)) {
+    return ["State of business: ", "What you sell or supply: ", "Already registered for GST (yes/no): "];
+  }
+  return null;
 }
 
 export function whatsappHref(message: string) {

@@ -3,7 +3,9 @@ import Link from "next/link";
 import ServicePageTemplate from "@/components/ServicePageTemplate";
 import { SITE_URL } from "@/lib/site";
 
-const title = "GSTR-1, 3B and 9 Filing in Chennai | C S Rushil & Co.";
+// GSC 3 months to 14 Dec 2026: 170 impressions at #11.1; "gst return filing in chennai" #12.1
+// (48 impressions) was missing from the title, which led with form numbers.
+const title = "GST Return Filing in Chennai: GSTR-1, GSTR-3B and GSTR-9";
 const description =
   "GST return filing in Chennai: GSTR-1, GSTR-3B, QRMP/IFF, CMP-08, GSTR-4 and GSTR-9/9C, with GSTR-2B reconciliation before every filing. Due dates inside.";
 

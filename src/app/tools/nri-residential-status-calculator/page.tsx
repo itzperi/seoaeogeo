@@ -4,10 +4,12 @@ import ToolShell, { EstimateNote, H2, LINK, P, ServiceCta, Table, webApplication
 import Calculator from "./Calculator";
 
 const PATH = "/tools/nri-residential-status-calculator";
-const TITLE = "NRI Days & Residential Status Calculator | Section 6";
+// GSC 3 months to 14 Dec 2026: 422 impressions at #29.6, 2 clicks; "rnor status calculator"
+// #24.8 (94 impressions) is the page's biggest query, so RNOR now leads the title and H1.
+const TITLE = "RNOR Status Calculator: NRI Days and Residential Status";
 const DESCRIPTION =
-  "NRI days calculator: enter your days in India and check whether you are resident, RNOR, deemed resident or non-resident for Indian income tax, explained simply.";
-const H1 = "NRI Days and Residential Status Calculator";
+  "RNOR status calculator for NRIs and returning Indians: enter your days in India and see if you are resident, RNOR, deemed resident or non-resident.";
+const H1 = "RNOR and Residential Status Calculator for NRIs";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
