@@ -35,6 +35,27 @@ const MONEY_PAGE_RULES: (MoneyPage & { test: RegExp })[] = [
     pitch: "Choosing a chartered accountant? Ask us for our ICAI membership and firm registration details and run these checks on us.",
   },
   {
+    test: /income-tax-notice/,
+    href: "/income-tax-notice-reply-chennai",
+    anchor: "Income Tax Notice Reply in Chennai",
+    pitch: "Got an income tax notice? We read the section and due date, reconcile the figures and draft the reply.",
+    service: "an income tax notice reply",
+  },
+  {
+    test: /repatriat/,
+    href: "/form-15ca-15cb-chennai",
+    anchor: "Form 15CA and 15CB in Chennai",
+    pitch: "Sending money out of India? We check the source and tax position and prepare Forms 145 and 146.",
+    service: "Form 15CA and 15CB",
+  },
+  {
+    test: /capital-gains/,
+    href: "/nri-property-sale-tds-chennai",
+    anchor: "NRI property sale: TDS and lower TDS certificate",
+    pitch: "Selling property? For NRI sellers we handle the lower TDS certificate, the gain computation and repatriation; residents can ask us about the return.",
+    service: "tax on a property sale",
+  },
+  {
     test: /3ceb|transfer-pricing/,
     href: "/transfer-pricing-audit",
     anchor: "Transfer Pricing Audit",
@@ -56,7 +77,7 @@ const MONEY_PAGE_RULES: (MoneyPage & { test: RegExp })[] = [
     service: "TDS Return Filing",
   },
   {
-    test: /capital-gains|joint-development|safe-cash|belated|advance-tax|income-tax|mtd-income/,
+    test: /joint-development|safe-cash|belated|advance-tax|income-tax|mtd-income/,
     href: "/income-tax-return-filing-chennai",
     anchor: "Income Tax Return Filing in Chennai",
     pitch: "Returns for salaried people, business owners and property sellers, prepared and reviewed by a chartered accountant.",

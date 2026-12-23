@@ -39,6 +39,14 @@ const CALENDAR = [
   { date: "31 March 2028", country: "India", item: "Last date to revise the tax year 2026-27 return (twelve months after the tax year ends, as amended by the Finance Act, 2026)" },
 ];
 
+const SITUATIONS = [
+  { situation: "Selling a flat or land in India", step: "Plan the lower TDS certificate before you sign the sale", href: "/nri-property-sale-tds-chennai", label: "NRI property sale" },
+  { situation: "Moving rent, sale money or an inheritance to the US", step: "Document the source and check the tax position", href: "/blog/repatriate-money-from-india-nro", label: "Repatriation guide" },
+  { situation: "A notice about an Indian return or a high-value transaction", step: "Note the section and reply date on the e-filing portal", href: "/income-tax-notice-reply-chennai", label: "Notice reply" },
+  { situation: "Planning to move back to India", step: "Test residential status for the next three years", href: "/blog/rnor-status-returning-nri", label: "RNOR status" },
+  { situation: "Rent, NRO interest or capital gains to report", step: "File the Indian return and reconcile TDS", href: "/blog/nri-itr-filing", label: "NRI return filing" },
+];
+
 export const metadata: Metadata = {
   title: { absolute: "NRI Tax Filing Services for NRIs in the USA: ITR and DTAA" },
   description:
@@ -111,6 +119,49 @@ export default function Page() {
       relatedSlugs={["nri-tax-services", "nri-property-sale-tds-chennai", "nri-tax-services-uk", "nri-tax-services-uae"]}
       relatedPosts={["nri-itr-filing", "capital-gains-tax-property-sale", "advance-tax-deadlines"]}
     >
+      <h2 className="mt-14 text-2xl text-obsidian">Which situation are you in?</h2>
+      <div className="mt-6 overflow-x-auto rounded-cards border border-ash">
+        <table className="w-full min-w-[640px] text-left text-sm">
+          <thead className="bg-carbon text-white">
+            <tr>
+              <th className={th}>Your situation</th>
+              <th className={th}>First step on the Indian side</th>
+              <th className={th}>Read</th>
+            </tr>
+          </thead>
+          <tbody className="divide-y divide-ash bg-paper">
+            {SITUATIONS.map((r) => (
+              <tr key={r.situation}>
+                <td className={tdHead}>{r.situation}</td>
+                <td className={td}>{r.step}</td>
+                <td className={td}>
+                  <Link href={r.href} className={linkClass}>
+                    {r.label}
+                  </Link>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <h2 className="mt-14 text-2xl text-obsidian">Can long visits or a move back from the US change your Indian status?</h2>
+      <p className="mt-4 max-w-2xl leading-relaxed text-slate">
+        Yes. Besides the 182 day test, an Indian citizen or person of Indian origin visiting India, whose Indian income is
+        above ₹15 lakh, can become resident with 120 days in the tax year plus 365 days in the four preceding years, and is
+        then treated as resident but not ordinarily resident (RNOR). If you move back for good, RNOR status can keep most
+        foreign income earned and received abroad outside Indian tax for a transition period. Count your days before booking
+        a long stay, and see our{" "}
+        <Link href="/blog/rnor-status-returning-nri" className={linkClass}>
+          RNOR guide
+        </Link>{" "}
+        and{" "}
+        <Link href="/tools/nri-residential-status-calculator" className={linkClass}>
+          residential status calculator
+        </Link>
+        .
+      </p>
+
       <h2 className="mt-14 text-2xl text-obsidian">Do NRIs in the US have to report Indian bank accounts (FBAR and Form 8938)?</h2>
       <p className="mt-4 max-w-2xl leading-relaxed text-slate">
         Often yes, if you are a US person for these purposes. US persons, which include US citizens and resident aliens,

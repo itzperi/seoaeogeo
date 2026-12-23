@@ -393,6 +393,16 @@ export const SPECIALIST_SERVICES: ServiceSummary[] = [
     shortDescription: "Indian ITR, DTAA claims and deemed-residency checks for NRIs living in Dubai, Abu Dhabi and the wider UAE.",
   },
   {
+    slug: "nri-tax-services-australia",
+    name: "NRI Tax Services: Australia",
+    shortDescription: "Indian tax filing and India-Australia DTAA support, with July to June figures for your Australian tax agent.",
+  },
+  {
+    slug: "nri-tax-services-canada",
+    name: "NRI Tax Services: Canada",
+    shortDescription: "Indian tax filing and India-Canada DTAA support, with the Indian figures your Canadian accountant needs for the CRA.",
+  },
+  {
     slug: "nri-tax-services-uk",
     name: "NRI Tax Services: UK",
     shortDescription: "Indian tax filing and India-UK DTAA support, with the figures your UK accountant needs for HMRC.",
@@ -484,6 +494,8 @@ export const SERVICE_GROUPS: { label: string; slugs: string[] }[] = [
       "nri-tax-services",
       "nri-tax-services-uae",
       "nri-tax-services-uk",
+      "nri-tax-services-canada",
+      "nri-tax-services-australia",
       "nri-tax-services-usa",
       "nri-tax-services-gulf",
       "nri-tax-services-singapore",

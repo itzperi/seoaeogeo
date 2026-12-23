@@ -101,6 +101,8 @@ export const PAGE_DATES: Record<string, string> = {
   "/nri-tax-services-gulf": "2026-12-03",
   "/nri-tax-services-singapore": "2026-11-19",
   "/nri-tax-services-uae": "2026-11-16",
+  "/nri-tax-services-australia": "2026-12-23",
+  "/nri-tax-services-canada": "2026-12-09",
   "/nri-tax-services-uk": "2026-11-16",
   "/nri-tax-services-usa": "2026-11-16",
   "/opc-registration-chennai": "2026-12-02",

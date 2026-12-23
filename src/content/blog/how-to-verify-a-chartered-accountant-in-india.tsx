@@ -1,5 +1,7 @@
 import type { BlogPostMeta } from "@/lib/blog";
 import Link from "next/link";
+import TrackedAnchor from "@/components/TrackedAnchor";
+import { EnquireButton } from "@/components/WhatsAppEnquiry";
 
 // Neutral, factual guide. No firm is named and no claim is made about any
 // other practice. Portal behaviour is described cautiously because ICAI
@@ -269,6 +271,41 @@ export default function Body() {
           ICAI website
         </a>{" "}
         has more on how the Institute regulates its members.
+      </p>
+
+      <h2>What should you ask a CA before you hire one?</h2>
+      <ul>
+        <li>Who will do the work, and which member signs anything that needs a signature?</li>
+        <li>Have you handled this kind of matter: a notice, an appeal or an NRI property sale?</li>
+        <li>Which documents do you need, and what are the statutory dates?</li>
+        <li>
+          Will the scope be set out in writing? See{" "}
+          <Link href="/blog/ca-engagement-letter-what-it-should-cover">what an engagement letter should cover</Link>.
+        </li>
+      </ul>
+      <p>
+        If the matter is a tax or GST notice, or Indian income while you live abroad, these pages explain how we work:{" "}
+        <TrackedAnchor action="verify_box" placement="verify-post" href="/income-tax-notice-reply-chennai">
+          income tax notice reply
+        </TrackedAnchor>
+        ,{" "}
+        <TrackedAnchor action="verify_box" placement="verify-post" href="/gst-litigation-chennai">
+          GST notices and appeals
+        </TrackedAnchor>{" "}
+        and{" "}
+        <TrackedAnchor action="verify_box" placement="verify-post" href="/nri-tax-services">
+          NRI tax services
+        </TrackedAnchor>
+        .
+      </p>
+      <p>
+        <EnquireButton
+          service="a notice or NRI tax matter"
+          placement="verify-post"
+          className="inline-flex min-h-[44px] items-center justify-center rounded-full border border-carbon bg-[#25D366] px-5 text-xs font-bold uppercase tracking-[0.032em] text-carbon transition-opacity hover:opacity-85"
+        >
+          Need a CA for a notice or NRI matter? Ask on WhatsApp
+        </EnquireButton>
       </p>
 
       <h2>Can you run these checks on us?</h2>

@@ -65,6 +65,8 @@ const modules = {
     import("@/content/blog/foreign-rsu-tax-schedule-fa-chennai"),
   "rnor-status-returning-nri": () =>
     import("@/content/blog/rnor-status-returning-nri"),
+  "repatriate-money-from-india-nro": () =>
+    import("@/content/blog/repatriate-money-from-india-nro"),
   "joint-development-agreement-tax-chennai": () =>
     import("@/content/blog/joint-development-agreement-tax-chennai"),
   "section-74a-gst-notice": () =>
@@ -229,6 +231,15 @@ export type BlogSlug = keyof typeof modules;
 // export by convention; duplicated here (rather than importing every module
 // eagerly) so the /blog index stays a cheap static list.
 export const BLOG_INDEX: BlogPostMeta[] = [
+  {
+    slug: "repatriate-money-from-india-nro",
+    title: "Repatriating Money from India: NRO to NRE and Abroad",
+    description:
+      "How NRIs send money out of an NRO account: the USD 1 million per financial year route, what qualifies, Forms 145 and 146 (15CA and 15CB) and bank paperwork.",
+    date: "2026-12-23",
+    excerpt:
+      "Rent, interest, sale proceeds and inheritances usually leave India through your NRO account. Here is the RBI limit, what counts towards it and the paperwork your bank asks for.",
+  },
   {
     slug: "reverse-flip-singapore-to-india",
     title: "Reverse Flip from Singapore to India: Tax, FEMA, MCA Steps",

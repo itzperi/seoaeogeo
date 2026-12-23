@@ -26,6 +26,8 @@ export const INTERNATIONAL_AREAS: Record<string, string[]> = {
   "/nri-tax-services-singapore": ["Singapore", "India"],
   "/nri-tax-services-uae": ["United Arab Emirates", "India"],
   "/nri-tax-services-uk": ["United Kingdom", "India"],
+  "/nri-tax-services-australia": ["Australia", "India"],
+  "/nri-tax-services-canada": ["Canada", "India"],
   "/nri-tax-services-usa": ["United States", "India"],
   "/nri-property-sale-tds-chennai": SERVED_COUNTRIES,
   "/form-15ca-15cb-chennai": SERVED_COUNTRIES,

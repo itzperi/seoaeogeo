@@ -134,6 +134,20 @@ const HUB_ROWS: ReactNode[][] = [
     "Indian return, NRO and rent TDS reconciliation, repatriation paperwork.",
   ],
   [
+    <Link key="ca" href="/nri-tax-services-canada" className={linkClass}>
+      NRIs in Canada
+    </Link>,
+    "Permanent residents, citizens and workers in Canada with Indian rent, deposits, investments or property.",
+    "Indian return, India-Canada DTAA position, Indian cost figures for Form T1135 and evidence for your Canadian accountant.",
+  ],
+  [
+    <Link key="au" href="/nri-tax-services-australia" className={linkClass}>
+      NRIs in Australia
+    </Link>,
+    "Permanent residents, citizens and visa holders in Australia with Indian rent, deposits, investments or property.",
+    "Indian return, India-Australia DTAA position, July to June schedules and evidence for your tax agent.",
+  ],
+  [
     <Link key="sg" href="/nri-tax-services-singapore" className={linkClass}>
       NRIs in Singapore
     </Link>,
