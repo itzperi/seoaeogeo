@@ -30,7 +30,7 @@ Crawl of the sitemap as mobile Googlebot: 236 URLs, all 200, self-canonical, no 
 | "Reviewed by CA" lines | No review has happened |
 | Location page 301 merges | Needs per-page Search Console data |
 
-## CA to check before publishing
+## CA to check (now published)
 
 1. Australia page: foreign income tax offset wording; worldwide-income statement (ATO blocks automated fetches).
 2. Australia page: resident savings account to NRO redesignation under FEMA.
