@@ -21,6 +21,36 @@ export type BlogPostModule = {
 // Static registry, Next.js needs statically analyzable imports for the App
 // Router, so each post is its own module rather than loaded from a CMS.
 const modules = {
+  "pay-tds-late-deduction-interest-398": () =>
+    import("@/content/blog/pay-tds-late-deduction-interest-398"),
+  "file-personal-and-business-taxes-together": () =>
+    import("@/content/blog/file-personal-and-business-taxes-together"),
+  "verify-documents-audited-by-ca": () =>
+    import("@/content/blog/verify-documents-audited-by-ca"),
+  "how-to-hire-an-accountant-in-chennai": () =>
+    import("@/content/blog/how-to-hire-an-accountant-in-chennai"),
+  "check-if-partnership-firm-is-registered": () =>
+    import("@/content/blog/check-if-partnership-firm-is-registered"),
+  "register-trust-or-section-8-non-profit": () =>
+    import("@/content/blog/register-trust-or-section-8-non-profit"),
+  "claim-india-uae-dtaa-benefits": () =>
+    import("@/content/blog/claim-india-uae-dtaa-benefits"),
+  "uae-company-lower-indian-withholding-tax": () =>
+    import("@/content/blog/uae-company-lower-indian-withholding-tax"),
+  "rename-company-name-conflict": () =>
+    import("@/content/blog/rename-company-name-conflict"),
+  "nri-in-singapore-invest-in-india": () =>
+    import("@/content/blog/nri-in-singapore-invest-in-india"),
+  "esop-records-auditors-expect": () =>
+    import("@/content/blog/esop-records-auditors-expect"),
+  "us-cpa-indian-ca-or-cross-border-firm": () =>
+    import("@/content/blog/us-cpa-indian-ca-or-cross-border-firm"),
+  "open-current-account-with-udyam-certificate": () =>
+    import("@/content/blog/open-current-account-with-udyam-certificate"),
+  "missing-fema-deadlines-with-us-accounting-firm": () =>
+    import("@/content/blog/missing-fema-deadlines-with-us-accounting-firm"),
+  "business-loan-tamil-nadu-startup-no-revenue": () =>
+    import("@/content/blog/business-loan-tamil-nadu-startup-no-revenue"),
   "reverse-flip-singapore-to-india": () =>
     import("@/content/blog/reverse-flip-singapore-to-india"),
   "india-singapore-dtaa-for-businesses": () =>
@@ -231,6 +261,141 @@ export type BlogSlug = keyof typeof modules;
 // export by convention; duplicated here (rather than importing every module
 // eagerly) so the /blog index stays a cheap static list.
 export const BLOG_INDEX: BlogPostMeta[] = [
+  {
+    slug: "pay-tds-late-deduction-interest-398",
+    title: "How to Pay Interest on Late Deduction of TDS Under Section 398(3)(a)(i)?",
+    description:
+      "Interest for late TDS deduction is 1% a month under section 398(3)(a)(i). How to work it out and pay it through e-Pay Tax with challan ITNS 281N.",
+    date: "2026-12-31",
+    excerpt:
+      "Interest for late TDS deduction is 1% a month under section 398(3)(a)(i). How to work it out and pay it through e-Pay Tax with challan ITNS 281N.",
+  },
+  {
+    slug: "file-personal-and-business-taxes-together",
+    title: "Do I Have to File Personal and Business Taxes Together?",
+    description:
+      "In India a proprietor files one return for personal and business income. A partnership firm, LLP or company files its own return, separate from yours.",
+    date: "2026-12-31",
+    excerpt:
+      "In India a proprietor files one return for personal and business income. A partnership firm, LLP or company files its own return, separate from yours.",
+  },
+  {
+    slug: "verify-documents-audited-by-ca",
+    title: "How to Verify Documents Audited by a CA?",
+    description:
+      "Check the UDIN on the audit report or certificate at udin.icai.org, then confirm the signing member on ICAI's Trace a Member search.",
+    date: "2026-12-31",
+    excerpt:
+      "Check the UDIN on the audit report or certificate at udin.icai.org, then confirm the signing member on ICAI's Trace a Member search.",
+  },
+  {
+    slug: "how-to-hire-an-accountant-in-chennai",
+    title: "How Do I Hire an Accountant in Chennai?",
+    description:
+      "Decide whether you need a bookkeeper or a chartered accountant, list the work, check the credentials and agree the scope in writing before you start.",
+    date: "2026-12-31",
+    excerpt:
+      "Decide whether you need a bookkeeper or a chartered accountant, list the work, check the credentials and agree the scope in writing before you start.",
+  },
+  {
+    slug: "check-if-partnership-firm-is-registered",
+    title: "How to Check Whether a Partnership Firm Is Registered?",
+    description:
+      "Ask for the registration certificate, then confirm it with the Registrar of Firms through inspection or a certified copy of the entry in the Register of Firms.",
+    date: "2026-12-31",
+    excerpt:
+      "Ask for the registration certificate, then confirm it with the Registrar of Firms through inspection or a certified copy of the entry in the Register of Firms.",
+  },
+  {
+    slug: "register-trust-or-section-8-non-profit",
+    title: "How to Register a Trust or Section 8 Non-Profit in India, and Can a CA Help With Filings?",
+    description:
+      "A trust is created by a registered trust deed. A Section 8 company is incorporated with MCA under a licence. A CA can handle 12A, 80G, accounts and audit.",
+    date: "2026-12-31",
+    excerpt:
+      "A trust is created by a registered trust deed. A Section 8 company is incorporated with MCA under a licence. A CA can handle 12A, 80G, accounts and audit.",
+  },
+  {
+    slug: "claim-india-uae-dtaa-benefits",
+    title: "How Do I Claim India-UAE DTAA Benefits as a UAE Resident, and What Documents Does India Ask For?",
+    description:
+      "A UAE resident claims India-UAE treaty relief with a UAE Tax Residency Certificate, Form 41 filed online, PAN and proof of the income.",
+    date: "2026-12-31",
+    excerpt:
+      "A UAE resident claims India-UAE treaty relief with a UAE Tax Residency Certificate, Form 41 filed online, PAN and proof of the income.",
+  },
+  {
+    slug: "uae-company-lower-indian-withholding-tax",
+    title: "Who Can Help a UAE Company Get Lower Indian Withholding Tax Under the India-UAE Treaty?",
+    description:
+      "An Indian chartered accountant can check the treaty article, assemble the residency documents and, where needed, apply for a lower deduction certificate.",
+    date: "2026-12-31",
+    excerpt:
+      "An Indian chartered accountant can check the treaty article, assemble the residency documents and, where needed, apply for a lower deduction certificate.",
+  },
+  {
+    slug: "rename-company-name-conflict",
+    title: "We Need to Rename Our Company Because of a Name Conflict. Who Handles This and How?",
+    description:
+      "Changing a company name takes a name reservation, a special resolution and Central Government approval. What a section 16 direction changes.",
+    date: "2026-12-31",
+    excerpt:
+      "Changing a company name takes a name reservation, a special resolution and Central Government approval. What a section 16 direction changes.",
+  },
+  {
+    slug: "nri-in-singapore-invest-in-india",
+    title: "How Can an NRI in Singapore Invest in India?",
+    description:
+      "An NRI in Singapore can invest through NRE or NRO routes in deposits, mutual funds, shares, property other than agricultural land, and businesses.",
+    date: "2026-12-31",
+    excerpt:
+      "An NRI in Singapore can invest through NRE or NRO routes in deposits, mutual funds, shares, property other than agricultural land, and businesses.",
+  },
+  {
+    slug: "esop-records-auditors-expect",
+    title: "What ESOP Records Do Auditors Expect a Startup to Maintain?",
+    description:
+      "The ESOP scheme, shareholder approval, grant letters, the register in Form SH-6, valuations, the expense working and the board report disclosures.",
+    date: "2026-12-31",
+    excerpt:
+      "The ESOP scheme, shareholder approval, grant letters, the register in Form SH-6, valuations, the expense working and the board report disclosures.",
+  },
+  {
+    slug: "us-cpa-indian-ca-or-cross-border-firm",
+    title: "Should NRIs Use a US CPA, an Indian CA, or a Cross-Border Firm for US and India Taxes?",
+    description:
+      "Usually both: a US CPA or enrolled agent for the US return and an Indian CA for the Indian return, sharing figures. When one firm is enough.",
+    date: "2026-12-31",
+    excerpt:
+      "Usually both: a US CPA or enrolled agent for the US return and an Indian CA for the Indian return, sharing figures. When one firm is enough.",
+  },
+  {
+    slug: "open-current-account-with-udyam-certificate",
+    title: "Can I Open a Current Account With a Udyam Certificate?",
+    description:
+      "A Udyam certificate is one of the business proofs banks accept for a proprietorship current account. You also need your own KYC and usually a second proof.",
+    date: "2026-12-31",
+    excerpt:
+      "A Udyam certificate is one of the business proofs banks accept for a proprietorship current account. You also need your own KYC and usually a second proof.",
+  },
+  {
+    slug: "missing-fema-deadlines-with-us-accounting-firm",
+    title: "Why Am I Missing FEMA Deadlines Despite Having a US Accounting Firm?",
+    description:
+      "FEMA reporting is Indian regulatory work that a US accounting engagement often does not cover. Which forms get missed and how to fix ownership.",
+    date: "2026-12-31",
+    excerpt:
+      "FEMA reporting is Indian regulatory work that a US accounting engagement often does not cover. Which forms get missed and how to fix ownership.",
+  },
+  {
+    slug: "business-loan-tamil-nadu-startup-no-revenue",
+    title: "Can I Get a Business Loan in Tamil Nadu for a Startup With No Revenue?",
+    description:
+      "It is possible but not assured. New units can apply under schemes such as PMMY Mudra or PMEGP, where the lender judges the project and the promoter.",
+    date: "2026-12-31",
+    excerpt:
+      "It is possible but not assured. New units can apply under schemes such as PMMY Mudra or PMEGP, where the lender judges the project and the promoter.",
+  },
   {
     slug: "repatriate-money-from-india-nro",
     title: "Repatriating Money from India: NRO to NRE and Abroad",

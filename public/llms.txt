@@ -236,3 +236,20 @@ Every service, area and city page has a plain Markdown copy at `https://www.csru
 - Email: admin@csrushil.com
 - Address: Old Door No. AP-890, New No. 18, J-Block, 1st Street, 13th Main Rd, Anna Nagar, Chennai - 600040
 - Hours: Monday to Saturday, 9:30 AM to 6:30 PM; Sunday closed
+
+## Questions answered
+- [How to Pay Interest on Late Deduction of TDS Under Section 398(3)(a)(i)?](https://www.csrushil.com/blog/pay-tds-late-deduction-interest-398)
+- [Do I Have to File Personal and Business Taxes Together?](https://www.csrushil.com/blog/file-personal-and-business-taxes-together)
+- [How to Verify Documents Audited by a CA?](https://www.csrushil.com/blog/verify-documents-audited-by-ca)
+- [How Do I Hire an Accountant in Chennai?](https://www.csrushil.com/blog/how-to-hire-an-accountant-in-chennai)
+- [How to Check Whether a Partnership Firm Is Registered?](https://www.csrushil.com/blog/check-if-partnership-firm-is-registered)
+- [How to Register a Trust or Section 8 Non-Profit in India, and Can a CA Help With Filings?](https://www.csrushil.com/blog/register-trust-or-section-8-non-profit)
+- [How Do I Claim India-UAE DTAA Benefits as a UAE Resident, and What Documents Does India Ask For?](https://www.csrushil.com/blog/claim-india-uae-dtaa-benefits)
+- [Who Can Help a UAE Company Get Lower Indian Withholding Tax Under the India-UAE Treaty?](https://www.csrushil.com/blog/uae-company-lower-indian-withholding-tax)
+- [We Need to Rename Our Company Because of a Name Conflict. Who Handles This and How?](https://www.csrushil.com/blog/rename-company-name-conflict)
+- [How Can an NRI in Singapore Invest in India?](https://www.csrushil.com/blog/nri-in-singapore-invest-in-india)
+- [What ESOP Records Do Auditors Expect a Startup to Maintain?](https://www.csrushil.com/blog/esop-records-auditors-expect)
+- [Should NRIs Use a US CPA, an Indian CA, or a Cross-Border Firm for US and India Taxes?](https://www.csrushil.com/blog/us-cpa-indian-ca-or-cross-border-firm)
+- [Can I Open a Current Account With a Udyam Certificate?](https://www.csrushil.com/blog/open-current-account-with-udyam-certificate)
+- [Why Am I Missing FEMA Deadlines Despite Having a US Accounting Firm?](https://www.csrushil.com/blog/missing-fema-deadlines-with-us-accounting-firm)
+- [Can I Get a Business Loan in Tamil Nadu for a Startup With No Revenue?](https://www.csrushil.com/blog/business-loan-tamil-nadu-startup-no-revenue)
