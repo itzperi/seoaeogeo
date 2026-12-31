@@ -22,7 +22,7 @@ export default function Body() {
       <ul><li>A project report with cost, income assumptions and repayment</li><li>PAN, identity and address proof</li><li>Udyam registration</li><li>Quotations for machinery or stock</li><li>Bank statements and proof of your own contribution</li><li>Any licence the activity needs</li></ul>
       <h2>Be careful of</h2>
       <p>Agents who promise approval for an advance payment. Apply to the bank or on the official portal yourself. Check current terms on the official scheme pages, as they change.</p>
-      <p>See <Link href="/blog/msme-loan-schemes-tamil-nadu">MSME loan schemes in Tamil Nadu</Link> and our <Link href="/msme-udyam-registration-chennai">Udyam registration</Link> service.</p>
+      <p>See <Link href="/blog/government-loan-small-business-tamil-nadu">how to get a government business loan in Tamil Nadu</Link> and our <Link href="/msme-udyam-registration-chennai">Udyam registration</Link> service.</p>
     </>
   );
 }

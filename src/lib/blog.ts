@@ -21,6 +21,20 @@ export type BlogPostModule = {
 // Static registry, Next.js needs statically analyzable imports for the App
 // Router, so each post is its own module rather than loaded from a CMS.
 const modules = {
+  "uk-company-employee-benefits-india-subsidiary": () =>
+    import("@/content/blog/uk-company-employee-benefits-india-subsidiary"),
+  "family-office-uae-indian-tax-issues": () =>
+    import("@/content/blog/family-office-uae-indian-tax-issues"),
+  "rbi-odi-form-fc-reporting-tools-for-startups": () =>
+    import("@/content/blog/rbi-odi-form-fc-reporting-tools-for-startups"),
+  "tax-on-7-lakh-freelance-video-editing": () =>
+    import("@/content/blog/tax-on-7-lakh-freelance-video-editing"),
+  "government-loan-small-business-tamil-nadu": () =>
+    import("@/content/blog/government-loan-small-business-tamil-nadu"),
+  "eor-or-hire-one-bookkeeper-in-india": () =>
+    import("@/content/blog/eor-or-hire-one-bookkeeper-in-india"),
+  "file-us-tax-returns-from-india": () =>
+    import("@/content/blog/file-us-tax-returns-from-india"),
   "pay-tds-late-deduction-interest-398": () =>
     import("@/content/blog/pay-tds-late-deduction-interest-398"),
   "file-personal-and-business-taxes-together": () =>
@@ -261,6 +275,69 @@ export type BlogSlug = keyof typeof modules;
 // export by convention; duplicated here (rather than importing every module
 // eagerly) so the /blog index stays a cheap static list.
 export const BLOG_INDEX: BlogPostMeta[] = [
+  {
+    slug: "uk-company-employee-benefits-india-subsidiary",
+    title: "How Should a UK Company Set Up Employee Benefits for Its India Subsidiary?",
+    description:
+      "Set up statutory benefits first: provident fund, ESI, gratuity, maternity and bonus where they apply. Then add health insurance and other benefits by policy.",
+    date: "2026-12-31",
+    excerpt:
+      "Set up statutory benefits first: provident fund, ESI, gratuity, maternity and bonus where they apply. Then add health insurance and other benefits by policy.",
+  },
+  {
+    slug: "family-office-uae-indian-tax-issues",
+    title: "How Do Indian Business Families Set Up a Family Office in the UAE, and What Indian Tax Issues Arise?",
+    description:
+      "Families usually choose a DIFC or ADGM structure. For Indian residents, FEMA overseas investment rules and tax residence decide what is possible.",
+    date: "2026-12-31",
+    excerpt:
+      "Families usually choose a DIFC or ADGM structure. For Indian residents, FEMA overseas investment rules and tax residence decide what is possible.",
+  },
+  {
+    slug: "rbi-odi-form-fc-reporting-tools-for-startups",
+    title: "What Automation Tools Help With RBI ODI Reporting and Form FC Compliance for Startups?",
+    description:
+      "No tool files RBI overseas investment reporting on its own: Form FC goes through an AD bank. Software can track events, dates and documents.",
+    date: "2026-12-31",
+    excerpt:
+      "No tool files RBI overseas investment reporting on its own: Form FC goes through an AD bank. Software can track events, dates and documents.",
+  },
+  {
+    slug: "tax-on-7-lakh-freelance-video-editing",
+    title: "I Earned Rs 7 Lakh From Freelance Video Editing. Do I Have to Pay Tax?",
+    description:
+      "On Rs 7 lakh of freelance income, a resident under the new regime will usually owe no income tax after the rebate, but may still need to file a return.",
+    date: "2026-12-31",
+    excerpt:
+      "On Rs 7 lakh of freelance income, a resident under the new regime will usually owe no income tax after the rebate, but may still need to file a return.",
+  },
+  {
+    slug: "government-loan-small-business-tamil-nadu",
+    title: "How to Get a Government Loan for a Small Business in Tamil Nadu?",
+    description:
+      "Register on Udyam, pick the scheme that fits, prepare a project report and apply through a bank or the official portal. Main schemes and steps.",
+    date: "2026-12-31",
+    excerpt:
+      "Register on Udyam, pick the scheme that fits, prepare a project report and apply through a bank or the official portal. Main schemes and steps.",
+  },
+  {
+    slug: "eor-or-hire-one-bookkeeper-in-india",
+    title: "Is It Worth Using an EOR for One Bookkeeper in India, or Just Hire Direct?",
+    description:
+      "For one person, an EOR or an outsourced service is usually simpler than hiring direct, which in practice needs an Indian entity to run payroll.",
+    date: "2026-12-31",
+    excerpt:
+      "For one person, an EOR or an outsourced service is usually simpler than hiring direct, which in practice needs an Indian entity to run payroll.",
+  },
+  {
+    slug: "file-us-tax-returns-from-india",
+    title: "How to File US Tax Returns From India?",
+    description:
+      "A US citizen or green card holder in India files Form 1040, can e-file or mail it, gets an automatic extension to 15 June and may also owe an FBAR.",
+    date: "2026-12-31",
+    excerpt:
+      "A US citizen or green card holder in India files Form 1040, can e-file or mail it, gets an automatic extension to 15 June and may also owe an FBAR.",
+  },
   {
     slug: "pay-tds-late-deduction-interest-398",
     title: "How to Pay Interest on Late Deduction of TDS Under Section 398(3)(a)(i)?",
